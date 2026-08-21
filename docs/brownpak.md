@@ -1,6 +1,6 @@
 ---
-project: BROWNPAK
-project_github: https://github.com/saridut/BROWNPAK
+project: brownpak
+project_github: https://github.com/saridut/brownpak
 version: 0.7
 author: Sarit Dutta
 email: saridut@gmail.com
@@ -10,11 +10,11 @@ output_dir: html
 page_dir: pages
 display: public
 display: protected
-display: private
+css: css/bootstrap.cosmo.css
 source: true
 graph: true
 coloured_edges: true
-license: bsd
+license: mit
 search: true
 docmark_alt:
 fpp_extensions: fpp

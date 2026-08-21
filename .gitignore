@@ -35,13 +35,12 @@ bin/brownpak
 .spyderproject
 .spyproject
 
+#Temporaries
+*.swp
+
 #Docs
-docs/html/
+docs/html
 gh-pages
 
-#Tests
-tests/
-
 #Utils(models)
-utils/models
 extra/

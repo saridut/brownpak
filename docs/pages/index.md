@@ -27,7 +27,6 @@ Then clone the repo from [GitHub](https://github.com/saridut/BROWNPAK) thus:
 ```bash
 git clone https://github.com/saridut/BROWNPAK.git .
 ```
-That's it.
 
 
 Directory structure
