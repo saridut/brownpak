@@ -1,6 +1,5 @@
 # Prerequisites
 *.d
-
 # Compiled Object files
 *.slo
 *.lo
@@ -38,6 +37,7 @@ bin/brownpak
 
 #Docs
 docs/html/
+gh-pages
 
 #Tests
 tests/
