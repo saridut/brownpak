@@ -39,6 +39,7 @@ type ctrlpar_t
     real(rp) :: rcutoff = 0.0_rp
     real(rp) :: tskin = 0.0_rp
     character(len=5) :: mth_ptgen = ''
+    !! Pair table generation method: {'DIR', 'VER', 'AABBT', 'CL'}
     logical  :: lelst = .false.
     logical  :: lhdia = .false.
     logical  :: lvdw = .false.

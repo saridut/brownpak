@@ -1,34 +1,32 @@
-sim_style           1
-use_verlet_tab      F
-rcutoff             2.5D0
+rcutoff             2.245D0
 tskin               2.1D0
-use_cell_list       T
-excluded_atoms      1
+mth_ptgen           VER
+lelst               F
 lvdw                T
-lhdia               F
-update_stress       F
-mob_fctr            KRYL
-lelectrostatics     F
+lhdia               T
+excluded_atoms      1
+mob_fctr            CHOL
+lanc_mxitr          1
+lanc_tol            1.0D-3
+bdintg              SE
+se_nlmxitr          200
+se_kdmax            25
+se_tol              1.0D-6  1.0D-14
+stats_binsize       1 1
 
-tim_stp             1.0D-4
-nts_md              100
-nts_eql             1000
-nts_eql_samp        100
+tim_stp             5.0D-3
 nts_sim             2.0D4
-nts_samp            500
-nts_dump            5000
-nts_log             100
-
-fn_cfg              test.cfg
-fn_final            final.cfg
-fn_revive           revive.bin
-fn_stats            stats.txt
-fn_traj             traj.bin
+nts_mobsam          1
+nts_dump            200
+nts_samp            200
+nts_log             200
 
 lrevive             F
 read_seed           F
-write_seed          T
-write_eql_stats     T
+write_seed          F
 write_traj          T
-traj_frmcmp         1 0 0 0
-traj_wmpcd          F
+
+fn_cfg              bb-120-0.cfg
+fn_revive           revive.bin
+fn_stats            stats.txt
+fn_traj             traj.bin

@@ -1,4 +1,4 @@
-#Makefile for johnnyfive with ifort-19.1.2 compiler
+#Makefile for cluster johnnyfive with ifort-19.1.2 compiler
 
 SHELL = /bin/bash
 

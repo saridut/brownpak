@@ -6,16 +6,18 @@ author: Sarit Dutta
 email: saridut@gmail.com
 github: https://github.com/saridut
 src_dir: ../src
+exclude_dir: ../src/nitsol
 output_dir: html
 page_dir: pages
 display: public
 display: protected
-css: css/bootstrap.cosmo.css
+display: private
+license: mit
+css: css/bootstrap.cerulean.css
 source: true
+search: true
 graph: true
 coloured_edges: true
-license: mit
-search: true
 docmark_alt:
 fpp_extensions: fpp
 preprocessor: fypp
