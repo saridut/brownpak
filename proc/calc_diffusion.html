@@ -1,0 +1,822 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for brownpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>calc_diffusion &ndash; brownpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">brownpak <small>0.7</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="../page/index.html">User Guide</a></li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>calc_diffusion
+      <small>Subroutine</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 0.3% of total for procedures.">33 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/bd_solver_m.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/bd_solver_m.f90.html'>bd_solver_m.f90</a></li>
+                <li class="breadcrumb-item"><a href='../module/bd_solver_m.html'>bd_solver_m</a></li>
+            <li class="breadcrumb-item active" aria-current="page">calc_diffusion</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+  
+  <div class="row">
+    <div class="col-md-3 hidden-xs hidden-sm visible-md visible-lg">
+      <div id="sidebar">
+      <h3>Contents</h3>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+  </div>
+
+    </div>
+    
+    <div class="col-md-9" id='text'>
+    <h2>private  subroutine calc_diffusion(ierr)  
+</h2>
+    
+
+    <p>Calculates the diffusion term of the SDE. Updates module variables
+<code>diffusion</code> and <code>cntr_mobsam</code>.</p>
+
+
+    <h3>Arguments</h3>
+        <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~7"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+                
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <br>
+    <div class="card">
+      <div class="card-header">
+  <h3 class="card-title">Calls</h3>
+      </div>
+      <div class="card-body">
+  <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: proc~~calc_diffusion~~CallsGraph Pages: 1 -->
+<svg id="proccalc_diffusionCallsGraph" width="612pt" height="523pt"
+ viewBox="0.00 0.00 612.35 522.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="proc~~calc_diffusion~~CallsGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 518.77)">
+<title>proc~~calc_diffusion~~CallsGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-518.77 608.35,-518.77 608.35,4 -4,4"/>
+<!-- proc~calc_diffusion -->
+<g id="proc~~calc_diffusion~~CallsGraph_node1" class="node">
+<title>proc~calc_diffusion</title>
+<polygon fill="none" stroke="black" points="76.02,-299.77 0,-299.77 0,-277 76.02,-277 76.02,-299.77"/>
+<text text-anchor="middle" x="38.01" y="-284.03" font-family="Helvetica,sans-Serif" font-size="10.50">calc_diffusion</text>
+</g>
+<!-- proc~brn_calc_bdw -->
+<g id="proc~~calc_diffusion~~CallsGraph_node2" class="node">
+<title>proc~brn_calc_bdw</title>
+<g id="a_proc~~calc_diffusion~~CallsGraph_node2"><a xlink:href="../proc/brn_calc_bdw.html" xlink:title="brn_calc_bdw">
+<polygon fill="#d9534f" stroke="#d9534f" points="194.41,-320.77 116.89,-320.77 116.89,-298 194.41,-298 194.41,-320.77"/>
+<text text-anchor="middle" x="155.65" y="-305.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">brn_calc_bdw</text>
+</a>
+</g>
+</g>
+<!-- proc~calc_diffusion&#45;&gt;proc~brn_calc_bdw -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge1" class="edge">
+<title>proc~calc_diffusion&#45;&gt;proc~brn_calc_bdw</title>
+<path fill="none" stroke="#ff0000" d="M76.24,-295.15C85.54,-296.83 95.66,-298.67 105.44,-300.45"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="104.75,-303.88 115.21,-302.22 106,-296.99 104.75,-303.88"/>
+</g>
+<!-- proc~brn_calc_dw -->
+<g id="proc~~calc_diffusion~~CallsGraph_node3" class="node">
+<title>proc~brn_calc_dw</title>
+<g id="a_proc~~calc_diffusion~~CallsGraph_node3"><a xlink:href="../proc/brn_calc_dw.html" xlink:title="brn_calc_dw">
+<polygon fill="#d9534f" stroke="#d9534f" points="191.41,-279.77 119.89,-279.77 119.89,-257 191.41,-257 191.41,-279.77"/>
+<text text-anchor="middle" x="155.65" y="-264.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">brn_calc_dw</text>
+</a>
+</g>
+</g>
+<!-- proc~calc_diffusion&#45;&gt;proc~brn_calc_dw -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge2" class="edge">
+<title>proc~calc_diffusion&#45;&gt;proc~brn_calc_dw</title>
+<path fill="none" stroke="#ff0000" d="M76.24,-281.95C86.42,-280.19 97.58,-278.26 108.21,-276.42"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="108.72,-279.88 117.97,-274.73 107.52,-272.98 108.72,-279.88"/>
+</g>
+<!-- proc~calc_rpy_tensor -->
+<g id="proc~~calc_diffusion~~CallsGraph_node4" class="node">
+<title>proc~calc_rpy_tensor</title>
+<g id="a_proc~~calc_diffusion~~CallsGraph_node4"><a xlink:href="../proc/calc_rpy_tensor.html" xlink:title="calc_rpy_tensor">
+<polygon fill="#d9534f" stroke="#d9534f" points="199.29,-238.77 112.02,-238.77 112.02,-216 199.29,-216 199.29,-238.77"/>
+<text text-anchor="middle" x="155.65" y="-223.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">calc_rpy_tensor</text>
+</a>
+</g>
+</g>
+<!-- proc~calc_diffusion&#45;&gt;proc~calc_rpy_tensor -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge3" class="edge">
+<title>proc~calc_diffusion&#45;&gt;proc~calc_rpy_tensor</title>
+<path fill="none" stroke="#ff0000" d="M59.97,-276.59C74.49,-268.49 94.32,-257.59 112.02,-248.38 114.58,-247.05 117.24,-245.69 119.92,-244.34"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="121.48,-247.47 128.86,-239.87 118.35,-241.21 121.48,-247.47"/>
+</g>
+<!-- proc~logger_log_msg -->
+<g id="proc~~calc_diffusion~~CallsGraph_node5" class="node">
+<title>proc~logger_log_msg</title>
+<g id="a_proc~~calc_diffusion~~CallsGraph_node5"><a xlink:href="../proc/logger_log_msg.html" xlink:title="logger_t%logger_log_msg">
+<polygon fill="#d9534f" stroke="#d9534f" points="510.33,-391.77 374.31,-391.77 374.31,-369 510.33,-369 510.33,-391.77"/>
+<text text-anchor="middle" x="442.32" y="-376.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">logger_t%logger_log_msg</text>
+</a>
+</g>
+</g>
+<!-- proc~calc_diffusion&#45;&gt;proc~logger_log_msg -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge4" class="edge">
+<title>proc~calc_diffusion&#45;&gt;proc~logger_log_msg</title>
+<path fill="none" stroke="#ff0000" d="M55.88,-300.18C70.17,-309.58 91.55,-322.31 112.02,-329.38 194.72,-357.96 294.65,-370.57 362.58,-376.11"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="362.29,-379.6 372.53,-376.88 362.83,-372.62 362.29,-379.6"/>
+</g>
+<!-- proc~calc_bdw_blanc -->
+<g id="proc~~calc_diffusion~~CallsGraph_node6" class="node">
+<title>proc~calc_bdw_blanc</title>
+<g id="a_proc~~calc_diffusion~~CallsGraph_node6"><a xlink:href="../proc/calc_bdw_blanc.html" xlink:title="calc_bdw_blanc">
+<polygon fill="#d9534f" stroke="#d9534f" points="330.43,-186.77 243.16,-186.77 243.16,-164 330.43,-164 330.43,-186.77"/>
+<text text-anchor="middle" x="286.8" y="-171.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">calc_bdw_blanc</text>
+</a>
+</g>
+</g>
+<!-- proc~brn_calc_bdw&#45;&gt;proc~calc_bdw_blanc -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge5" class="edge">
+<title>proc~brn_calc_bdw&#45;&gt;proc~calc_bdw_blanc</title>
+<path fill="none" stroke="#ff0000" d="M185.3,-297.56C190.21,-294.91 195.08,-291.84 199.29,-288.38 231.39,-262.02 258.64,-221.55 273.56,-196.87"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="276.52,-198.74 278.59,-188.35 270.49,-195.19 276.52,-198.74"/>
+</g>
+<!-- proc~calc_bdw_cholesky -->
+<g id="proc~~calc_diffusion~~CallsGraph_node7" class="node">
+<title>proc~calc_bdw_cholesky</title>
+<g id="a_proc~~calc_diffusion~~CallsGraph_node7"><a xlink:href="../proc/calc_bdw_cholesky.html" xlink:title="calc_bdw_cholesky">
+<polygon fill="#d9534f" stroke="#d9534f" points="338.31,-320.77 235.29,-320.77 235.29,-298 338.31,-298 338.31,-320.77"/>
+<text text-anchor="middle" x="286.8" y="-305.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">calc_bdw_cholesky</text>
+</a>
+</g>
+</g>
+<!-- proc~brn_calc_bdw&#45;&gt;proc~calc_bdw_cholesky -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge6" class="edge">
+<title>proc~brn_calc_bdw&#45;&gt;proc~calc_bdw_cholesky</title>
+<path fill="none" stroke="#ff0000" d="M194.7,-309.38C203.8,-309.38 213.74,-309.38 223.6,-309.38"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="223.58,-312.89 233.58,-309.39 223.58,-305.89 223.58,-312.89"/>
+</g>
+<!-- proc~calc_bdw_lanc -->
+<g id="proc~~calc_diffusion~~CallsGraph_node8" class="node">
+<title>proc~calc_bdw_lanc</title>
+<g id="a_proc~~calc_diffusion~~CallsGraph_node8"><a xlink:href="../proc/calc_bdw_lanc.html" xlink:title="calc_bdw_lanc">
+<polygon fill="#d9534f" stroke="#d9534f" points="327.43,-432.77 246.16,-432.77 246.16,-410 327.43,-410 327.43,-432.77"/>
+<text text-anchor="middle" x="286.8" y="-417.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">calc_bdw_lanc</text>
+</a>
+</g>
+</g>
+<!-- proc~brn_calc_bdw&#45;&gt;proc~calc_bdw_lanc -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge7" class="edge">
+<title>proc~brn_calc_bdw&#45;&gt;proc~calc_bdw_lanc</title>
+<path fill="none" stroke="#ff0000" d="M169.99,-320.95C192.22,-340.23 237.08,-379.13 263.97,-402.45"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="261.35,-404.82 271.2,-408.72 265.94,-399.53 261.35,-404.82"/>
+</g>
+<!-- proc~get_rv_gaussian -->
+<g id="proc~~calc_diffusion~~CallsGraph_node9" class="node">
+<title>proc~get_rv_gaussian</title>
+<g id="a_proc~~calc_diffusion~~CallsGraph_node9"><a xlink:href="../proc/get_rv_gaussian.html" xlink:title="get_rv_gaussian">
+<polygon fill="#d9534f" stroke="#d9534f" points="331.93,-84.77 241.66,-84.77 241.66,-62 331.93,-62 331.93,-84.77"/>
+<text text-anchor="middle" x="286.8" y="-69.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">get_rv_gaussian</text>
+</a>
+</g>
+</g>
+<!-- proc~brn_calc_dw&#45;&gt;proc~get_rv_gaussian -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge8" class="edge">
+<title>proc~brn_calc_dw&#45;&gt;proc~get_rv_gaussian</title>
+<path fill="none" stroke="#7fff00" d="M187.47,-256.72C191.82,-254.12 195.94,-251.03 199.29,-247.38 229,-215.05 215.7,-194.68 235.29,-155.38 246.04,-133.82 260.69,-110.56 271.45,-94.33"/>
+<polygon fill="#7fff00" stroke="#7fff00" points="274.05,-96.73 276.72,-86.48 268.24,-92.83 274.05,-96.73"/>
+</g>
+<!-- proc~timestring -->
+<g id="proc~~calc_diffusion~~CallsGraph_node10" class="node">
+<title>proc~timestring</title>
+<g id="a_proc~~calc_diffusion~~CallsGraph_node10"><a xlink:href="../proc/timestring.html" xlink:title="timestring">
+<polygon fill="#d9534f" stroke="#d9534f" points="604.35,-391.77 546.33,-391.77 546.33,-369 604.35,-369 604.35,-391.77"/>
+<text text-anchor="middle" x="575.34" y="-376.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">timestring</text>
+</a>
+</g>
+</g>
+<!-- proc~logger_log_msg&#45;&gt;proc~timestring -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge9" class="edge">
+<title>proc~logger_log_msg&#45;&gt;proc~timestring</title>
+<path fill="none" stroke="#7f00ff" d="M510.75,-380.38C518.9,-380.38 527,-380.38 534.57,-380.38"/>
+<polygon fill="#7f00ff" stroke="#7f00ff" points="534.42,-383.89 544.42,-380.39 534.42,-376.89 534.42,-383.89"/>
+</g>
+<!-- proc~calc_bdw_blanc&#45;&gt;proc~logger_log_msg -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge15" class="edge">
+<title>proc~calc_bdw_blanc&#45;&gt;proc~logger_log_msg</title>
+<path fill="none" stroke="#ff0000" d="M292.95,-187C310.48,-226.43 367.13,-353.12 374.31,-359.38 375.76,-360.65 377.29,-361.84 378.88,-362.96"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="376.85,-365.83 387.25,-367.86 380.38,-359.79 376.85,-365.83"/>
+</g>
+<!-- dgemm -->
+<g id="proc~~calc_diffusion~~CallsGraph_node11" class="node">
+<title>dgemm</title>
+<polygon fill="#777777" stroke="#777777" points="469.32,-63.77 415.32,-63.77 415.32,-41 469.32,-41 469.32,-63.77"/>
+<text text-anchor="middle" x="442.32" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">dgemm</text>
+</g>
+<!-- proc~calc_bdw_blanc&#45;&gt;dgemm -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge10" class="edge">
+<title>proc~calc_bdw_blanc&#45;&gt;dgemm</title>
+<path fill="none" stroke="#ff0000" d="M294.55,-163.74C307.38,-142.61 337.35,-97.89 374.31,-73.39 383.26,-67.45 393.99,-63.11 404.22,-59.97"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="404.82,-63.44 413.54,-57.42 402.97,-56.68 404.82,-63.44"/>
+</g>
+<!-- dgeqp3 -->
+<g id="proc~~calc_diffusion~~CallsGraph_node13" class="node">
+<title>dgeqp3</title>
+<polygon fill="#777777" stroke="#777777" points="469.32,-227.77 415.32,-227.77 415.32,-205 469.32,-205 469.32,-227.77"/>
+<text text-anchor="middle" x="442.32" y="-212.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">dgeqp3</text>
+</g>
+<!-- proc~calc_bdw_blanc&#45;&gt;dgeqp3 -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge11" class="edge">
+<title>proc~calc_bdw_blanc&#45;&gt;dgeqp3</title>
+<path fill="none" stroke="#ff0000" d="M330.56,-186.81C353.68,-192.98 381.96,-200.53 404.15,-206.46"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="403.12,-209.8 413.68,-209 404.92,-203.04 403.12,-209.8"/>
+</g>
+<!-- dorgqr -->
+<g id="proc~~calc_diffusion~~CallsGraph_node14" class="node">
+<title>dorgqr</title>
+<polygon fill="#777777" stroke="#777777" points="469.32,-186.77 415.32,-186.77 415.32,-164 469.32,-164 469.32,-186.77"/>
+<text text-anchor="middle" x="442.32" y="-171.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">dorgqr</text>
+</g>
+<!-- proc~calc_bdw_blanc&#45;&gt;dorgqr -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge12" class="edge">
+<title>proc~calc_bdw_blanc&#45;&gt;dorgqr</title>
+<path fill="none" stroke="#ff0000" d="M330.56,-175.38C353.58,-175.38 381.7,-175.38 403.85,-175.38"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="403.63,-178.89 413.63,-175.39 403.63,-171.89 403.63,-178.89"/>
+</g>
+<!-- dsbevd -->
+<g id="proc~~calc_diffusion~~CallsGraph_node16" class="node">
+<title>dsbevd</title>
+<polygon fill="#777777" stroke="#777777" points="469.32,-145.77 415.32,-145.77 415.32,-123 469.32,-123 469.32,-145.77"/>
+<text text-anchor="middle" x="442.32" y="-130.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">dsbevd</text>
+</g>
+<!-- proc~calc_bdw_blanc&#45;&gt;dsbevd -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge13" class="edge">
+<title>proc~calc_bdw_blanc&#45;&gt;dsbevd</title>
+<path fill="none" stroke="#ff0000" d="M330.56,-163.96C353.68,-157.79 381.96,-150.24 404.15,-144.31"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="404.92,-147.73 413.68,-141.77 403.12,-140.97 404.92,-147.73"/>
+</g>
+<!-- dsymm -->
+<g id="proc~~calc_diffusion~~CallsGraph_node18" class="node">
+<title>dsymm</title>
+<polygon fill="#777777" stroke="#777777" points="469.32,-104.77 415.32,-104.77 415.32,-82 469.32,-82 469.32,-104.77"/>
+<text text-anchor="middle" x="442.32" y="-89.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">dsymm</text>
+</g>
+<!-- proc~calc_bdw_blanc&#45;&gt;dsymm -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge14" class="edge">
+<title>proc~calc_bdw_blanc&#45;&gt;dsymm</title>
+<path fill="none" stroke="#ff0000" d="M301.63,-163.56C318.02,-150.06 346.63,-128.06 374.31,-114.39 383.68,-109.75 394.29,-105.87 404.26,-102.75"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="405.08,-106.16 413.69,-99.98 403.11,-99.44 405.08,-106.16"/>
+</g>
+<!-- proc~calc_bdw_cholesky&#45;&gt;proc~logger_log_msg -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge19" class="edge">
+<title>proc~calc_bdw_cholesky&#45;&gt;proc~logger_log_msg</title>
+<path fill="none" stroke="#cbff00" d="M305.42,-321.12C322.49,-332.11 349.37,-348.43 374.31,-359.38 378.64,-361.29 383.2,-363.1 387.82,-364.8"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="386.59,-368.08 397.19,-368.06 388.9,-361.46 386.59,-368.08"/>
+</g>
+<!-- dpotrf -->
+<g id="proc~~calc_diffusion~~CallsGraph_node15" class="node">
+<title>dpotrf</title>
+<polygon fill="#777777" stroke="#777777" points="469.32,-309.77 415.32,-309.77 415.32,-287 469.32,-287 469.32,-309.77"/>
+<text text-anchor="middle" x="442.32" y="-294.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">dpotrf</text>
+</g>
+<!-- proc~calc_bdw_cholesky&#45;&gt;dpotrf -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge16" class="edge">
+<title>proc~calc_bdw_cholesky&#45;&gt;dpotrf</title>
+<path fill="none" stroke="#cbff00" d="M338.49,-305.75C359.86,-304.22 384.28,-302.47 403.96,-301.06"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="404,-304.57 413.73,-300.36 403.5,-297.59 404,-304.57"/>
+</g>
+<!-- dtrmm -->
+<g id="proc~~calc_diffusion~~CallsGraph_node20" class="node">
+<title>dtrmm</title>
+<polygon fill="#777777" stroke="#777777" points="469.32,-268.77 415.32,-268.77 415.32,-246 469.32,-246 469.32,-268.77"/>
+<text text-anchor="middle" x="442.32" y="-253.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">dtrmm</text>
+</g>
+<!-- proc~calc_bdw_cholesky&#45;&gt;dtrmm -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge17" class="edge">
+<title>proc~calc_bdw_cholesky&#45;&gt;dtrmm</title>
+<path fill="none" stroke="#cbff00" d="M319.74,-297.59C336.02,-291.67 356.16,-284.48 374.31,-278.38 383.86,-275.18 394.23,-271.85 403.9,-268.82"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="404.87,-272.18 413.38,-265.87 402.79,-265.5 404.87,-272.18"/>
+</g>
+<!-- dtrmv -->
+<g id="proc~~calc_diffusion~~CallsGraph_node21" class="node">
+<title>dtrmv</title>
+<polygon fill="#777777" stroke="#777777" points="469.32,-350.77 415.32,-350.77 415.32,-328 469.32,-328 469.32,-350.77"/>
+<text text-anchor="middle" x="442.32" y="-335.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">dtrmv</text>
+</g>
+<!-- proc~calc_bdw_cholesky&#45;&gt;dtrmv -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge18" class="edge">
+<title>proc~calc_bdw_cholesky&#45;&gt;dtrmv</title>
+<path fill="none" stroke="#cbff00" d="M338.49,-319.29C359.86,-323.47 384.28,-328.24 403.96,-332.08"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="403.26,-335.51 413.75,-334 404.61,-328.64 403.26,-335.51"/>
+</g>
+<!-- proc~calc_bdw_lanc&#45;&gt;proc~logger_log_msg -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge23" class="edge">
+<title>proc~calc_bdw_lanc&#45;&gt;proc~logger_log_msg</title>
+<path fill="none" stroke="#00ff66" d="M327.73,-410.72C345.48,-405.98 366.68,-400.32 385.92,-395.18"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="386.77,-398.58 395.53,-392.61 384.96,-391.81 386.77,-398.58"/>
+</g>
+<!-- dgemv -->
+<g id="proc~~calc_diffusion~~CallsGraph_node12" class="node">
+<title>dgemv</title>
+<polygon fill="#777777" stroke="#777777" points="469.32,-432.77 415.32,-432.77 415.32,-410 469.32,-410 469.32,-432.77"/>
+<text text-anchor="middle" x="442.32" y="-417.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">dgemv</text>
+</g>
+<!-- proc~calc_bdw_lanc&#45;&gt;dgemv -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge20" class="edge">
+<title>proc~calc_bdw_lanc&#45;&gt;dgemv</title>
+<path fill="none" stroke="#00ff66" d="M327.73,-421.38C351.19,-421.38 380.65,-421.38 403.69,-421.38"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="403.58,-424.89 413.58,-421.39 403.58,-417.89 403.58,-424.89"/>
+</g>
+<!-- dstevd -->
+<g id="proc~~calc_diffusion~~CallsGraph_node17" class="node">
+<title>dstevd</title>
+<polygon fill="#777777" stroke="#777777" points="469.32,-514.77 415.32,-514.77 415.32,-492 469.32,-492 469.32,-514.77"/>
+<text text-anchor="middle" x="442.32" y="-499.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">dstevd</text>
+</g>
+<!-- proc~calc_bdw_lanc&#45;&gt;dstevd -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge21" class="edge">
+<title>proc~calc_bdw_lanc&#45;&gt;dstevd</title>
+<path fill="none" stroke="#00ff66" d="M301.63,-433.21C318.02,-446.71 346.63,-468.71 374.31,-482.38 383.68,-487.02 394.29,-490.9 404.26,-494.02"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="403.11,-497.33 413.69,-496.79 405.08,-490.61 403.11,-497.33"/>
+</g>
+<!-- dsymv -->
+<g id="proc~~calc_diffusion~~CallsGraph_node19" class="node">
+<title>dsymv</title>
+<polygon fill="#777777" stroke="#777777" points="469.32,-473.77 415.32,-473.77 415.32,-451 469.32,-451 469.32,-473.77"/>
+<text text-anchor="middle" x="442.32" y="-458.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">dsymv</text>
+</g>
+<!-- proc~calc_bdw_lanc&#45;&gt;dsymv -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge22" class="edge">
+<title>proc~calc_bdw_lanc&#45;&gt;dsymv</title>
+<path fill="none" stroke="#00ff66" d="M327.73,-432.05C351.3,-438.34 380.92,-446.25 404.01,-452.42"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="403.06,-455.79 413.63,-454.99 404.87,-449.03 403.06,-455.79"/>
+</g>
+<!-- vdrnggaussian -->
+<g id="proc~~calc_diffusion~~CallsGraph_node22" class="node">
+<title>vdrnggaussian</title>
+<polygon fill="#777777" stroke="#777777" points="482.95,-22.77 401.68,-22.77 401.68,0 482.95,0 482.95,-22.77"/>
+<text text-anchor="middle" x="442.32" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">vdrnggaussian</text>
+</g>
+<!-- proc~get_rv_gaussian&#45;&gt;vdrnggaussian -->
+<g id="proc~~calc_diffusion~~CallsGraph_edge24" class="edge">
+<title>proc~get_rv_gaussian&#45;&gt;vdrnggaussian</title>
+<path fill="none" stroke="#0066ff" d="M310.55,-61.54C327.78,-52.83 352.18,-41.05 374.31,-32.39 379.57,-30.33 385.12,-28.33 390.68,-26.43"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="391.48,-29.85 399.88,-23.4 389.29,-23.2 391.48,-29.85"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#CallsGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="CallsGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="641pt" height="28pt"
+ viewBox="0.00 0.00 641.00 28.43" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(0.923937 0.923937) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 689.77,-26.77 689.77,4 -4,4"/>
+<!-- Subroutine -->
+<g id="node1" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="63.27,-22.77 0,-22.77 0,0 63.27,0 63.27,-22.77"/>
+<text text-anchor="middle" x="31.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node2" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="135.63,-22.77 81.64,-22.77 81.64,0 135.63,0 135.63,-22.77"/>
+<text text-anchor="middle" x="108.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Interface -->
+<g id="node3" class="node">
+<title>Interface</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="207.63,-22.77 153.63,-22.77 153.63,0 207.63,0 207.63,-22.77"/>
+<text text-anchor="middle" x="180.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Interface</text>
+</g>
+<!-- Type Bound Procedure -->
+<g id="node4" class="node">
+<title>Type Bound Procedure</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="347.14,-22.77 226.12,-22.77 226.12,0 347.14,0 347.14,-22.77"/>
+<text text-anchor="middle" x="286.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Type Bound Procedure</text>
+</g>
+<!-- Unknown Procedure Type -->
+<g id="node5" class="node">
+<title>Unknown Procedure Type</title>
+<polygon fill="#777777" stroke="#777777" points="499.89,-22.77 365.38,-22.77 365.38,0 499.89,0 499.89,-22.77"/>
+<text text-anchor="middle" x="432.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Unknown Procedure Type</text>
+</g>
+<!-- Program -->
+<g id="node6" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="571.63,-22.77 517.63,-22.77 517.63,0 571.63,0 571.63,-22.77"/>
+<text text-anchor="middle" x="544.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node7" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="685.77,-22.77 589.5,-22.77 589.5,0 685.77,0 685.77,-22.77"/>
+<text text-anchor="middle" x="637.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a procedure to one which it calls. Dashed 
+arrows point from an interface to procedures which implement that interface.
+This could include the module procedures in a generic interface or the
+implementation in a submodule of an interface in a parent module.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+  <h3 class="card-title">Called by</h3>
+      </div>
+      <div class="card-body">
+  <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: proc~~calc_diffusion~~CalledByGraph Pages: 1 -->
+<svg id="proccalc_diffusionCalledByGraph" width="465pt" height="72pt"
+ viewBox="0.00 0.00 464.54 71.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="proc~~calc_diffusion~~CalledByGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 67.77)">
+<title>proc~~calc_diffusion~~CalledByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-67.77 460.54,-67.77 460.54,4 -4,4"/>
+<!-- proc~calc_diffusion -->
+<g id="proc~~calc_diffusion~~CalledByGraph_node1" class="node">
+<title>proc~calc_diffusion</title>
+<polygon fill="none" stroke="black" points="456.54,-42.77 380.52,-42.77 380.52,-20 456.54,-20 456.54,-42.77"/>
+<text text-anchor="middle" x="418.53" y="-27.04" font-family="Helvetica,sans-Serif" font-size="10.50">calc_diffusion</text>
+</g>
+<!-- proc~integrate_em -->
+<g id="proc~~calc_diffusion~~CalledByGraph_node2" class="node">
+<title>proc~integrate_em</title>
+<g id="a_proc~~calc_diffusion~~CalledByGraph_node2"><a xlink:href="../proc/integrate_em.html" xlink:title="integrate_em">
+<polygon fill="#d9534f" stroke="#d9534f" points="344.52,-63.77 270,-63.77 270,-41 344.52,-41 344.52,-63.77"/>
+<text text-anchor="middle" x="307.26" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">integrate_em</text>
+</a>
+</g>
+</g>
+<!-- proc~integrate_em&#45;&gt;proc~calc_diffusion -->
+<g id="proc~~calc_diffusion~~CalledByGraph_edge1" class="edge">
+<title>proc~integrate_em&#45;&gt;proc~calc_diffusion</title>
+<path fill="none" stroke="#ff0000" d="M344.95,-45.33C352.7,-43.84 361,-42.25 369.11,-40.69"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="369.73,-44.14 378.89,-38.81 368.41,-37.26 369.73,-44.14"/>
+</g>
+<!-- proc~integrate_se -->
+<g id="proc~~calc_diffusion~~CalledByGraph_node3" class="node">
+<title>proc~integrate_se</title>
+<g id="a_proc~~calc_diffusion~~CalledByGraph_node3"><a xlink:href="../proc/integrate_se.html" xlink:title="integrate_se">
+<polygon fill="#d9534f" stroke="#d9534f" points="342.64,-22.77 271.88,-22.77 271.88,0 342.64,0 342.64,-22.77"/>
+<text text-anchor="middle" x="307.26" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">integrate_se</text>
+</a>
+</g>
+</g>
+<!-- proc~integrate_se&#45;&gt;proc~calc_diffusion -->
+<g id="proc~~calc_diffusion~~CalledByGraph_edge2" class="edge">
+<title>proc~integrate_se&#45;&gt;proc~calc_diffusion</title>
+<path fill="none" stroke="#ff0000" d="M343.13,-17.77C351.39,-19.28 360.33,-20.92 369.07,-22.51"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="368.39,-25.95 378.86,-24.31 369.65,-19.06 368.39,-25.95"/>
+</g>
+<!-- proc~bds_run -->
+<g id="proc~~calc_diffusion~~CalledByGraph_node4" class="node">
+<title>proc~bds_run</title>
+<g id="a_proc~~calc_diffusion~~CalledByGraph_node4"><a xlink:href="../proc/bds_run.html" xlink:title="bds_run">
+<polygon fill="#d9534f" stroke="#d9534f" points="234,-42.77 180,-42.77 180,-20 234,-20 234,-42.77"/>
+<text text-anchor="middle" x="207" y="-27.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">bds_run</text>
+</a>
+</g>
+</g>
+<!-- proc~bds_run&#45;&gt;proc~integrate_em -->
+<g id="proc~~calc_diffusion~~CalledByGraph_edge3" class="edge">
+<title>proc~bds_run&#45;&gt;proc~integrate_em</title>
+<path fill="none" stroke="#ff0000" d="M234.33,-37.01C241.76,-38.6 250.08,-40.38 258.35,-42.15"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="257.52,-45.55 268.03,-44.21 258.98,-38.7 257.52,-45.55"/>
+</g>
+<!-- proc~bds_run&#45;&gt;proc~integrate_se -->
+<g id="proc~~calc_diffusion~~CalledByGraph_edge4" class="edge">
+<title>proc~bds_run&#45;&gt;proc~integrate_se</title>
+<path fill="none" stroke="#00ffff" d="M234.33,-26.03C242.41,-24.38 251.54,-22.52 260.51,-20.7"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="261.13,-24.14 270.23,-18.72 259.73,-17.28 261.13,-24.14"/>
+</g>
+<!-- proc~run -->
+<g id="proc~~calc_diffusion~~CalledByGraph_node5" class="node">
+<title>proc~run</title>
+<g id="a_proc~~calc_diffusion~~CalledByGraph_node5"><a xlink:href="../proc/run.html" xlink:title="run">
+<polygon fill="#d9534f" stroke="#d9534f" points="144,-42.77 90,-42.77 90,-20 144,-20 144,-42.77"/>
+<text text-anchor="middle" x="117" y="-27.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">run</text>
+</a>
+</g>
+</g>
+<!-- proc~run&#45;&gt;proc~bds_run -->
+<g id="proc~~calc_diffusion~~CalledByGraph_edge5" class="edge">
+<title>proc~run&#45;&gt;proc~bds_run</title>
+<path fill="none" stroke="#ff0000" d="M144.4,-31.39C151.89,-31.39 160.18,-31.39 168.2,-31.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="168.1,-34.89 178.1,-31.39 168.1,-27.89 168.1,-34.89"/>
+</g>
+<!-- program~main -->
+<g id="proc~~calc_diffusion~~CalledByGraph_node6" class="node">
+<title>program~main</title>
+<g id="a_proc~~calc_diffusion~~CalledByGraph_node6"><a xlink:href="../program/main.html" xlink:title="main">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="54,-42.77 0,-42.77 0,-20 54,-20 54,-42.77"/>
+<text text-anchor="middle" x="27" y="-27.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;proc~run -->
+<g id="proc~~calc_diffusion~~CalledByGraph_edge6" class="edge">
+<title>program~main&#45;&gt;proc~run</title>
+<path fill="none" stroke="#ff0000" d="M54.4,-31.39C61.89,-31.39 70.18,-31.39 78.2,-31.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="78.1,-34.89 88.1,-31.39 78.1,-27.89 78.1,-34.89"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#CalledByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="CalledByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="641pt" height="28pt"
+ viewBox="0.00 0.00 641.00 28.43" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(0.923937 0.923937) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 689.77,-26.77 689.77,4 -4,4"/>
+<!-- Subroutine -->
+<g id="node1" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="63.27,-22.77 0,-22.77 0,0 63.27,0 63.27,-22.77"/>
+<text text-anchor="middle" x="31.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node2" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="135.63,-22.77 81.64,-22.77 81.64,0 135.63,0 135.63,-22.77"/>
+<text text-anchor="middle" x="108.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Interface -->
+<g id="node3" class="node">
+<title>Interface</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="207.63,-22.77 153.63,-22.77 153.63,0 207.63,0 207.63,-22.77"/>
+<text text-anchor="middle" x="180.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Interface</text>
+</g>
+<!-- Type Bound Procedure -->
+<g id="node4" class="node">
+<title>Type Bound Procedure</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="347.14,-22.77 226.12,-22.77 226.12,0 347.14,0 347.14,-22.77"/>
+<text text-anchor="middle" x="286.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Type Bound Procedure</text>
+</g>
+<!-- Unknown Procedure Type -->
+<g id="node5" class="node">
+<title>Unknown Procedure Type</title>
+<polygon fill="#777777" stroke="#777777" points="499.89,-22.77 365.38,-22.77 365.38,0 499.89,0 499.89,-22.77"/>
+<text text-anchor="middle" x="432.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Unknown Procedure Type</text>
+</g>
+<!-- Program -->
+<g id="node6" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="571.63,-22.77 517.63,-22.77 517.63,0 571.63,0 571.63,-22.77"/>
+<text text-anchor="middle" x="544.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node7" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="685.77,-22.77 589.5,-22.77 589.5,0 685.77,0 685.77,-22.77"/>
+<text text-anchor="middle" x="637.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a procedure to one which it calls. Dashed 
+arrows point from an interface to procedures which implement that interface.
+This could include the module procedures in a generic interface or the
+implementation in a submodule of an interface in a parent module.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <br>
+
+
+    
+    
+
+    
+    
+
+
+
+    
+    
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              brownpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

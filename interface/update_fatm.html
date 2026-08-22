@@ -1,0 +1,925 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for brownpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>update_fatm &ndash; brownpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">brownpak <small>0.7</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="../page/index.html">User Guide</a></li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>update_fatm
+      <small>Interface</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 1.3% of total for procedures.">133 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/aabbtree_m.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/aabbtree_m.f90.html'>aabbtree_m.f90</a></li>
+                <li class="breadcrumb-item"><a href='../module/aabbtree_m.html'>aabbtree_m</a></li>
+            <li class="breadcrumb-item active" aria-current="page">update_fatm</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+  
+  <div class="row">
+    <div class="col-md-3 hidden-xs hidden-sm visible-md visible-lg">
+      <div id="sidebar">
+      <h3>Contents</h3>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+    <em>None</em>
+
+  </div>
+
+    </div>
+    
+    <div class="col-md-9" id='text'>
+      <h2>interface</h2>
+      
+      <br>
+    <div class="card">
+      <div class="card-header">
+  <h3 class="card-title">Calls</h3>
+      </div>
+      <div class="card-body">
+  <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: interface~~update_fatm~~CallsGraph Pages: 1 -->
+<svg id="interfaceupdate_fatmCallsGraph" width="641pt" height="86pt"
+ viewBox="0.00 0.00 641.00 85.71" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="interface~~update_fatm~~CallsGraph" class="graph" transform="scale(0.353556 0.353556) rotate(0) translate(4 238.43)">
+<title>interface~~update_fatm~~CallsGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-238.43 1809.01,-238.43 1809.01,4 -4,4"/>
+<!-- interface~update_fatm -->
+<g id="interface~~update_fatm~~CallsGraph_node1" class="node">
+<title>interface~update_fatm</title>
+<polygon fill="none" stroke="black" points="132.27,-92.5 0,-92.5 0,-69.73 132.27,-69.73 132.27,-92.5"/>
+<text text-anchor="middle" x="66.13" y="-76.77" font-family="Helvetica,sans-Serif" font-size="10.50">aabbtree_t%update_fatm</text>
+</g>
+<!-- proc~update_fatm -->
+<g id="interface~~update_fatm~~CallsGraph_node2" class="node">
+<title>proc~update_fatm</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node2"><a xlink:href="../proc/update_fatm.html" xlink:title="update_fatm">
+<polygon fill="#d9534f" stroke="#d9534f" points="239.79,-112.5 168.27,-112.5 168.27,-89.73 239.79,-89.73 239.79,-112.5"/>
+<text text-anchor="middle" x="204.03" y="-96.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">update_fatm</text>
+</a>
+</g>
+</g>
+<!-- interface~update_fatm&#45;&gt;proc~update_fatm -->
+<g id="interface~~update_fatm~~CallsGraph_edge1" class="edge">
+<title>interface~update_fatm&#45;&gt;proc~update_fatm</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M132.69,-90.76C140.81,-91.96 148.97,-93.16 156.71,-94.3"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="156.17,-97.76 166.57,-95.75 157.19,-90.83 156.17,-97.76"/>
+</g>
+<!-- none~update~2 -->
+<g id="interface~~update_fatm~~CallsGraph_node3" class="node">
+<title>none~update~2</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node3"><a xlink:href="../type/aabbtree_t.html#boundprocedure-update~2" xlink:title="aabbtree_t%update">
+<polygon fill="#a7506f" stroke="#a7506f" points="381.06,-92.5 275.79,-92.5 275.79,-69.73 381.06,-69.73 381.06,-92.5"/>
+<text text-anchor="middle" x="328.42" y="-76.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_t%update</text>
+</a>
+</g>
+</g>
+<!-- proc~update_fatm&#45;&gt;none~update~2 -->
+<g id="interface~~update_fatm~~CallsGraph_edge2" class="edge">
+<title>proc~update_fatm&#45;&gt;none~update~2</title>
+<path fill="none" stroke="#ff0000" d="M240.1,-95.38C247.68,-94.15 255.91,-92.8 264.2,-91.45"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="264.67,-94.92 273.97,-89.85 263.54,-88.01 264.67,-94.92"/>
+</g>
+<!-- none~update~2&#45;&gt;interface~update_fatm -->
+<g id="interface~~update_fatm~~CallsGraph_edge3" class="edge">
+<title>none~update~2&#45;&gt;interface~update_fatm</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M275.58,-81.12C237.91,-81.12 186.33,-81.12 143.9,-81.12"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="143.99,-77.62 133.99,-81.12 143.99,-84.62 143.99,-77.62"/>
+</g>
+<!-- interface~update_fatmaabb -->
+<g id="interface~~update_fatm~~CallsGraph_node4" class="node">
+<title>interface~update_fatmaabb</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node4"><a xlink:href="../interface/update_fatmaabb.html" xlink:title="aabbtree_t%update_fatmaabb">
+<polygon fill="#a7506f" stroke="#a7506f" points="573.33,-92.5 417.06,-92.5 417.06,-69.73 573.33,-69.73 573.33,-92.5"/>
+<text text-anchor="middle" x="495.19" y="-76.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_t%update_fatmaabb</text>
+</a>
+</g>
+</g>
+<!-- none~update~2&#45;&gt;interface~update_fatmaabb -->
+<g id="interface~~update_fatm~~CallsGraph_edge4" class="edge">
+<title>none~update~2&#45;&gt;interface~update_fatmaabb</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M381.56,-81.12C389.19,-81.12 397.21,-81.12 405.32,-81.12"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="405.3,-84.62 415.3,-81.12 405.3,-77.62 405.3,-84.62"/>
+</g>
+<!-- proc~update_fatmaabb -->
+<g id="interface~~update_fatm~~CallsGraph_node5" class="node">
+<title>proc~update_fatmaabb</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node5"><a xlink:href="../proc/update_fatmaabb.html" xlink:title="update_fatmaabb">
+<polygon fill="#d9534f" stroke="#d9534f" points="704.85,-92.5 609.33,-92.5 609.33,-69.73 704.85,-69.73 704.85,-92.5"/>
+<text text-anchor="middle" x="657.09" y="-76.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">update_fatmaabb</text>
+</a>
+</g>
+</g>
+<!-- interface~update_fatmaabb&#45;&gt;proc~update_fatmaabb -->
+<g id="interface~~update_fatm~~CallsGraph_edge5" class="edge">
+<title>interface~update_fatmaabb&#45;&gt;proc~update_fatmaabb</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M573.8,-81.12C581.93,-81.12 590.08,-81.12 597.94,-81.12"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="597.68,-84.62 607.68,-81.12 597.68,-77.62 597.68,-84.62"/>
+</g>
+<!-- interface~insert_leaf -->
+<g id="interface~~update_fatm~~CallsGraph_node6" class="node">
+<title>interface~insert_leaf</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node6"><a xlink:href="../interface/insert_leaf.html" xlink:title="aabbtree_t%insert_leaf">
+<polygon fill="#a7506f" stroke="#a7506f" points="867.5,-182.5 745.73,-182.5 745.73,-159.73 867.5,-159.73 867.5,-182.5"/>
+<text text-anchor="middle" x="806.61" y="-166.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_t%insert_leaf</text>
+</a>
+</g>
+</g>
+<!-- proc~update_fatmaabb&#45;&gt;interface~insert_leaf -->
+<g id="interface~~update_fatm~~CallsGraph_edge6" class="edge">
+<title>proc~update_fatmaabb&#45;&gt;interface~insert_leaf</title>
+<path fill="none" stroke="#ff0000" d="M672.82,-92.8C688.97,-105.34 715.92,-125.41 740.85,-140.12 749.42,-145.17 758.93,-150.08 767.97,-154.45"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="766.38,-157.57 776.92,-158.67 769.36,-151.24 766.38,-157.57"/>
+</g>
+<!-- interface~remove_leaf -->
+<g id="interface~~update_fatm~~CallsGraph_node7" class="node">
+<title>interface~remove_leaf</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node7"><a xlink:href="../interface/remove_leaf.html" xlink:title="aabbtree_t%remove_leaf">
+<polygon fill="#a7506f" stroke="#a7506f" points="872.37,-131.5 740.85,-131.5 740.85,-108.73 872.37,-108.73 872.37,-131.5"/>
+<text text-anchor="middle" x="806.61" y="-115.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_t%remove_leaf</text>
+</a>
+</g>
+</g>
+<!-- proc~update_fatmaabb&#45;&gt;interface~remove_leaf -->
+<g id="interface~~update_fatm~~CallsGraph_edge7" class="edge">
+<title>proc~update_fatmaabb&#45;&gt;interface~remove_leaf</title>
+<path fill="none" stroke="#ff0000" d="M702.75,-92.92C717.56,-96.84 734.23,-101.25 749.77,-105.35"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="748.82,-108.72 759.38,-107.89 750.61,-101.95 748.82,-108.72"/>
+</g>
+<!-- proc~aabb_fatten -->
+<g id="interface~~update_fatm~~CallsGraph_node8" class="node">
+<title>proc~aabb_fatten</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node8"><a xlink:href="../proc/aabb_fatten.html" xlink:title="aabb_t%aabb_fatten">
+<polygon fill="#d9534f" stroke="#d9534f" points="1626.99,-51.5 1516.47,-51.5 1516.47,-28.73 1626.99,-28.73 1626.99,-51.5"/>
+<text text-anchor="middle" x="1571.73" y="-35.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabb_t%aabb_fatten</text>
+</a>
+</g>
+</g>
+<!-- proc~update_fatmaabb&#45;&gt;proc~aabb_fatten -->
+<g id="interface~~update_fatm~~CallsGraph_edge8" class="edge">
+<title>proc~update_fatmaabb&#45;&gt;proc~aabb_fatten</title>
+<path fill="none" stroke="#ff0000" d="M670.05,-69.41C685.15,-55.43 712.57,-32.65 740.85,-22.12 825.31,9.35 852.62,-3.12 942.75,-3.12 942.75,-3.12 942.75,-3.12 1325.07,-3.12 1388.89,-3.12 1461.01,-15.48 1510.51,-25.91"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="1509.66,-29.31 1520.17,-27.99 1511.13,-22.46 1509.66,-29.31"/>
+</g>
+<!-- proc~aabb_includes -->
+<g id="interface~~update_fatm~~CallsGraph_node9" class="node">
+<title>proc~aabb_includes</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node9"><a xlink:href="../proc/aabb_includes.html" xlink:title="aabb_t%aabb_includes">
+<polygon fill="#d94e8f" stroke="#d94e8f" points="867.87,-53.5 745.35,-53.5 745.35,-30.73 867.87,-30.73 867.87,-53.5"/>
+<text text-anchor="middle" x="806.61" y="-37.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabb_t%aabb_includes</text>
+</a>
+</g>
+</g>
+<!-- proc~update_fatmaabb&#45;&gt;proc~aabb_includes -->
+<g id="interface~~update_fatm~~CallsGraph_edge9" class="edge">
+<title>proc~update_fatmaabb&#45;&gt;proc~aabb_includes</title>
+<path fill="none" stroke="#ff0000" d="M702.75,-69.31C717.56,-65.39 734.23,-60.99 749.77,-56.88"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="750.61,-60.28 759.38,-54.34 748.82,-53.51 750.61,-60.28"/>
+</g>
+<!-- proc~aabb_init -->
+<g id="interface~~update_fatm~~CallsGraph_node10" class="node">
+<title>proc~aabb_init</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node10"><a xlink:href="../proc/aabb_init.html" xlink:title="aabb_t%aabb_init">
+<polygon fill="#d9534f" stroke="#d9534f" points="1620.24,-92.5 1523.22,-92.5 1523.22,-69.73 1620.24,-69.73 1620.24,-92.5"/>
+<text text-anchor="middle" x="1571.73" y="-76.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabb_t%aabb_init</text>
+</a>
+</g>
+</g>
+<!-- proc~update_fatmaabb&#45;&gt;proc~aabb_init -->
+<g id="interface~~update_fatm~~CallsGraph_edge10" class="edge">
+<title>proc~update_fatmaabb&#45;&gt;proc~aabb_init</title>
+<path fill="none" stroke="#ff0000" d="M705.19,-81.12C761.64,-81.12 859.11,-81.12 942.75,-81.12 942.75,-81.12 942.75,-81.12 1325.07,-81.12 1388.83,-81.12 1461.91,-81.12 1511.67,-81.12"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="1511.66,-84.62 1521.66,-81.12 1511.66,-77.62 1511.66,-84.62"/>
+</g>
+<!-- proc~insert_leaf -->
+<g id="interface~~update_fatm~~CallsGraph_node13" class="node">
+<title>proc~insert_leaf</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node13"><a xlink:href="../proc/insert_leaf.html" xlink:title="insert_leaf">
+<polygon fill="#d9534f" stroke="#d9534f" points="974.26,-192.5 913.25,-192.5 913.25,-169.73 974.26,-169.73 974.26,-192.5"/>
+<text text-anchor="middle" x="943.75" y="-176.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">insert_leaf</text>
+</a>
+</g>
+</g>
+<!-- interface~insert_leaf&#45;&gt;proc~insert_leaf -->
+<g id="interface~~update_fatm~~CallsGraph_edge11" class="edge">
+<title>interface~insert_leaf&#45;&gt;proc~insert_leaf</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M867.67,-175.56C879.17,-176.41 890.95,-177.28 901.68,-178.08"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="901.1,-181.54 911.33,-178.79 901.62,-174.56 901.1,-181.54"/>
+</g>
+<!-- proc~remove_leaf -->
+<g id="interface~~update_fatm~~CallsGraph_node14" class="node">
+<title>proc~remove_leaf</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node14"><a xlink:href="../proc/remove_leaf.html" xlink:title="remove_leaf">
+<polygon fill="#d9534f" stroke="#d9534f" points="979.14,-131.5 908.37,-131.5 908.37,-108.73 979.14,-108.73 979.14,-131.5"/>
+<text text-anchor="middle" x="943.75" y="-115.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">remove_leaf</text>
+</a>
+</g>
+</g>
+<!-- interface~remove_leaf&#45;&gt;proc~remove_leaf -->
+<g id="interface~~update_fatm~~CallsGraph_edge12" class="edge">
+<title>interface~remove_leaf&#45;&gt;proc~remove_leaf</title>
+<path fill="none" stroke="#cbff00" stroke-dasharray="5,2" d="M872.81,-120.12C880.88,-120.12 888.99,-120.12 896.69,-120.12"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="896.48,-123.62 906.48,-120.12 896.48,-116.62 896.48,-123.62"/>
+</g>
+<!-- proc~aabb_calc_center -->
+<g id="interface~~update_fatm~~CallsGraph_node11" class="node">
+<title>proc~aabb_calc_center</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node11"><a xlink:href="../proc/aabb_calc_center.html" xlink:title="aabb_t%aabb_calc_center">
+<polygon fill="#d9534f" stroke="#d9534f" points="1803.13,-92.5 1664.87,-92.5 1664.87,-69.73 1803.13,-69.73 1803.13,-92.5"/>
+<text text-anchor="middle" x="1734" y="-76.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabb_t%aabb_calc_center</text>
+</a>
+</g>
+</g>
+<!-- proc~aabb_fatten&#45;&gt;proc~aabb_calc_center -->
+<g id="interface~~update_fatm~~CallsGraph_edge13" class="edge">
+<title>proc~aabb_fatten&#45;&gt;proc~aabb_calc_center</title>
+<path fill="none" stroke="#00ff66" d="M1619.09,-51.97C1636.78,-56.5 1657.16,-61.71 1675.75,-66.47"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="1674.73,-69.82 1685.28,-68.91 1676.46,-63.04 1674.73,-69.82"/>
+</g>
+<!-- proc~aabb_calc_srfarea -->
+<g id="interface~~update_fatm~~CallsGraph_node12" class="node">
+<title>proc~aabb_calc_srfarea</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node12"><a xlink:href="../proc/aabb_calc_srfarea.html" xlink:title="aabb_t%aabb_calc_srfarea">
+<polygon fill="#d9534f" stroke="#d9534f" points="1805.01,-51.5 1662.99,-51.5 1662.99,-28.73 1805.01,-28.73 1805.01,-51.5"/>
+<text text-anchor="middle" x="1734" y="-35.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabb_t%aabb_calc_srfarea</text>
+</a>
+</g>
+</g>
+<!-- proc~aabb_fatten&#45;&gt;proc~aabb_calc_srfarea -->
+<g id="interface~~update_fatm~~CallsGraph_edge14" class="edge">
+<title>proc~aabb_fatten&#45;&gt;proc~aabb_calc_srfarea</title>
+<path fill="none" stroke="#00ff66" d="M1627.44,-40.12C1635.14,-40.12 1643.2,-40.12 1651.27,-40.12"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="1651.16,-43.62 1661.16,-40.12 1651.16,-36.62 1651.16,-43.62"/>
+</g>
+<!-- proc~aabb_init&#45;&gt;proc~aabb_calc_center -->
+<g id="interface~~update_fatm~~CallsGraph_edge15" class="edge">
+<title>proc~aabb_init&#45;&gt;proc~aabb_calc_center</title>
+<path fill="none" stroke="#cc00ff" d="M1620.38,-81.12C1630.76,-81.12 1642.02,-81.12 1653.26,-81.12"/>
+<polygon fill="#cc00ff" stroke="#cc00ff" points="1652.96,-84.62 1662.96,-81.12 1652.96,-77.62 1652.96,-84.62"/>
+</g>
+<!-- proc~aabb_init&#45;&gt;proc~aabb_calc_srfarea -->
+<g id="interface~~update_fatm~~CallsGraph_edge16" class="edge">
+<title>proc~aabb_init&#45;&gt;proc~aabb_calc_srfarea</title>
+<path fill="none" stroke="#cc00ff" d="M1619.09,-69.26C1636.78,-64.73 1657.16,-59.52 1675.75,-54.76"/>
+<polygon fill="#cc00ff" stroke="#cc00ff" points="1676.46,-58.19 1685.28,-52.32 1674.73,-51.41 1676.46,-58.19"/>
+</g>
+<!-- interface~balance -->
+<g id="interface~~update_fatm~~CallsGraph_node15" class="node">
+<title>interface~balance</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node15"><a xlink:href="../interface/balance.html" xlink:title="aabbtree_t%balance">
+<polygon fill="#a7506f" stroke="#a7506f" points="1130.91,-172.5 1021.14,-172.5 1021.14,-149.73 1130.91,-149.73 1130.91,-172.5"/>
+<text text-anchor="middle" x="1076.03" y="-156.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_t%balance</text>
+</a>
+</g>
+</g>
+<!-- proc~insert_leaf&#45;&gt;interface~balance -->
+<g id="interface~~update_fatm~~CallsGraph_edge17" class="edge">
+<title>proc~insert_leaf&#45;&gt;interface~balance</title>
+<path fill="none" stroke="#00ffff" d="M974.64,-176.53C985.11,-174.92 997.31,-173.05 1009.54,-171.17"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="1009.87,-174.66 1019.22,-169.68 1008.8,-167.74 1009.87,-174.66"/>
+</g>
+<!-- interface~fs_acquire -->
+<g id="interface~~update_fatm~~CallsGraph_node16" class="node">
+<title>interface~fs_acquire</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node16"><a xlink:href="../interface/fs_acquire.html" xlink:title="aabbtree_t%fs_acquire">
+<polygon fill="#a7506f" stroke="#a7506f" points="1136.91,-213.5 1015.14,-213.5 1015.14,-190.73 1136.91,-190.73 1136.91,-213.5"/>
+<text text-anchor="middle" x="1076.03" y="-197.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_t%fs_acquire</text>
+</a>
+</g>
+</g>
+<!-- proc~insert_leaf&#45;&gt;interface~fs_acquire -->
+<g id="interface~~update_fatm~~CallsGraph_edge18" class="edge">
+<title>proc~insert_leaf&#45;&gt;interface~fs_acquire</title>
+<path fill="none" stroke="#00ffff" d="M974.64,-185.93C983.41,-187.35 993.4,-188.96 1003.6,-190.6"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="1002.78,-194.01 1013.21,-192.15 1003.89,-187.1 1002.78,-194.01"/>
+</g>
+<!-- interface~node_isleaf -->
+<g id="interface~~update_fatm~~CallsGraph_node18" class="node">
+<title>interface~node_isleaf</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node18"><a xlink:href="../interface/node_isleaf.html" xlink:title="node_t%node_isleaf">
+<polygon fill="#a7506f" stroke="#a7506f" points="1378.2,-212.5 1269.93,-212.5 1269.93,-189.73 1378.2,-189.73 1378.2,-212.5"/>
+<text text-anchor="middle" x="1324.07" y="-196.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">node_t%node_isleaf</text>
+</a>
+</g>
+</g>
+<!-- proc~insert_leaf&#45;&gt;interface~node_isleaf -->
+<g id="interface~~update_fatm~~CallsGraph_edge19" class="edge">
+<title>proc~insert_leaf&#45;&gt;interface~node_isleaf</title>
+<path fill="none" stroke="#00ffff" d="M959.62,-192.95C973.19,-202.93 994.25,-216.48 1015.14,-222.12 1101.34,-245.39 1205.78,-229.47 1268.2,-215.52"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="1268.92,-218.94 1277.88,-213.28 1267.35,-212.12 1268.92,-218.94"/>
+</g>
+<!-- proc~remove_leaf&#45;&gt;interface~balance -->
+<g id="interface~~update_fatm~~CallsGraph_edge20" class="edge">
+<title>proc~remove_leaf&#45;&gt;interface~balance</title>
+<path fill="none" stroke="#7f00ff" d="M979.32,-131C993.9,-135.58 1011.12,-141 1026.9,-145.97"/>
+<polygon fill="#7f00ff" stroke="#7f00ff" points="1025.52,-149.2 1036.11,-148.87 1027.62,-142.53 1025.52,-149.2"/>
+</g>
+<!-- interface~fs_return -->
+<g id="interface~~update_fatm~~CallsGraph_node17" class="node">
+<title>interface~fs_return</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node17"><a xlink:href="../interface/fs_return.html" xlink:title="aabbtree_t%fs_return">
+<polygon fill="#a7506f" stroke="#a7506f" points="1133.54,-131.5 1018.52,-131.5 1018.52,-108.73 1133.54,-108.73 1133.54,-131.5"/>
+<text text-anchor="middle" x="1076.03" y="-115.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_t%fs_return</text>
+</a>
+</g>
+</g>
+<!-- proc~remove_leaf&#45;&gt;interface~fs_return -->
+<g id="interface~~update_fatm~~CallsGraph_edge21" class="edge">
+<title>proc~remove_leaf&#45;&gt;interface~fs_return</title>
+<path fill="none" stroke="#7f00ff" d="M979.32,-120.12C987.88,-120.12 997.35,-120.12 1006.91,-120.12"/>
+<polygon fill="#7f00ff" stroke="#7f00ff" points="1006.61,-123.62 1016.61,-120.12 1006.61,-116.62 1006.61,-123.62"/>
+</g>
+<!-- proc~balance -->
+<g id="interface~~update_fatm~~CallsGraph_node19" class="node">
+<title>proc~balance</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node19"><a xlink:href="../proc/balance.html" xlink:title="balance">
+<polygon fill="#d94e8f" stroke="#d94e8f" points="1230.42,-172.5 1176.42,-172.5 1176.42,-149.73 1230.42,-149.73 1230.42,-172.5"/>
+<text text-anchor="middle" x="1203.42" y="-156.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">balance</text>
+</a>
+</g>
+</g>
+<!-- interface~balance&#45;&gt;proc~balance -->
+<g id="interface~~update_fatm~~CallsGraph_edge22" class="edge">
+<title>interface~balance&#45;&gt;proc~balance</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M1131.3,-161.12C1142.55,-161.12 1154.17,-161.12 1164.68,-161.12"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="1164.47,-164.62 1174.47,-161.12 1164.47,-157.62 1164.47,-164.62"/>
+</g>
+<!-- proc~fs_acquire -->
+<g id="interface~~update_fatm~~CallsGraph_node20" class="node">
+<title>proc~fs_acquire</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node20"><a xlink:href="../proc/fs_acquire.html" xlink:title="fs_acquire">
+<polygon fill="#d94e8f" stroke="#d94e8f" points="1233.93,-213.5 1172.91,-213.5 1172.91,-190.73 1233.93,-190.73 1233.93,-213.5"/>
+<text text-anchor="middle" x="1203.42" y="-197.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">fs_acquire</text>
+</a>
+</g>
+</g>
+<!-- interface~fs_acquire&#45;&gt;proc~fs_acquire -->
+<g id="interface~~update_fatm~~CallsGraph_edge23" class="edge">
+<title>interface~fs_acquire&#45;&gt;proc~fs_acquire</title>
+<path fill="none" stroke="#7fff00" stroke-dasharray="5,2" d="M1137.15,-202.12C1145.33,-202.12 1153.57,-202.12 1161.31,-202.12"/>
+<polygon fill="#7fff00" stroke="#7fff00" points="1161.09,-205.62 1171.09,-202.12 1161.09,-198.62 1161.09,-205.62"/>
+</g>
+<!-- proc~fs_return -->
+<g id="interface~~update_fatm~~CallsGraph_node21" class="node">
+<title>proc~fs_return</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node21"><a xlink:href="../proc/fs_return.html" xlink:title="fs_return">
+<polygon fill="#d9534f" stroke="#d9534f" points="1230.56,-131.5 1176.29,-131.5 1176.29,-108.73 1230.56,-108.73 1230.56,-131.5"/>
+<text text-anchor="middle" x="1203.42" y="-115.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">fs_return</text>
+</a>
+</g>
+</g>
+<!-- interface~fs_return&#45;&gt;proc~fs_return -->
+<g id="interface~~update_fatm~~CallsGraph_edge24" class="edge">
+<title>interface~fs_return&#45;&gt;proc~fs_return</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M1133.85,-120.12C1144.26,-120.12 1154.89,-120.12 1164.58,-120.12"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="1164.33,-123.62 1174.33,-120.12 1164.33,-116.62 1164.33,-123.62"/>
+</g>
+<!-- proc~node_isleaf -->
+<g id="interface~~update_fatm~~CallsGraph_node22" class="node">
+<title>proc~node_isleaf</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node22"><a xlink:href="../proc/node_isleaf.html" xlink:title="node_isleaf">
+<polygon fill="#d94e8f" stroke="#d94e8f" points="1480.47,-212.5 1414.2,-212.5 1414.2,-189.73 1480.47,-189.73 1480.47,-212.5"/>
+<text text-anchor="middle" x="1447.34" y="-196.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">node_isleaf</text>
+</a>
+</g>
+</g>
+<!-- interface~node_isleaf&#45;&gt;proc~node_isleaf -->
+<g id="interface~~update_fatm~~CallsGraph_edge25" class="edge">
+<title>interface~node_isleaf&#45;&gt;proc~node_isleaf</title>
+<path fill="none" stroke="#7f00ff" stroke-dasharray="5,2" d="M1378.61,-201.12C1386.61,-201.12 1394.79,-201.12 1402.56,-201.12"/>
+<polygon fill="#7f00ff" stroke="#7f00ff" points="1402.46,-204.62 1412.46,-201.12 1402.46,-197.62 1402.46,-204.62"/>
+</g>
+<!-- proc~balance&#45;&gt;interface~node_isleaf -->
+<g id="interface~~update_fatm~~CallsGraph_edge26" class="edge">
+<title>proc~balance&#45;&gt;interface~node_isleaf</title>
+<path fill="none" stroke="#ff0000" d="M1230.75,-169.99C1244.51,-174.63 1261.73,-180.44 1277.57,-185.78"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="1276.22,-189.02 1286.82,-188.89 1278.46,-182.38 1276.22,-189.02"/>
+</g>
+<!-- interface~node_init -->
+<g id="interface~~update_fatm~~CallsGraph_node23" class="node">
+<title>interface~node_init</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node23"><a xlink:href="../interface/node_init.html" xlink:title="node_t%node_init">
+<polygon fill="#a7506f" stroke="#a7506f" points="1372.58,-131.5 1275.56,-131.5 1275.56,-108.73 1372.58,-108.73 1372.58,-131.5"/>
+<text text-anchor="middle" x="1324.07" y="-115.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">node_t%node_init</text>
+</a>
+</g>
+</g>
+<!-- proc~fs_acquire&#45;&gt;interface~node_init -->
+<g id="interface~~update_fatm~~CallsGraph_edge27" class="edge">
+<title>proc~fs_acquire&#45;&gt;interface~node_init</title>
+<path fill="none" stroke="#7fff00" d="M1221.42,-190.37C1241.15,-176.73 1273.93,-154.08 1296.91,-138.19"/>
+<polygon fill="#7fff00" stroke="#7fff00" points="1298.62,-141.27 1304.85,-132.7 1294.64,-135.51 1298.62,-141.27"/>
+</g>
+<!-- proc~fs_return&#45;&gt;interface~node_init -->
+<g id="interface~~update_fatm~~CallsGraph_edge28" class="edge">
+<title>proc~fs_return&#45;&gt;interface~node_init</title>
+<path fill="none" stroke="#00ffff" d="M1231.05,-120.12C1240.78,-120.12 1252.23,-120.12 1263.67,-120.12"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="1263.55,-123.62 1273.55,-120.12 1263.55,-116.62 1263.55,-123.62"/>
+</g>
+<!-- proc~node_init -->
+<g id="interface~~update_fatm~~CallsGraph_node24" class="node">
+<title>proc~node_init</title>
+<g id="a_interface~~update_fatm~~CallsGraph_node24"><a xlink:href="../proc/node_init.html" xlink:title="node_init">
+<polygon fill="#d9534f" stroke="#d9534f" points="1474.85,-131.5 1419.83,-131.5 1419.83,-108.73 1474.85,-108.73 1474.85,-131.5"/>
+<text text-anchor="middle" x="1447.34" y="-115.77" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">node_init</text>
+</a>
+</g>
+</g>
+<!-- interface~node_init&#45;&gt;proc~node_init -->
+<g id="interface~~update_fatm~~CallsGraph_edge29" class="edge">
+<title>interface~node_init&#45;&gt;proc~node_init</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M1372.99,-120.12C1384.57,-120.12 1396.78,-120.12 1407.86,-120.12"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="1407.83,-123.62 1417.83,-120.12 1407.83,-116.62 1407.83,-123.62"/>
+</g>
+<!-- proc~node_init&#45;&gt;proc~aabb_init -->
+<g id="interface~~update_fatm~~CallsGraph_edge30" class="edge">
+<title>proc~node_init&#45;&gt;proc~aabb_init</title>
+<path fill="none" stroke="#ff0000" d="M1475.2,-111.56C1489.15,-107.11 1506.62,-101.54 1522.79,-96.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="1523.81,-99.74 1532.28,-93.37 1521.69,-93.07 1523.81,-99.74"/>
+</g>
+</g>
+</svg>
+</div>                <script>
+                  var paninterfaceupdate_fatmCallsGraph = svgPanZoom('#interfaceupdate_fatmCallsGraph',
+                    {zoomEnabled: true, controlIconsEnabled: true, fit: true, center: true,}
+                  );
+                </script>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#CallsGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="CallsGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="641pt" height="28pt"
+ viewBox="0.00 0.00 641.00 28.43" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(0.923937 0.923937) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 689.77,-26.77 689.77,4 -4,4"/>
+<!-- Subroutine -->
+<g id="node1" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="63.27,-22.77 0,-22.77 0,0 63.27,0 63.27,-22.77"/>
+<text text-anchor="middle" x="31.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node2" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="135.63,-22.77 81.64,-22.77 81.64,0 135.63,0 135.63,-22.77"/>
+<text text-anchor="middle" x="108.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Interface -->
+<g id="node3" class="node">
+<title>Interface</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="207.63,-22.77 153.63,-22.77 153.63,0 207.63,0 207.63,-22.77"/>
+<text text-anchor="middle" x="180.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Interface</text>
+</g>
+<!-- Type Bound Procedure -->
+<g id="node4" class="node">
+<title>Type Bound Procedure</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="347.14,-22.77 226.12,-22.77 226.12,0 347.14,0 347.14,-22.77"/>
+<text text-anchor="middle" x="286.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Type Bound Procedure</text>
+</g>
+<!-- Unknown Procedure Type -->
+<g id="node5" class="node">
+<title>Unknown Procedure Type</title>
+<polygon fill="#777777" stroke="#777777" points="499.89,-22.77 365.38,-22.77 365.38,0 499.89,0 499.89,-22.77"/>
+<text text-anchor="middle" x="432.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Unknown Procedure Type</text>
+</g>
+<!-- Program -->
+<g id="node6" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="571.63,-22.77 517.63,-22.77 517.63,0 571.63,0 571.63,-22.77"/>
+<text text-anchor="middle" x="544.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node7" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="685.77,-22.77 589.5,-22.77 589.5,0 685.77,0 685.77,-22.77"/>
+<text text-anchor="middle" x="637.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a procedure to one which it calls. Dashed 
+arrows point from an interface to procedures which implement that interface.
+This could include the module procedures in a generic interface or the
+implementation in a submodule of an interface in a parent module.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+  <h3 class="card-title">Called by</h3>
+      </div>
+      <div class="card-body">
+  <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: interface~~update_fatm~~CalledByGraph Pages: 1 -->
+<svg id="interfaceupdate_fatmCalledByGraph" width="389pt" height="51pt"
+ viewBox="0.00 0.00 389.06 50.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="interface~~update_fatm~~CalledByGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 46.77)">
+<title>interface~~update_fatm~~CalledByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-46.77 385.06,-46.77 385.06,4 -4,4"/>
+<!-- interface~update_fatm -->
+<g id="interface~~update_fatm~~CalledByGraph_node1" class="node">
+<title>interface~update_fatm</title>
+<polygon fill="none" stroke="black" points="132.27,-22.77 0,-22.77 0,0 132.27,0 132.27,-22.77"/>
+<text text-anchor="middle" x="66.13" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">aabbtree_t%update_fatm</text>
+</g>
+<!-- proc~update_fatm -->
+<g id="interface~~update_fatm~~CalledByGraph_node3" class="node">
+<title>proc~update_fatm</title>
+<g id="a_interface~~update_fatm~~CalledByGraph_node3"><a xlink:href="../proc/update_fatm.html" xlink:title="update_fatm">
+<polygon fill="#d9534f" stroke="#d9534f" points="239.79,-42.77 168.27,-42.77 168.27,-20 239.79,-20 239.79,-42.77"/>
+<text text-anchor="middle" x="204.03" y="-27.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">update_fatm</text>
+</a>
+</g>
+</g>
+<!-- interface~update_fatm&#45;&gt;proc~update_fatm -->
+<g id="interface~~update_fatm~~CalledByGraph_edge3" class="edge">
+<title>interface~update_fatm&#45;&gt;proc~update_fatm</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M132.69,-21.03C140.81,-22.23 148.97,-23.43 156.71,-24.57"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="156.17,-28.03 166.57,-26.02 157.19,-21.1 156.17,-28.03"/>
+</g>
+<!-- none~update~2 -->
+<g id="interface~~update_fatm~~CalledByGraph_node2" class="node">
+<title>none~update~2</title>
+<g id="a_interface~~update_fatm~~CalledByGraph_node2"><a xlink:href="../type/aabbtree_t.html#boundprocedure-update~2" xlink:title="aabbtree_t%update">
+<polygon fill="#a7506f" stroke="#a7506f" points="381.06,-22.77 275.79,-22.77 275.79,0 381.06,0 381.06,-22.77"/>
+<text text-anchor="middle" x="328.42" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_t%update</text>
+</a>
+</g>
+</g>
+<!-- none~update~2&#45;&gt;interface~update_fatm -->
+<g id="interface~~update_fatm~~CalledByGraph_edge1" class="edge">
+<title>none~update~2&#45;&gt;interface~update_fatm</title>
+<path fill="none" stroke="#ff0000" d="M275.58,-11.39C237.91,-11.39 186.33,-11.39 143.9,-11.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="143.99,-7.89 133.99,-11.39 143.99,-14.89 143.99,-7.89"/>
+</g>
+<!-- proc~update_fatm&#45;&gt;none~update~2 -->
+<g id="interface~~update_fatm~~CalledByGraph_edge2" class="edge">
+<title>proc~update_fatm&#45;&gt;none~update~2</title>
+<path fill="none" stroke="#ff0000" d="M240.1,-25.65C247.68,-24.42 255.91,-23.07 264.2,-21.72"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="264.67,-25.19 273.97,-20.12 263.54,-18.28 264.67,-25.19"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#CalledByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="CalledByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="641pt" height="28pt"
+ viewBox="0.00 0.00 641.00 28.43" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(0.923937 0.923937) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 689.77,-26.77 689.77,4 -4,4"/>
+<!-- Subroutine -->
+<g id="node1" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="63.27,-22.77 0,-22.77 0,0 63.27,0 63.27,-22.77"/>
+<text text-anchor="middle" x="31.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node2" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="135.63,-22.77 81.64,-22.77 81.64,0 135.63,0 135.63,-22.77"/>
+<text text-anchor="middle" x="108.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Interface -->
+<g id="node3" class="node">
+<title>Interface</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="207.63,-22.77 153.63,-22.77 153.63,0 207.63,0 207.63,-22.77"/>
+<text text-anchor="middle" x="180.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Interface</text>
+</g>
+<!-- Type Bound Procedure -->
+<g id="node4" class="node">
+<title>Type Bound Procedure</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="347.14,-22.77 226.12,-22.77 226.12,0 347.14,0 347.14,-22.77"/>
+<text text-anchor="middle" x="286.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Type Bound Procedure</text>
+</g>
+<!-- Unknown Procedure Type -->
+<g id="node5" class="node">
+<title>Unknown Procedure Type</title>
+<polygon fill="#777777" stroke="#777777" points="499.89,-22.77 365.38,-22.77 365.38,0 499.89,0 499.89,-22.77"/>
+<text text-anchor="middle" x="432.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Unknown Procedure Type</text>
+</g>
+<!-- Program -->
+<g id="node6" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="571.63,-22.77 517.63,-22.77 517.63,0 571.63,0 571.63,-22.77"/>
+<text text-anchor="middle" x="544.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node7" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="685.77,-22.77 589.5,-22.77 589.5,0 685.77,0 685.77,-22.77"/>
+<text text-anchor="middle" x="637.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a procedure to one which it calls. Dashed 
+arrows point from an interface to procedures which implement that interface.
+This could include the module procedures in a generic interface or the
+implementation in a submodule of an interface in a parent module.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <br>
+      <h2>private module subroutine update_fatm(this, ia, pos, radius, lstat)  
+    <a href="../proc/update_fatm.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+</h2>
+
+    
+
+    <h3>Arguments</h3>
+        <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~83"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ia~12"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ia</strong></td>
+            <td>
+                <p>Atom index</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-pos~4"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>pos</strong></td>
+            <td>
+                <p>Atom position</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-radius~4"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>radius</strong></td>
+            <td>
+                <p>Atom radius (or cutoff distance for point particles)</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lstat~3"></span>
+              logical,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>lstat</strong></td>
+            <td>
+                <p><em>true</em> if the atom was reinserted, <em>false</em> otherwise.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h3>Description</h3>
+    <p>Updates an AABB tree for the case when an atom leaves its fattened
+AABB.</p>
+    <br>
+
+ </div>
+</div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              brownpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

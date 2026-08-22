@@ -1,0 +1,768 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for brownpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>iqsort &ndash; brownpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">brownpak <small>0.7</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="../page/index.html">User Guide</a></li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>iqsort
+      <small>Subroutine</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 0.7% of total for procedures.">72 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/qsort_m.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/qsort_m.f90.html'>qsort_m.f90</a></li>
+                <li class="breadcrumb-item"><a href='../module/qsort_m.html'>qsort_m</a></li>
+            <li class="breadcrumb-item active" aria-current="page">iqsort</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+  
+  <div class="row">
+    <div class="col-md-3 hidden-xs hidden-sm visible-md visible-lg">
+      <div id="sidebar">
+      <h3>Contents</h3>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+    <div class="card card-primary">
+      <div class="card-header text-left"><h3 class="card-title">Source Code</h3></div>
+      <div class="list-group">
+        <a class="list-group-item" href="../proc/iqsort.html#src">iqsort</a>
+      </div>
+    </div>
+
+
+  </div>
+
+    </div>
+    
+    <div class="col-md-9" id='text'>
+    <h2>public recursive subroutine iqsort(list, order)  
+</h2>
+    
+
+    <p>Sorts a sequence of integers</p>
+
+
+    <h3>Arguments</h3>
+        <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-list"></span>
+              integer,
+            </td>
+<td>intent(inout),</td>
+              <td></td>            <td>
+              DIMENSION (:)
+            </td>
+            <td>::</td>
+            <td><strong>list</strong></td>
+            <td>
+                <p>Sequence of integers to be sorted</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-order"></span>
+              integer,
+            </td>
+<td>intent(out),</td>
+              <td>optional,</td>            <td>
+              DIMENSION (:)
+            </td>
+            <td>::</td>
+            <td><strong>order</strong></td>
+            <td>
+                <p>Indices of the sorted sequence</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <br>
+    <div class="card">
+      <div class="card-header">
+  <h3 class="card-title">Called by</h3>
+      </div>
+      <div class="card-body">
+  <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: proc~~iqsort~~CalledByGraph Pages: 1 -->
+<svg id="prociqsortCalledByGraph" width="641pt" height="128pt"
+ viewBox="0.00 0.00 641.00 128.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="proc~~iqsort~~CalledByGraph" class="graph" transform="scale(0.543741 0.543741) rotate(0) translate(4 231.77)">
+<title>proc~~iqsort~~CalledByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-231.77 1174.87,-231.77 1174.87,4 -4,4"/>
+<!-- proc~iqsort -->
+<g id="proc~~iqsort~~CalledByGraph_node1" class="node">
+<title>proc~iqsort</title>
+<polygon fill="none" stroke="black" points="1170.87,-104.77 1116.87,-104.77 1116.87,-82 1170.87,-82 1170.87,-104.77"/>
+<text text-anchor="middle" x="1143.87" y="-89.04" font-family="Helvetica,sans-Serif" font-size="10.50">iqsort</text>
+</g>
+<!-- proc~ivector_sort -->
+<g id="proc~~iqsort~~CalledByGraph_node2" class="node">
+<title>proc~ivector_sort</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node2"><a xlink:href="../proc/ivector_sort.html" xlink:title="ivector_t%ivector_sort">
+<polygon fill="#d9534f" stroke="#d9534f" points="1073.74,-145.77 957.22,-145.77 957.22,-123 1073.74,-123 1073.74,-145.77"/>
+<text text-anchor="middle" x="1015.48" y="-130.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_t%ivector_sort</text>
+</a>
+</g>
+</g>
+<!-- proc~ivector_sort&#45;&gt;proc~iqsort -->
+<g id="proc~~iqsort~~CalledByGraph_edge1" class="edge">
+<title>proc~ivector_sort&#45;&gt;proc~iqsort</title>
+<path fill="none" stroke="#ff0000" d="M1053.04,-122.53C1069.51,-117.18 1088.93,-110.88 1105.49,-105.51"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="1106.56,-108.84 1114.99,-102.43 1104.4,-102.19 1106.56,-108.84"/>
+</g>
+<!-- proc~ivector_unique -->
+<g id="proc~~iqsort~~CalledByGraph_node3" class="node">
+<title>proc~ivector_unique</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node3"><a xlink:href="../proc/ivector_unique.html" xlink:title="ivector_t%ivector_unique">
+<polygon fill="#d9534f" stroke="#d9534f" points="1080.87,-63.77 950.1,-63.77 950.1,-41 1080.87,-41 1080.87,-63.77"/>
+<text text-anchor="middle" x="1015.48" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ivector_t%ivector_unique</text>
+</a>
+</g>
+</g>
+<!-- proc~ivector_unique&#45;&gt;proc~iqsort -->
+<g id="proc~~iqsort~~CalledByGraph_edge2" class="edge">
+<title>proc~ivector_unique&#45;&gt;proc~iqsort</title>
+<path fill="none" stroke="#ff0000" d="M1053.04,-64.24C1069.51,-69.59 1088.93,-75.89 1105.49,-81.26"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="1104.4,-84.58 1114.99,-84.34 1106.56,-77.93 1104.4,-84.58"/>
+</g>
+<!-- proc~atan_build -->
+<g id="proc~~iqsort~~CalledByGraph_node4" class="node">
+<title>proc~atan_build</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node4"><a xlink:href="../proc/atan_build.html" xlink:title="atan_build">
+<polygon fill="#d9534f" stroke="#d9534f" points="895.72,-145.77 834.7,-145.77 834.7,-123 895.72,-123 895.72,-145.77"/>
+<text text-anchor="middle" x="865.21" y="-130.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">atan_build</text>
+</a>
+</g>
+</g>
+<!-- proc~atan_build&#45;&gt;proc~ivector_sort -->
+<g id="proc~~iqsort~~CalledByGraph_edge3" class="edge">
+<title>proc~atan_build&#45;&gt;proc~ivector_sort</title>
+<path fill="none" stroke="#ff0000" d="M896.22,-134.38C910.52,-134.38 928.26,-134.38 945.62,-134.38"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="945.41,-137.89 955.41,-134.39 945.41,-130.89 945.41,-137.89"/>
+</g>
+<!-- proc~atat_build -->
+<g id="proc~~iqsort~~CalledByGraph_node5" class="node">
+<title>proc~atat_build</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node5"><a xlink:href="../proc/atat_build.html" xlink:title="atat_build">
+<polygon fill="#d9534f" stroke="#d9534f" points="894.22,-63.77 836.2,-63.77 836.2,-41 894.22,-41 894.22,-63.77"/>
+<text text-anchor="middle" x="865.21" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">atat_build</text>
+</a>
+</g>
+</g>
+<!-- proc~atat_build&#45;&gt;proc~ivector_unique -->
+<g id="proc~~iqsort~~CalledByGraph_edge7" class="edge">
+<title>proc~atat_build&#45;&gt;proc~ivector_unique</title>
+<path fill="none" stroke="#00ffff" d="M894.45,-52.39C907.1,-52.39 922.68,-52.39 938.37,-52.39"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="938.27,-55.89 948.27,-52.39 938.27,-48.89 938.27,-55.89"/>
+</g>
+<!-- proc~atbo_build -->
+<g id="proc~~iqsort~~CalledByGraph_node6" class="node">
+<title>proc~atbo_build</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node6"><a xlink:href="../proc/atbo_build.html" xlink:title="atbo_build">
+<polygon fill="#d9534f" stroke="#d9534f" points="895.72,-104.77 834.7,-104.77 834.7,-82 895.72,-82 895.72,-104.77"/>
+<text text-anchor="middle" x="865.21" y="-89.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">atbo_build</text>
+</a>
+</g>
+</g>
+<!-- proc~atbo_build&#45;&gt;proc~ivector_sort -->
+<g id="proc~~iqsort~~CalledByGraph_edge4" class="edge">
+<title>proc~atbo_build&#45;&gt;proc~ivector_sort</title>
+<path fill="none" stroke="#ff0000" d="M896.22,-101.68C914.67,-106.78 938.85,-113.47 960.53,-119.47"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="959.57,-122.83 970.14,-122.12 961.43,-116.08 959.57,-122.83"/>
+</g>
+<!-- proc~atdh_build -->
+<g id="proc~~iqsort~~CalledByGraph_node7" class="node">
+<title>proc~atdh_build</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node7"><a xlink:href="../proc/atdh_build.html" xlink:title="atdh_build">
+<polygon fill="#d9534f" stroke="#d9534f" points="895.72,-186.77 834.7,-186.77 834.7,-164 895.72,-164 895.72,-186.77"/>
+<text text-anchor="middle" x="865.21" y="-171.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">atdh_build</text>
+</a>
+</g>
+</g>
+<!-- proc~atdh_build&#45;&gt;proc~ivector_sort -->
+<g id="proc~~iqsort~~CalledByGraph_edge5" class="edge">
+<title>proc~atdh_build&#45;&gt;proc~ivector_sort</title>
+<path fill="none" stroke="#ff0000" d="M896.22,-167.09C914.67,-161.99 938.85,-155.3 960.53,-149.3"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="961.43,-152.69 970.14,-146.65 959.57,-145.94 961.43,-152.69"/>
+</g>
+<!-- proc~build_pt_aabbtree -->
+<g id="proc~~iqsort~~CalledByGraph_node8" class="node">
+<title>proc~build_pt_aabbtree</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node8"><a xlink:href="../proc/build_pt_aabbtree.html" xlink:title="build_pt_aabbtree">
+<polygon fill="#d9534f" stroke="#d9534f" points="914.1,-227.77 816.33,-227.77 816.33,-205 914.1,-205 914.1,-227.77"/>
+<text text-anchor="middle" x="865.21" y="-212.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">build_pt_aabbtree</text>
+</a>
+</g>
+</g>
+<!-- proc~build_pt_aabbtree&#45;&gt;proc~ivector_sort -->
+<g id="proc~~iqsort~~CalledByGraph_edge6" class="edge">
+<title>proc~build_pt_aabbtree&#45;&gt;proc~ivector_sort</title>
+<path fill="none" stroke="#ff0000" d="M894.87,-204.56C901.27,-201.71 907.98,-198.57 914.1,-195.38 939.52,-182.16 967.28,-165.08 987.15,-152.35"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="988.99,-155.33 995.49,-146.96 985.19,-149.45 988.99,-155.33"/>
+</g>
+<!-- proc~exat_build -->
+<g id="proc~~iqsort~~CalledByGraph_node9" class="node">
+<title>proc~exat_build</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node9"><a xlink:href="../proc/exat_build.html" xlink:title="exat_build">
+<polygon fill="#d9534f" stroke="#d9534f" points="895.35,-22.77 835.08,-22.77 835.08,0 895.35,0 895.35,-22.77"/>
+<text text-anchor="middle" x="865.21" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">exat_build</text>
+</a>
+</g>
+</g>
+<!-- proc~exat_build&#45;&gt;proc~ivector_unique -->
+<g id="proc~~iqsort~~CalledByGraph_edge8" class="edge">
+<title>proc~exat_build&#45;&gt;proc~ivector_unique</title>
+<path fill="none" stroke="#00ffff" d="M895.51,-19.49C914.14,-24.64 938.81,-31.46 960.86,-37.56"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="959.74,-40.88 970.31,-40.17 961.61,-34.13 959.74,-40.88"/>
+</g>
+<!-- proc~pt_build -->
+<g id="proc~~iqsort~~CalledByGraph_node10" class="node">
+<title>proc~pt_build</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node10"><a xlink:href="../proc/pt_build.html" xlink:title="pt_build">
+<polygon fill="#d9534f" stroke="#d9534f" points="780.33,-225.77 726.33,-225.77 726.33,-203 780.33,-203 780.33,-225.77"/>
+<text text-anchor="middle" x="753.33" y="-210.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">pt_build</text>
+</a>
+</g>
+</g>
+<!-- proc~pt_build&#45;&gt;proc~build_pt_aabbtree -->
+<g id="proc~~iqsort~~CalledByGraph_edge11" class="edge">
+<title>proc~pt_build&#45;&gt;proc~build_pt_aabbtree</title>
+<path fill="none" stroke="#0000ff" d="M780.65,-214.86C787.98,-215 796.26,-215.15 804.68,-215.3"/>
+<polygon fill="#0000ff" stroke="#0000ff" points="804.61,-218.8 814.67,-215.48 804.73,-211.8 804.61,-218.8"/>
+</g>
+<!-- proc~pt_init -->
+<g id="proc~~iqsort~~CalledByGraph_node11" class="node">
+<title>proc~pt_init</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node11"><a xlink:href="../proc/pt_init.html" xlink:title="pt_init">
+<polygon fill="#d9534f" stroke="#d9534f" points="780.33,-83.77 726.33,-83.77 726.33,-61 780.33,-61 780.33,-83.77"/>
+<text text-anchor="middle" x="753.33" y="-68.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">pt_init</text>
+</a>
+</g>
+</g>
+<!-- proc~pt_init&#45;&gt;proc~atat_build -->
+<g id="proc~~iqsort~~CalledByGraph_edge9" class="edge">
+<title>proc~pt_init&#45;&gt;proc~atat_build</title>
+<path fill="none" stroke="#ffff00" d="M780.65,-67.59C793.78,-65.21 809.93,-62.27 824.52,-59.61"/>
+<polygon fill="#ffff00" stroke="#ffff00" points="825.1,-63.06 834.31,-57.83 823.85,-56.18 825.1,-63.06"/>
+</g>
+<!-- proc~pt_init&#45;&gt;proc~atbo_build -->
+<g id="proc~~iqsort~~CalledByGraph_edge10" class="edge">
+<title>proc~pt_init&#45;&gt;proc~atbo_build</title>
+<path fill="none" stroke="#00ff00" d="M780.65,-77.42C793.38,-79.85 808.94,-82.82 823.18,-85.54"/>
+<polygon fill="#00ff00" stroke="#00ff00" points="822.26,-88.93 832.74,-87.37 823.58,-82.06 822.26,-88.93"/>
+</g>
+<!-- proc~pt_init&#45;&gt;proc~exat_build -->
+<g id="proc~~iqsort~~CalledByGraph_edge12" class="edge">
+<title>proc~pt_init&#45;&gt;proc~exat_build</title>
+<path fill="none" stroke="#ff00ff" d="M770.99,-60.6C783.23,-52.2 800.42,-40.94 816.33,-32.39 819.14,-30.87 822.08,-29.38 825.07,-27.93"/>
+<polygon fill="#ff00ff" stroke="#ff00ff" points="826.28,-31.23 833.87,-23.84 823.33,-24.88 826.28,-31.23"/>
+</g>
+<!-- proc~ia_add_vdw_forces -->
+<g id="proc~~iqsort~~CalledByGraph_node12" class="node">
+<title>proc~ia_add_vdw_forces</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node12"><a xlink:href="../proc/ia_add_vdw_forces.html" xlink:title="ia_add_vdw_forces">
+<polygon fill="#d9534f" stroke="#d9534f" points="690.33,-214.77 586.56,-214.77 586.56,-192 690.33,-192 690.33,-214.77"/>
+<text text-anchor="middle" x="638.44" y="-199.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ia_add_vdw_forces</text>
+</a>
+</g>
+</g>
+<!-- proc~ia_add_vdw_forces&#45;&gt;proc~pt_build -->
+<g id="proc~~iqsort~~CalledByGraph_edge13" class="edge">
+<title>proc~ia_add_vdw_forces&#45;&gt;proc~pt_build</title>
+<path fill="none" stroke="#ff0000" d="M690.6,-208.37C698.74,-209.16 707.02,-209.97 714.77,-210.72"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="714.22,-214.19 724.52,-211.67 714.9,-207.22 714.22,-214.19"/>
+</g>
+<!-- proc~ia_setup -->
+<g id="proc~~iqsort~~CalledByGraph_node13" class="node">
+<title>proc~ia_setup</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node13"><a xlink:href="../proc/ia_setup.html" xlink:title="ia_setup">
+<polygon fill="#d9534f" stroke="#d9534f" points="234,-144.77 180,-144.77 180,-122 234,-122 234,-144.77"/>
+<text text-anchor="middle" x="207" y="-129.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ia_setup</text>
+</a>
+</g>
+</g>
+<!-- proc~ia_setup&#45;&gt;proc~pt_init -->
+<g id="proc~~iqsort~~CalledByGraph_edge14" class="edge">
+<title>proc~ia_setup&#45;&gt;proc~pt_init</title>
+<path fill="none" stroke="#00ffff" d="M234.27,-129.26C272.22,-123.67 344.64,-114.39 406.65,-114.39 406.65,-114.39 406.65,-114.39 511.67,-114.39 584.55,-114.39 668.02,-95.46 715.03,-83.02"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="715.68,-86.47 724.42,-80.48 713.86,-79.71 715.68,-86.47"/>
+</g>
+<!-- proc~ia_calc_forces -->
+<g id="proc~~iqsort~~CalledByGraph_node14" class="node">
+<title>proc~ia_calc_forces</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node14"><a xlink:href="../proc/ia_calc_forces.html" xlink:title="ia_calc_forces">
+<polygon fill="#d9534f" stroke="#d9534f" points="550.56,-209.77 470.79,-209.77 470.79,-187 550.56,-187 550.56,-209.77"/>
+<text text-anchor="middle" x="510.67" y="-194.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">ia_calc_forces</text>
+</a>
+</g>
+</g>
+<!-- proc~ia_calc_forces&#45;&gt;proc~ia_add_vdw_forces -->
+<g id="proc~~iqsort~~CalledByGraph_edge15" class="edge">
+<title>proc~ia_calc_forces&#45;&gt;proc~ia_add_vdw_forces</title>
+<path fill="none" stroke="#ff0000" d="M550.78,-199.94C558.51,-200.25 566.81,-200.58 575.09,-200.91"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="574.69,-204.39 584.82,-201.29 574.96,-197.4 574.69,-204.39"/>
+</g>
+<!-- proc~run -->
+<g id="proc~~iqsort~~CalledByGraph_node15" class="node">
+<title>proc~run</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node15"><a xlink:href="../proc/run.html" xlink:title="run">
+<polygon fill="#d9534f" stroke="#d9534f" points="144,-164.77 90,-164.77 90,-142 144,-142 144,-164.77"/>
+<text text-anchor="middle" x="117" y="-149.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">run</text>
+</a>
+</g>
+</g>
+<!-- proc~run&#45;&gt;proc~ia_setup -->
+<g id="proc~~iqsort~~CalledByGraph_edge16" class="edge">
+<title>proc~run&#45;&gt;proc~ia_setup</title>
+<path fill="none" stroke="#00ffff" d="M144.4,-147.38C151.97,-145.66 160.38,-143.75 168.48,-141.91"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="169.16,-145.35 178.14,-139.72 167.61,-138.52 169.16,-145.35"/>
+</g>
+<!-- proc~bds_run -->
+<g id="proc~~iqsort~~CalledByGraph_node20" class="node">
+<title>proc~bds_run</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node20"><a xlink:href="../proc/bds_run.html" xlink:title="bds_run">
+<polygon fill="#d9534f" stroke="#d9534f" points="234,-195.77 180,-195.77 180,-173 234,-173 234,-195.77"/>
+<text text-anchor="middle" x="207" y="-180.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">bds_run</text>
+</a>
+</g>
+</g>
+<!-- proc~run&#45;&gt;proc~bds_run -->
+<g id="proc~~iqsort~~CalledByGraph_edge22" class="edge">
+<title>proc~run&#45;&gt;proc~bds_run</title>
+<path fill="none" stroke="#ff0000" d="M144.4,-162.69C152.06,-165.38 160.57,-168.38 168.76,-171.27"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="167.59,-174.57 178.19,-174.59 169.92,-167.96 167.59,-174.57"/>
+</g>
+<!-- proc~calc_drift -->
+<g id="proc~~iqsort~~CalledByGraph_node16" class="node">
+<title>proc~calc_drift</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node16"><a xlink:href="../proc/calc_drift.html" xlink:title="calc_drift">
+<polygon fill="#d9534f" stroke="#d9534f" points="434.79,-206.77 380.52,-206.77 380.52,-184 434.79,-184 434.79,-206.77"/>
+<text text-anchor="middle" x="407.65" y="-191.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">calc_drift</text>
+</a>
+</g>
+</g>
+<!-- proc~calc_drift&#45;&gt;proc~ia_calc_forces -->
+<g id="proc~~iqsort~~CalledByGraph_edge17" class="edge">
+<title>proc~calc_drift&#45;&gt;proc~ia_calc_forces</title>
+<path fill="none" stroke="#ff0000" d="M435.2,-196.17C442.51,-196.39 450.69,-196.63 458.88,-196.88"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="458.77,-200.37 468.87,-197.17 458.98,-193.38 458.77,-200.37"/>
+</g>
+<!-- program~main -->
+<g id="proc~~iqsort~~CalledByGraph_node17" class="node">
+<title>program~main</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node17"><a xlink:href="../program/main.html" xlink:title="main">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="54,-164.77 0,-164.77 0,-142 54,-142 54,-164.77"/>
+<text text-anchor="middle" x="27" y="-149.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;proc~run -->
+<g id="proc~~iqsort~~CalledByGraph_edge18" class="edge">
+<title>program~main&#45;&gt;proc~run</title>
+<path fill="none" stroke="#00ffff" d="M54.4,-153.38C61.89,-153.38 70.18,-153.38 78.2,-153.38"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="78.1,-156.89 88.1,-153.39 78.1,-149.89 78.1,-156.89"/>
+</g>
+<!-- proc~integrate_em -->
+<g id="proc~~iqsort~~CalledByGraph_node18" class="node">
+<title>proc~integrate_em</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node18"><a xlink:href="../proc/integrate_em.html" xlink:title="integrate_em">
+<polygon fill="#d9534f" stroke="#d9534f" points="344.52,-206.77 270,-206.77 270,-184 344.52,-184 344.52,-206.77"/>
+<text text-anchor="middle" x="307.26" y="-191.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">integrate_em</text>
+</a>
+</g>
+</g>
+<!-- proc~integrate_em&#45;&gt;proc~calc_drift -->
+<g id="proc~~iqsort~~CalledByGraph_edge19" class="edge">
+<title>proc~integrate_em&#45;&gt;proc~calc_drift</title>
+<path fill="none" stroke="#ff0000" d="M344.9,-195.38C352.66,-195.38 360.88,-195.38 368.69,-195.38"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="368.62,-198.89 378.62,-195.39 368.62,-191.89 368.62,-198.89"/>
+</g>
+<!-- proc~se_fval -->
+<g id="proc~~iqsort~~CalledByGraph_node19" class="node">
+<title>proc~se_fval</title>
+<g id="a_proc~~iqsort~~CalledByGraph_node19"><a xlink:href="../proc/se_fval.html" xlink:title="se_fval">
+<polygon fill="#d9534f" stroke="#d9534f" points="334.26,-165.77 280.26,-165.77 280.26,-143 334.26,-143 334.26,-165.77"/>
+<text text-anchor="middle" x="307.26" y="-150.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">se_fval</text>
+</a>
+</g>
+</g>
+<!-- proc~se_fval&#45;&gt;proc~calc_drift -->
+<g id="proc~~iqsort~~CalledByGraph_edge20" class="edge">
+<title>proc~se_fval&#45;&gt;proc~calc_drift</title>
+<path fill="none" stroke="#ff0000" d="M334.63,-165.37C345.44,-169.88 358.13,-175.17 369.83,-180.04"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="368.24,-183.17 378.82,-183.79 370.93,-176.71 368.24,-183.17"/>
+</g>
+<!-- proc~bds_run&#45;&gt;proc~integrate_em -->
+<g id="proc~~iqsort~~CalledByGraph_edge21" class="edge">
+<title>proc~bds_run&#45;&gt;proc~integrate_em</title>
+<path fill="none" stroke="#ff0000" d="M234.33,-187.33C241.76,-188.16 250.08,-189.1 258.35,-190.02"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="257.68,-193.47 268.01,-191.1 258.46,-186.51 257.68,-193.47"/>
+</g>
+</g>
+</svg>
+</div>                <script>
+                  var panprociqsortCalledByGraph = svgPanZoom('#prociqsortCalledByGraph',
+                    {zoomEnabled: true, controlIconsEnabled: true, fit: true, center: true,}
+                  );
+                </script>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#CalledByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="CalledByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="641pt" height="28pt"
+ viewBox="0.00 0.00 641.00 28.43" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(0.923937 0.923937) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 689.77,-26.77 689.77,4 -4,4"/>
+<!-- Subroutine -->
+<g id="node1" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="63.27,-22.77 0,-22.77 0,0 63.27,0 63.27,-22.77"/>
+<text text-anchor="middle" x="31.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node2" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="135.63,-22.77 81.64,-22.77 81.64,0 135.63,0 135.63,-22.77"/>
+<text text-anchor="middle" x="108.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Interface -->
+<g id="node3" class="node">
+<title>Interface</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="207.63,-22.77 153.63,-22.77 153.63,0 207.63,0 207.63,-22.77"/>
+<text text-anchor="middle" x="180.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Interface</text>
+</g>
+<!-- Type Bound Procedure -->
+<g id="node4" class="node">
+<title>Type Bound Procedure</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="347.14,-22.77 226.12,-22.77 226.12,0 347.14,0 347.14,-22.77"/>
+<text text-anchor="middle" x="286.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Type Bound Procedure</text>
+</g>
+<!-- Unknown Procedure Type -->
+<g id="node5" class="node">
+<title>Unknown Procedure Type</title>
+<polygon fill="#777777" stroke="#777777" points="499.89,-22.77 365.38,-22.77 365.38,0 499.89,0 499.89,-22.77"/>
+<text text-anchor="middle" x="432.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Unknown Procedure Type</text>
+</g>
+<!-- Program -->
+<g id="node6" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="571.63,-22.77 517.63,-22.77 517.63,0 571.63,0 571.63,-22.77"/>
+<text text-anchor="middle" x="544.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node7" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="685.77,-22.77 589.5,-22.77 589.5,0 685.77,0 685.77,-22.77"/>
+<text text-anchor="middle" x="637.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a procedure to one which it calls. Dashed 
+arrows point from an interface to procedures which implement that interface.
+This could include the module procedures in a generic interface or the
+implementation in a submodule of an interface in a parent module.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <br>
+
+
+    
+    
+
+    
+    
+
+
+
+    
+    <section>
+    <h2><span class="anchor" id="src"></span>Source Code</h2>
+    <div class="hl codehilite"><pre><span></span><span class="k">RECURSIVE SUBROUTINE </span><span class="n">iqsort</span><span class="p">(</span><span class="n">list</span><span class="p">,</span><span class="w"> </span><span class="n">order</span><span class="p">)</span>
+<span class="w">    </span><span class="c">!!  Sorts a sequence of integers</span>
+
+<span class="k">IMPLICIT NONE</span>
+
+<span class="kt">INTEGER</span><span class="p">,</span><span class="w"> </span><span class="k">DIMENSION</span><span class="w"> </span><span class="p">(:),</span><span class="w"> </span><span class="k">INTENT</span><span class="p">(</span><span class="n">IN</span><span class="w"> </span><span class="n">OUT</span><span class="p">)</span><span class="w">  </span><span class="kd">::</span><span class="w"> </span><span class="n">list</span>
+<span class="w">    </span><span class="c">!!  Sequence of integers to be sorted</span>
+<span class="kt">INTEGER</span><span class="p">,</span><span class="w"> </span><span class="k">DIMENSION</span><span class="w"> </span><span class="p">(:),</span><span class="w"> </span><span class="k">INTENT</span><span class="p">(</span><span class="n">OUT</span><span class="p">),</span><span class="w"> </span><span class="k">OPTIONAL</span><span class="w">  </span><span class="kd">::</span><span class="w"> </span><span class="n">order</span>
+<span class="w">    </span><span class="c">!!  Indices of the sorted sequence</span>
+
+<span class="c">! Local variable</span>
+<span class="kt">INTEGER</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">i</span>
+
+<span class="k">IF</span><span class="w"> </span><span class="p">(</span><span class="nb">PRESENT</span><span class="p">(</span><span class="n">order</span><span class="p">))</span><span class="w"> </span><span class="k">THEN</span>
+<span class="k">    DO </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">SIZE</span><span class="p">(</span><span class="n">list</span><span class="p">)</span>
+<span class="w">      </span><span class="n">order</span><span class="p">(</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">i</span>
+<span class="w">    </span><span class="k">END DO</span>
+<span class="k">END IF</span>
+
+<span class="k">CALL </span><span class="n">quick_sort_1</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">SIZE</span><span class="p">(</span><span class="n">list</span><span class="p">))</span>
+
+<span class="k">CONTAINS</span>
+
+<span class="k">    RECURSIVE SUBROUTINE </span><span class="n">quick_sort_1</span><span class="p">(</span><span class="n">left_end</span><span class="p">,</span><span class="w"> </span><span class="n">right_end</span><span class="p">)</span>
+<span class="w">    </span>
+<span class="w">    </span><span class="kt">INTEGER</span><span class="p">,</span><span class="w"> </span><span class="k">INTENT</span><span class="p">(</span><span class="n">IN</span><span class="p">)</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">left_end</span><span class="p">,</span><span class="w"> </span><span class="n">right_end</span>
+<span class="w">    </span>
+<span class="w">    </span><span class="c">!     Local variables</span>
+<span class="w">    </span><span class="kt">INTEGER</span><span class="w">             </span><span class="kd">::</span><span class="w"> </span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">j</span><span class="p">,</span><span class="w"> </span><span class="n">itemp</span>
+<span class="w">    </span><span class="kt">INTEGER</span><span class="w">             </span><span class="kd">::</span><span class="w"> </span><span class="n">reference</span><span class="p">,</span><span class="w"> </span><span class="n">temp</span>
+<span class="w">    </span><span class="kt">INTEGER</span><span class="p">,</span><span class="w"> </span><span class="k">PARAMETER</span><span class="w">  </span><span class="kd">::</span><span class="w"> </span><span class="n">max_simple_sort_size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">8</span>
+<span class="w">    </span>
+<span class="w">    </span><span class="k">IF</span><span class="w"> </span><span class="p">(</span><span class="n">right_end</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">left_end</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">max_simple_sort_size</span><span class="p">)</span><span class="w"> </span><span class="k">THEN</span>
+<span class="w">        </span><span class="c">! Use interchange sort for small lists</span>
+<span class="w">        </span><span class="k">CALL </span><span class="n">interchange_sort</span><span class="p">(</span><span class="n">left_end</span><span class="p">,</span><span class="w"> </span><span class="n">right_end</span><span class="p">)</span>
+<span class="w">    </span>
+<span class="w">    </span><span class="k">ELSE</span>
+<span class="w">        </span><span class="c">! Use partition (&quot;quick&quot;) sort</span>
+<span class="w">        </span><span class="n">reference</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">list</span><span class="p">((</span><span class="n">left_end</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">right_end</span><span class="p">)</span><span class="o">/</span><span class="mi">2</span><span class="p">)</span>
+<span class="w">        </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">left_end</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">j</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">right_end</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">    </span>
+<span class="w">        </span><span class="k">DO</span>
+<span class="w">            </span><span class="c">! Scan list from left end until element &gt;= reference is found</span>
+<span class="w">            </span><span class="k">DO</span>
+<span class="k">                </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">                </span><span class="k">IF</span><span class="w"> </span><span class="p">(</span><span class="n">list</span><span class="p">(</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="n">reference</span><span class="p">)</span><span class="w"> </span><span class="k">EXIT</span>
+<span class="k">            END DO</span>
+<span class="w">            </span><span class="c">! Scan list from right end until element &lt;= reference is found</span>
+<span class="w">            </span><span class="k">DO</span>
+<span class="k">                </span><span class="n">j</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">j</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">                </span><span class="k">IF</span><span class="w"> </span><span class="p">(</span><span class="n">list</span><span class="p">(</span><span class="n">j</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">reference</span><span class="p">)</span><span class="w"> </span><span class="k">EXIT</span>
+<span class="k">            END DO</span>
+<span class="k">    </span>
+<span class="k">            IF</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">j</span><span class="p">)</span><span class="w"> </span><span class="k">THEN</span>
+<span class="w">                </span><span class="c">! Swap two out-of-order elements</span>
+<span class="w">                </span><span class="n">temp</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">list</span><span class="p">(</span><span class="n">i</span><span class="p">);</span><span class="w"> </span><span class="n">list</span><span class="p">(</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">list</span><span class="p">(</span><span class="n">j</span><span class="p">);</span><span class="w"> </span><span class="n">list</span><span class="p">(</span><span class="n">j</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">temp</span>
+<span class="w">                </span><span class="k">IF</span><span class="w"> </span><span class="p">(</span><span class="nb">PRESENT</span><span class="p">(</span><span class="n">order</span><span class="p">))</span><span class="w"> </span><span class="k">THEN</span>
+<span class="k">                    </span><span class="n">itemp</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">order</span><span class="p">(</span><span class="n">i</span><span class="p">);</span><span class="w"> </span><span class="n">order</span><span class="p">(</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">order</span><span class="p">(</span><span class="n">j</span><span class="p">);</span><span class="w"> </span><span class="n">order</span><span class="p">(</span><span class="n">j</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">itemp</span>
+<span class="w">                </span><span class="k">END IF</span>
+<span class="k">            ELSE IF</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">j</span><span class="p">)</span><span class="w"> </span><span class="k">THEN</span>
+<span class="k">                </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">                </span><span class="k">EXIT</span>
+<span class="k">            ELSE</span>
+<span class="k">                EXIT</span>
+<span class="k">            END IF</span>
+<span class="k">        END DO</span>
+<span class="k">    </span>
+<span class="k">        IF</span><span class="w"> </span><span class="p">(</span><span class="n">left_end</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">j</span><span class="p">)</span><span class="w"> </span><span class="k">CALL </span><span class="n">quick_sort_1</span><span class="p">(</span><span class="n">left_end</span><span class="p">,</span><span class="w"> </span><span class="n">j</span><span class="p">)</span>
+<span class="w">        </span><span class="k">IF</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">right_end</span><span class="p">)</span><span class="w"> </span><span class="k">CALL </span><span class="n">quick_sort_1</span><span class="p">(</span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">right_end</span><span class="p">)</span>
+<span class="w">    </span><span class="k">END IF</span>
+<span class="k">    </span>
+<span class="k">    END SUBROUTINE </span><span class="n">quick_sort_1</span>
+
+
+<span class="w">    </span><span class="k">SUBROUTINE </span><span class="n">interchange_sort</span><span class="p">(</span><span class="n">left_end</span><span class="p">,</span><span class="w"> </span><span class="n">right_end</span><span class="p">)</span>
+<span class="w">    </span>
+<span class="w">    </span><span class="kt">INTEGER</span><span class="p">,</span><span class="w"> </span><span class="k">INTENT</span><span class="p">(</span><span class="n">IN</span><span class="p">)</span><span class="w"> </span><span class="kd">::</span><span class="w"> </span><span class="n">left_end</span><span class="p">,</span><span class="w"> </span><span class="n">right_end</span>
+<span class="w">    </span>
+<span class="w">    </span><span class="c">!     Local variables</span>
+<span class="w">    </span><span class="kt">INTEGER</span><span class="w">             </span><span class="kd">::</span><span class="w"> </span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">j</span><span class="p">,</span><span class="w"> </span><span class="n">itemp</span>
+<span class="w">    </span><span class="kt">INTEGER</span><span class="w">                </span><span class="kd">::</span><span class="w"> </span><span class="n">temp</span>
+<span class="w">    </span>
+<span class="w">    </span><span class="k">DO </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">left_end</span><span class="p">,</span><span class="w"> </span><span class="n">right_end</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="k">DO </span><span class="n">j</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">right_end</span>
+<span class="w">            </span><span class="k">IF</span><span class="w"> </span><span class="p">(</span><span class="n">list</span><span class="p">(</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">list</span><span class="p">(</span><span class="n">j</span><span class="p">))</span><span class="w"> </span><span class="k">THEN</span>
+<span class="k">                </span><span class="n">temp</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">list</span><span class="p">(</span><span class="n">i</span><span class="p">);</span><span class="w"> </span><span class="n">list</span><span class="p">(</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">list</span><span class="p">(</span><span class="n">j</span><span class="p">);</span><span class="w"> </span><span class="n">list</span><span class="p">(</span><span class="n">j</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">temp</span>
+<span class="w">                </span><span class="k">IF</span><span class="w"> </span><span class="p">(</span><span class="nb">PRESENT</span><span class="p">(</span><span class="n">order</span><span class="p">))</span><span class="w"> </span><span class="k">THEN</span>
+<span class="k">                    </span><span class="n">itemp</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">order</span><span class="p">(</span><span class="n">i</span><span class="p">);</span><span class="w"> </span><span class="n">order</span><span class="p">(</span><span class="n">i</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">order</span><span class="p">(</span><span class="n">j</span><span class="p">);</span><span class="w"> </span><span class="n">order</span><span class="p">(</span><span class="n">j</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">itemp</span>
+<span class="w">                </span><span class="k">END IF</span>
+<span class="k">            END IF</span>
+<span class="k">        END DO</span>
+<span class="k">    END DO</span>
+<span class="k">    </span>
+<span class="k">    END SUBROUTINE </span><span class="n">interchange_sort</span>
+
+<span class="k">END SUBROUTINE </span><span class="n">iqsort</span>
+</pre></div>
+
+    </section>
+    <br>
+    
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              brownpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,3228 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for brownpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>vector_m &ndash; brownpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">brownpak <small>0.7</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="../page/index.html">User Guide</a></li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>vector_m
+      <small>Module</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 6.8% of total for modules and submodules.">498 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/vector_m.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/vector_m.f90.html'>vector_m.f90</a></li>
+            <li class="breadcrumb-item active" aria-current="page">vector_m</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+
+  <div class="row">
+    <div class="col-md-3">
+        <div id="sidebar">
+      <h3>Contents</h3>
+  
+  
+  
+  
+  
+  
+  
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#inters-0"
+         aria-expanded="false" aria-controls="inters-0">
+         <h4 class="card-header bg-primary text-white">Interfaces</h4>
+      </a>
+      <div id="inters-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/vector_m.html#interface-ivector_init">ivector_init</a>
+            <a class="list-group-item" href="../module/vector_m.html#interface-dvector_init">dvector_init</a>
+            <a class="list-group-item" href="../module/vector_m.html#interface-assignment%28%3D%29">assignment(=)</a>
+        </div>
+      </div>
+    </div>
+
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#types-0"
+         aria-expanded="false" aria-controls="types-0">
+         <h4 class="card-header bg-primary text-white">Derived Types</h4>
+      </a>
+      <div id="types-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/vector_m.html#type-ivector_t">ivector_t</a>
+            <a class="list-group-item" href="../module/vector_m.html#type-dvector_t">dvector_t</a>
+        </div>
+      </div>
+    </div>
+
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#funcs-0"
+         aria-expanded="false" aria-controls="funcs-0">
+         <h4 class="card-header bg-primary text-white">Functions</h4>
+      </a>
+      <div id="funcs-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_get_len">ivector_get_len</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_get_len">dvector_get_len</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_get_val">ivector_get_val</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_get_val">dvector_get_val</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_pop">ivector_pop</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_pop">dvector_pop</a>
+        </div>
+      </div>
+    </div>
+
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#subs-0"
+         aria-expanded="false" aria-controls="subs-0">
+         <h4 class="card-header bg-primary text-white">Subroutines</h4>
+      </a>
+      <div id="subs-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_init">ivector_init</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_init">dvector_init</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_from_array">ivector_from_array</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_from_array">dvector_from_array</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_delete">ivector_delete</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_delete">dvector_delete</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_clear">ivector_clear</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_clear">dvector_clear</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_assign">ivector_assign</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_assign">dvector_assign</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-i_dvector_assign">i_dvector_assign</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_set_val">ivector_set_val</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_set_val">dvector_set_val</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_append">ivector_append</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_append">dvector_append</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_get_data">ivector_get_data</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_get_data">dvector_get_data</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_resize">ivector_resize</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_resize">dvector_resize</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_shrink_to_fit">ivector_shrink_to_fit</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_shrink_to_fit">dvector_shrink_to_fit</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_sort">ivector_sort</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_sort">dvector_sort</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_unique">ivector_unique</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_unique">dvector_unique</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-ivector_print">ivector_print</a>
+            <a class="list-group-item" href="../module/vector_m.html#proc-dvector_print">dvector_print</a>
+        </div>
+      </div>
+    </div>
+
+  
+  
+  
+  
+  
+  
+  
+
+
+  </div>
+
+    </div>
+
+    <div class="col-md-9" id='text'>
+      <p>Implements a vector as an extendable array.</p>
+<br>          <div class="card mb-4">
+      <h3 class="card-header card-title bg-light">Uses</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <ul class="list-inline">
+                  <li class="list-inline-item"><a href='constants_m.html'>constants_m</a></li>
+                  <li class="list-inline-item"><a href='qsort_m.html'>qsort_m</a></li>
+              </ul>
+            </li>
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~vector_m~~UsesGraph Pages: 1 -->
+<svg id="modulevector_mUsesGraph" width="384pt" height="50pt"
+ viewBox="0.00 0.00 383.81 49.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~vector_m~~UsesGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 45.77)">
+<title>module~~vector_m~~UsesGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-45.77 379.81,-45.77 379.81,4 -4,4"/>
+<!-- module~vector_m -->
+<g id="module~~vector_m~~UsesGraph_node1" class="node">
+<title>module~vector_m</title>
+<polygon fill="none" stroke="black" points="375.81,-41.77 320.04,-41.77 320.04,-19 375.81,-19 375.81,-41.77"/>
+<text text-anchor="middle" x="347.92" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50">vector_m</text>
+</g>
+<!-- module~constants_m -->
+<g id="module~~vector_m~~UsesGraph_node2" class="node">
+<title>module~constants_m</title>
+<g id="a_module~~vector_m~~UsesGraph_node2"><a xlink:href="../module/constants_m.html" xlink:title="constants_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="194.04,-41.77 121.77,-41.77 121.77,-19 194.04,-19 194.04,-41.77"/>
+<text text-anchor="middle" x="157.91" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">constants_m</text>
+</a>
+</g>
+</g>
+<!-- module~vector_m&#45;&gt;module~constants_m -->
+<g id="module~~vector_m~~UsesGraph_edge1" class="edge">
+<title>module~vector_m&#45;&gt;module~constants_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M319.69,-30.91C308.63,-31.1 295.72,-31.29 284.04,-31.39 260.04,-31.58 254.04,-31.55 230.04,-31.39 222.15,-31.33 213.77,-31.24 205.63,-31.14"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="205.92,-27.64 195.88,-31 205.83,-34.64 205.92,-27.64"/>
+</g>
+<!-- module~qsort_m -->
+<g id="module~~vector_m~~UsesGraph_node3" class="node">
+<title>module~qsort_m</title>
+<g id="a_module~~vector_m~~UsesGraph_node3"><a xlink:href="../module/qsort_m.html" xlink:title="qsort_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="284.04,-22.77 230.04,-22.77 230.04,0 284.04,0 284.04,-22.77"/>
+<text text-anchor="middle" x="257.04" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">qsort_m</text>
+</a>
+</g>
+</g>
+<!-- module~vector_m&#45;&gt;module~qsort_m -->
+<g id="module~~vector_m~~UsesGraph_edge2" class="edge">
+<title>module~vector_m&#45;&gt;module~qsort_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M319.77,-24.58C312.14,-22.95 303.7,-21.15 295.57,-19.41"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="296.41,-16.01 285.9,-17.34 294.94,-22.85 296.41,-16.01"/>
+</g>
+<!-- iso_fortran_env -->
+<g id="module~~vector_m~~UsesGraph_node4" class="node">
+<title>iso_fortran_env</title>
+<g id="a_module~~vector_m~~UsesGraph_node4"><a xlink:href="http://fortranwiki.org/fortran/show/iso_fortran_env" xlink:title="iso_fortran_env">
+<polygon fill="#337ab7" stroke="#337ab7" points="85.77,-41.77 0,-41.77 0,-19 85.77,-19 85.77,-41.77"/>
+<text text-anchor="middle" x="42.88" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">iso_fortran_env</text>
+</a>
+</g>
+</g>
+<!-- module~constants_m&#45;&gt;iso_fortran_env -->
+<g id="module~~vector_m~~UsesGraph_edge3" class="edge">
+<title>module~constants_m&#45;&gt;iso_fortran_env</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M121.45,-30.39C113.8,-30.39 105.54,-30.39 97.37,-30.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="97.45,-26.89 87.45,-30.39 97.45,-33.89 97.45,-26.89"/>
+</g>
+<!-- module~qsort_m&#45;&gt;module~constants_m -->
+<g id="module~~vector_m~~UsesGraph_edge4" class="edge">
+<title>module~qsort_m&#45;&gt;module~constants_m</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M229.75,-16.53C222.26,-17.99 213.86,-19.64 205.54,-21.26"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="204.96,-17.81 195.82,-23.16 206.3,-24.68 204.96,-17.81"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsesGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsesGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+          <div class="card">
+      <h3 class="card-header card-title bg-light">Used by</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~vector_m~~UsedByGraph Pages: 1 -->
+<svg id="modulevector_mUsedByGraph" width="641pt" height="135pt"
+ viewBox="0.00 0.00 641.00 135.25" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~vector_m~~UsedByGraph" class="graph" transform="scale(0.811013 0.811013) rotate(0) translate(4 162.77)">
+<title>module~~vector_m~~UsedByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-162.77 786.37,-162.77 786.37,4 -4,4"/>
+<!-- module~vector_m -->
+<g id="module~~vector_m~~UsedByGraph_node1" class="node">
+<title>module~vector_m</title>
+<polygon fill="none" stroke="black" points="55.77,-80.77 0,-80.77 0,-58 55.77,-58 55.77,-80.77"/>
+<text text-anchor="middle" x="27.89" y="-65.04" font-family="Helvetica,sans-Serif" font-size="10.50">vector_m</text>
+</g>
+<!-- module~aabbtree_m -->
+<g id="module~~vector_m~~UsedByGraph_node2" class="node">
+<title>module~aabbtree_m</title>
+<g id="a_module~~vector_m~~UsedByGraph_node2"><a xlink:href="../module/aabbtree_m.html" xlink:title="aabbtree_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="264.44,-158.77 195.17,-158.77 195.17,-136 264.44,-136 264.44,-158.77"/>
+<text text-anchor="middle" x="229.8" y="-143.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_m</text>
+</a>
+</g>
+</g>
+<!-- module~aabbtree_m&#45;&gt;module~vector_m -->
+<g id="module~~vector_m~~UsedByGraph_edge1" class="edge">
+<title>module~aabbtree_m&#45;&gt;module~vector_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M194.67,-142.99C173.82,-139.87 146.73,-135.05 123.28,-128.38"/>
+</g>
+<!-- module~cell_list_m -->
+<g id="module~~vector_m~~UsedByGraph_node3" class="node">
+<title>module~cell_list_m</title>
+<g id="a_module~~vector_m~~UsedByGraph_node3"><a xlink:href="../module/cell_list_m.html" xlink:title="cell_list_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="152.79,-100.77 91.77,-100.77 91.77,-78 152.79,-78 152.79,-100.77"/>
+<text text-anchor="middle" x="122.28" y="-85.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">cell_list_m</text>
+</a>
+</g>
+</g>
+<!-- module~cell_list_m&#45;&gt;module~vector_m -->
+<g id="module~~vector_m~~UsedByGraph_edge2" class="edge">
+<title>module~cell_list_m&#45;&gt;module~vector_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M91.28,-82.89C83.62,-81.23 75.27,-79.43 67.25,-77.69"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="68.23,-74.32 57.71,-75.62 66.74,-81.16 68.23,-74.32"/>
+</g>
+<!-- module~connectivity_m -->
+<g id="module~~vector_m~~UsedByGraph_node4" class="node">
+<title>module~connectivity_m</title>
+<g id="a_module~~vector_m~~UsedByGraph_node4"><a xlink:href="../module/connectivity_m.html" xlink:title="connectivity_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="270.81,-61.77 188.79,-61.77 188.79,-39 270.81,-39 270.81,-61.77"/>
+<text text-anchor="middle" x="229.8" y="-46.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">connectivity_m</text>
+</a>
+</g>
+</g>
+<!-- module~connectivity_m&#45;&gt;module~vector_m -->
+<g id="module~~vector_m~~UsedByGraph_edge3" class="edge">
+<title>module~connectivity_m&#45;&gt;module~vector_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M188.34,-54.23C152.98,-57.59 101.99,-62.44 67.26,-65.74"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="67.28,-62.22 57.66,-66.65 67.94,-69.19 67.28,-62.22"/>
+</g>
+<!-- module~table_m -->
+<g id="module~~vector_m~~UsedByGraph_node6" class="node">
+<title>module~table_m</title>
+<g id="a_module~~vector_m~~UsedByGraph_node6"><a xlink:href="../module/table_m.html" xlink:title="table_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="149.28,-22.77 95.28,-22.77 95.28,0 149.28,0 149.28,-22.77"/>
+<text text-anchor="middle" x="122.28" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">table_m</text>
+</a>
+</g>
+</g>
+<!-- module~connectivity_m&#45;&gt;module~table_m -->
+<g id="module~~vector_m~~UsedByGraph_edge11" class="edge">
+<title>module~connectivity_m&#45;&gt;module~table_m</title>
+<path fill="none" stroke="#cc00ff" stroke-dasharray="5,2" d="M196.85,-38.58C185.24,-34.29 172.03,-29.4 160.04,-24.97"/>
+<polygon fill="#cc00ff" stroke="#cc00ff" points="161.46,-21.76 150.87,-21.58 159.03,-28.33 161.46,-21.76"/>
+</g>
+<!-- module~pairtab_m -->
+<g id="module~~vector_m~~UsedByGraph_node5" class="node">
+<title>module~pairtab_m</title>
+<g id="a_module~~vector_m~~UsedByGraph_node5"><a xlink:href="../module/pairtab_m.html" xlink:title="pairtab_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="373.83,-61.77 314.31,-61.77 314.31,-39 373.83,-39 373.83,-61.77"/>
+<text text-anchor="middle" x="344.07" y="-46.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">pairtab_m</text>
+</a>
+</g>
+</g>
+<!-- module~pairtab_m&#45;&gt;module~vector_m -->
+<g id="module~~vector_m~~UsedByGraph_edge4" class="edge">
+<title>module~pairtab_m&#45;&gt;module~vector_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M121.28,-128.38C94.31,-120.72 67.78,-102.34 50.12,-88.11"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="52.82,-85.81 42.9,-82.1 48.34,-91.19 52.82,-85.81"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M228.8,-108.39C182.4,-119.6 169.19,-141.44 123.28,-128.38"/>
+</g>
+<!-- module~pairtab_m&#45;&gt;module~aabbtree_m -->
+<g id="module~~vector_m~~UsedByGraph_edge6" class="edge">
+<title>module~pairtab_m&#45;&gt;module~aabbtree_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M332.77,-62.18C319.37,-77.15 294.8,-103.33 270.81,-122.39 267.77,-124.8 264.48,-127.18 261.14,-129.45"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="259.52,-126.33 253.03,-134.7 263.32,-132.21 259.52,-126.33"/>
+</g>
+<!-- module~pairtab_m&#45;&gt;module~cell_list_m -->
+<g id="module~~vector_m~~UsedByGraph_edge8" class="edge">
+<title>module~pairtab_m&#45;&gt;module~cell_list_m</title>
+<path fill="none" stroke="#cbff00" stroke-dasharray="5,2" d="M326.59,-62.16C305.55,-76.38 267.48,-99.52 230.8,-108.39"/>
+<path fill="none" stroke="#cbff00" stroke-dasharray="5,2" d="M228.8,-108.39C207.37,-113.56 183.19,-109.89 163.39,-104.44"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="164.62,-101.15 154.03,-101.61 162.6,-107.85 164.62,-101.15"/>
+</g>
+<!-- module~pairtab_m&#45;&gt;module~connectivity_m -->
+<g id="module~~vector_m~~UsedByGraph_edge9" class="edge">
+<title>module~pairtab_m&#45;&gt;module~connectivity_m</title>
+<path fill="none" stroke="#00ff66" stroke-dasharray="5,2" d="M313.87,-50.39C304.32,-50.39 293.42,-50.39 282.72,-50.39"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="282.78,-46.89 272.78,-50.39 282.78,-53.89 282.78,-46.89"/>
+</g>
+<!-- module~pairtab_m&#45;&gt;module~table_m -->
+<g id="module~~vector_m~~UsedByGraph_edge13" class="edge">
+<title>module~pairtab_m&#45;&gt;module~table_m</title>
+<path fill="none" stroke="#cc00ff" stroke-dasharray="5,2" d="M320.17,-38.63C297.99,-28.17 263.08,-14.12 230.8,-11.39"/>
+</g>
+<!-- module~table_m&#45;&gt;module~vector_m -->
+<g id="module~~vector_m~~UsedByGraph_edge5" class="edge">
+<title>module~table_m&#45;&gt;module~vector_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M102.58,-23.12C89.56,-31.3 71.95,-42.35 57.21,-51.6"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="55.45,-48.58 48.84,-56.86 59.17,-54.51 55.45,-48.58"/>
+</g>
+<!-- module~aabbtree_sm -->
+<g id="module~~vector_m~~UsedByGraph_node7" class="node">
+<title>module~aabbtree_sm</title>
+<g id="a_module~~vector_m~~UsedByGraph_node7"><a xlink:href="../module/aabbtree_sm.html" xlink:title="aabbtree_sm">
+<polygon fill="#5bc0de" stroke="#5bc0de" points="381.33,-158.77 306.81,-158.77 306.81,-136 381.33,-136 381.33,-158.77"/>
+<text text-anchor="middle" x="344.07" y="-143.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_sm</text>
+</a>
+</g>
+</g>
+<!-- module~aabbtree_sm&#45;&gt;module~aabbtree_m -->
+<g id="module~~vector_m~~UsedByGraph_edge7" class="edge">
+<title>module~aabbtree_sm&#45;&gt;module~aabbtree_m</title>
+<path fill="none" stroke="#ff0000" d="M306.62,-147.38C296.85,-147.38 286.17,-147.38 275.99,-147.38"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="276.3,-143.89 266.3,-147.39 276.3,-150.89 276.3,-143.89"/>
+</g>
+<!-- module~interaction_m -->
+<g id="module~~vector_m~~UsedByGraph_node8" class="node">
+<title>module~interaction_m</title>
+<g id="a_module~~vector_m~~UsedByGraph_node8"><a xlink:href="../module/interaction_m.html" xlink:title="interaction_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="493.35,-41.77 417.33,-41.77 417.33,-19 493.35,-19 493.35,-41.77"/>
+<text text-anchor="middle" x="455.34" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">interaction_m</text>
+</a>
+</g>
+</g>
+<!-- module~interaction_m&#45;&gt;module~pairtab_m -->
+<g id="module~~vector_m~~UsedByGraph_edge10" class="edge">
+<title>module~interaction_m&#45;&gt;module~pairtab_m</title>
+<path fill="none" stroke="#0066ff" stroke-dasharray="5,2" d="M417.04,-37.21C406.89,-39.07 395.85,-41.09 385.53,-42.98"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="384.97,-39.52 375.76,-44.77 386.23,-46.41 384.97,-39.52"/>
+</g>
+<!-- module~interaction_m&#45;&gt;module~table_m -->
+<g id="module~~vector_m~~UsedByGraph_edge12" class="edge">
+<title>module~interaction_m&#45;&gt;module~table_m</title>
+<path fill="none" stroke="#cc00ff" stroke-dasharray="5,2" d="M228.8,-11.39C206.22,-9.47 180.82,-9.41 160.6,-9.85"/>
+<polygon fill="#cc00ff" stroke="#cc00ff" points="160.76,-6.35 150.86,-10.12 160.96,-13.34 160.76,-6.35"/>
+<path fill="none" stroke="#cc00ff" stroke-dasharray="5,2" d="M417.16,-27.22C372.8,-23.44 296.39,-16.94 230.8,-11.39"/>
+</g>
+<!-- module~bd_solver_m -->
+<g id="module~~vector_m~~UsedByGraph_node9" class="node">
+<title>module~bd_solver_m</title>
+<g id="a_module~~vector_m~~UsedByGraph_node9"><a xlink:href="../module/bd_solver_m.html" xlink:title="bd_solver_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="602.37,-22.77 529.35,-22.77 529.35,0 602.37,0 602.37,-22.77"/>
+<text text-anchor="middle" x="565.86" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">bd_solver_m</text>
+</a>
+</g>
+</g>
+<!-- module~bd_solver_m&#45;&gt;module~interaction_m -->
+<g id="module~~vector_m~~UsedByGraph_edge14" class="edge">
+<title>module~bd_solver_m&#45;&gt;module~interaction_m</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M529.03,-17.66C521.3,-19.01 513.02,-20.46 504.9,-21.88"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="504.36,-18.42 495.12,-23.6 505.57,-25.32 504.36,-18.42"/>
+</g>
+<!-- module~setup_m -->
+<g id="module~~vector_m~~UsedByGraph_node10" class="node">
+<title>module~setup_m</title>
+<g id="a_module~~vector_m~~UsedByGraph_node10"><a xlink:href="../module/setup_m.html" xlink:title="setup_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="692.37,-41.77 638.37,-41.77 638.37,-19 692.37,-19 692.37,-41.77"/>
+<text text-anchor="middle" x="665.37" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">setup_m</text>
+</a>
+</g>
+</g>
+<!-- module~setup_m&#45;&gt;module~interaction_m -->
+<g id="module~~vector_m~~UsedByGraph_edge15" class="edge">
+<title>module~setup_m&#45;&gt;module~interaction_m</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M638.13,-30.9C627.09,-31.1 614.1,-31.29 602.37,-31.39 569.92,-31.65 561.8,-31.61 529.35,-31.39 521.42,-31.33 513.01,-31.24 504.83,-31.14"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="505.04,-27.64 494.99,-31.01 504.95,-34.64 505.04,-27.64"/>
+</g>
+<!-- module~setup_m&#45;&gt;module~bd_solver_m -->
+<g id="module~~vector_m~~UsedByGraph_edge16" class="edge">
+<title>module~setup_m&#45;&gt;module~bd_solver_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M637.98,-25.24C630.54,-23.79 622.2,-22.17 613.93,-20.56"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="614.76,-17.15 604.27,-18.68 613.42,-24.02 614.76,-17.15"/>
+</g>
+<!-- program~main -->
+<g id="module~~vector_m~~UsedByGraph_node11" class="node">
+<title>program~main</title>
+<g id="a_module~~vector_m~~UsedByGraph_node11"><a xlink:href="../program/main.html" xlink:title="main">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="782.37,-41.77 728.37,-41.77 728.37,-19 782.37,-19 782.37,-41.77"/>
+<text text-anchor="middle" x="755.37" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;module~setup_m -->
+<g id="module~~vector_m~~UsedByGraph_edge17" class="edge">
+<title>program~main&#45;&gt;module~setup_m</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M727.97,-30.39C720.48,-30.39 712.19,-30.39 704.17,-30.39"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="704.27,-26.89 694.27,-30.39 704.27,-33.89 704.27,-26.89"/>
+</g>
+</g>
+</svg>
+</div>                <script>
+                  var panmodulevector_mUsedByGraph = svgPanZoom('#modulevector_mUsedByGraph',
+                    {zoomEnabled: true, controlIconsEnabled: true, fit: true, center: true,}
+                  );
+                </script>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsedByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsedByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+      <br>
+
+
+
+
+        <section>
+          <h2>Interfaces</h2>
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-ivector_init"></span>
+      <h3>public        interface <a href='../interface/ivector_init.html'>ivector_init</a> 
+      </h3>
+    </div>
+    <ul class="list-group">
+          <li class="list-group-item">
+                <h3>
+    public  interface <a href='../interface/ivector_init.html'>ivector_init</a>()  
+
+    </h3>
+    
+  
+
+  <h4>Arguments</h4>
+    <em>None</em>
+
+          </li>
+          <li class="list-group-item">
+                <h3>
+    public  subroutine <a href='../proc/ivector_from_array.html'>ivector_from_array</a>(this, x)  
+
+    </h3>
+    
+  <p>Creates an <em>ivector</em> with all elements from an array</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~105"></span>
+              type(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-x~3"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(:)
+            </td>
+            <td>::</td>
+            <td><strong>x</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+          </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-dvector_init"></span>
+      <h3>public        interface <a href='../interface/dvector_init.html'>dvector_init</a> 
+      </h3>
+    </div>
+    <ul class="list-group">
+          <li class="list-group-item">
+                <h3>
+    public  interface <a href='../interface/dvector_init.html'>dvector_init</a>()  
+
+    </h3>
+    
+  
+
+  <h4>Arguments</h4>
+    <em>None</em>
+
+          </li>
+          <li class="list-group-item">
+                <h3>
+    public  subroutine <a href='../proc/dvector_from_array.html'>dvector_from_array</a>(this, x)  
+
+    </h3>
+    
+  <p>Creates a <em>dvector</em> with all elements from an array</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~106"></span>
+              type(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-x~4"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(:)
+            </td>
+            <td>::</td>
+            <td><strong>x</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+          </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-assignment%28%3D%29"></span>
+      <h3>public        interface <a href='../interface/assignment(=).html'>assignment(=)</a> 
+      </h3>
+    </div>
+    <ul class="list-group">
+          <li class="list-group-item">
+                <h3>
+    public  subroutine <a href='../proc/ivector_assign.html'>ivector_assign</a>(this, other)  
+
+    </h3>
+    
+  <p>Copies the contents of <em>ivector</em> <code>other</code> to <em>ivector</em> <code>this</code></p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~111"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-other~3"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>other</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+          </li>
+          <li class="list-group-item">
+                <h3>
+    public  subroutine <a href='../proc/dvector_assign.html'>dvector_assign</a>(this, other)  
+
+    </h3>
+    
+  <p>Copies the contents of <em>dvector</em> <code>other</code> to <em>dvector</em> <code>this</code></p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~112"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-other~4"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>other</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+          </li>
+          <li class="list-group-item">
+                <h3>
+    public  subroutine <a href='../proc/i_dvector_assign.html'>i_dvector_assign</a>(this, other)  
+
+    </h3>
+    
+  <p>Copies the contents of <em>ivector</em> <code>other</code> to <em>dvector</em> <code>this</code>. Integers
+are cast to reals.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~113"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-other~5"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>other</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+          </li>
+    </ul>
+  </div>
+
+        </section>
+        <br>
+
+
+        <section>
+          <h2>Derived Types</h2>
+              <div class="card">
+    <div class="card-header codesum">
+      <span class="anchor" id="type-ivector_t"></span>
+      <h3>
+        type, public&nbsp;::&nbsp;
+        <a href='../type/ivector_t.html'>ivector_t</a>
+        
+      </h3>
+    </div>
+    <div class="card-body">
+      
+
+        <h4>Components</h4>
+          <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Visibility</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+<th></th><th scope="col">Initial</th>        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-len_init"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>len_init</strong></td>
+<td> =</td>
+                <td>8</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-len"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>len</strong></td>
+<td> =</td>
+                <td>0</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-len_max"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>len_max</strong></td>
+<td> =</td>
+                <td>16</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-buffer~2"></span>
+              integer,
+            </td>
+              <td>public,</td>
+            <td>
+              dimension(:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>buffer</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+
+
+        <h4>Type-Bound Procedures</h4>
+        <table class="table table-striped varlist">
+          <tbody>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/ivector_t.html#boundprocedure-delete~4'>delete</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/ivector_delete.html'>ivector_delete</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/ivector_t.html#boundprocedure-clear~4'>clear</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/ivector_clear.html'>ivector_clear</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/ivector_t.html#boundprocedure-get_val~2'>get_val</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/ivector_get_val.html'>ivector_get_val</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/ivector_t.html#boundprocedure-set_val~2'>set_val</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/ivector_set_val.html'>ivector_set_val</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/ivector_t.html#boundprocedure-get_data'>get_data</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/ivector_get_data.html'>ivector_get_data</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/ivector_t.html#boundprocedure-append~2'>append</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/ivector_append.html'>ivector_append</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/ivector_t.html#boundprocedure-pop'>pop</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/ivector_pop.html'>ivector_pop</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/ivector_t.html#boundprocedure-resize'>resize</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/ivector_resize.html'>ivector_resize</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/ivector_t.html#boundprocedure-shrink_to_fit~2'>shrink_to_fit</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/ivector_shrink_to_fit.html'>ivector_shrink_to_fit</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/ivector_t.html#boundprocedure-sort'>sort</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/ivector_sort.html'>ivector_sort</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/ivector_t.html#boundprocedure-unique'>unique</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/ivector_unique.html'>ivector_unique</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/ivector_t.html#boundprocedure-print~4'>print</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/ivector_print.html'>ivector_print</a></td>
+                  <td></td>
+              </tr>
+          </tbody>
+        </table>
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum">
+      <span class="anchor" id="type-dvector_t"></span>
+      <h3>
+        type, public&nbsp;::&nbsp;
+        <a href='../type/dvector_t.html'>dvector_t</a>
+        
+      </h3>
+    </div>
+    <div class="card-body">
+      
+
+        <h4>Components</h4>
+          <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Visibility</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+<th></th><th scope="col">Initial</th>        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-len_init~2"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>len_init</strong></td>
+<td> =</td>
+                <td>8</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-len~2"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>len</strong></td>
+<td> =</td>
+                <td>0</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-len_max~2"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>len_max</strong></td>
+<td> =</td>
+                <td>16</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-buffer~3"></span>
+              real(kind=rp),
+            </td>
+              <td>public,</td>
+            <td>
+              dimension(:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>buffer</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+
+
+        <h4>Type-Bound Procedures</h4>
+        <table class="table table-striped varlist">
+          <tbody>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/dvector_t.html#boundprocedure-delete~5'>delete</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/dvector_delete.html'>dvector_delete</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/dvector_t.html#boundprocedure-clear~5'>clear</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/dvector_clear.html'>dvector_clear</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/dvector_t.html#boundprocedure-get_val~3'>get_val</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/dvector_get_val.html'>dvector_get_val</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/dvector_t.html#boundprocedure-set_val~3'>set_val</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/dvector_set_val.html'>dvector_set_val</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/dvector_t.html#boundprocedure-get_data~2'>get_data</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/dvector_get_data.html'>dvector_get_data</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/dvector_t.html#boundprocedure-append~3'>append</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/dvector_append.html'>dvector_append</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/dvector_t.html#boundprocedure-pop~2'>pop</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/dvector_pop.html'>dvector_pop</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/dvector_t.html#boundprocedure-resize~2'>resize</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/dvector_resize.html'>dvector_resize</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/dvector_t.html#boundprocedure-shrink_to_fit~3'>shrink_to_fit</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/dvector_shrink_to_fit.html'>dvector_shrink_to_fit</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/dvector_t.html#boundprocedure-sort~2'>sort</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/dvector_sort.html'>dvector_sort</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/dvector_t.html#boundprocedure-unique~2'>unique</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/dvector_unique.html'>dvector_unique</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/dvector_t.html#boundprocedure-print~5'>print</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/dvector_print.html'>dvector_print</a></td>
+                  <td></td>
+              </tr>
+          </tbody>
+        </table>
+    </div>
+  </div>
+
+        </section>
+        <br>
+
+        <section>
+          <h2>Functions</h2>
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_get_len"></span> <h3>public  function <a href='../proc/ivector_get_len.html'>ivector_get_len</a>(this) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns the length of an <em>ivector</em></p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~114"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>integer</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_get_len"></span> <h3>public  function <a href='../proc/dvector_get_len.html'>dvector_get_len</a>(this) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns the length of a <em>dvector</em></p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~115"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>integer</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_get_val"></span> <h3>public  function <a href='../proc/ivector_get_val.html'>ivector_get_val</a>(this, i) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns the ith element of an <em>ivector</em>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~116"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-i~59"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>i</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>integer</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_get_val"></span> <h3>public  function <a href='../proc/dvector_get_val.html'>dvector_get_val</a>(this, i) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns the ith element of a <em>dvector</em>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~117"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-i~60"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>i</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>real(kind=rp)</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_pop"></span> <h3>public  function <a href='../proc/ivector_pop.html'>ivector_pop</a>(this) result(val)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Removes the last element and returns it. Calling this method on an empty list</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~122"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>integer</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_pop"></span> <h3>public  function <a href='../proc/dvector_pop.html'>dvector_pop</a>(this) result(val)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Removes the last element and returns it. Calling this method on an empty list</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~123"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>real(kind=rp)</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+        </section>
+        <br>
+
+        <section>
+          <h2>Subroutines</h2>
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_init"></span> <h3>public  subroutine <a href='../proc/ivector_init.html'>ivector_init</a>(this, len_init, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Creates an empty <em>ivector</em> with all elements equal to zero.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~103"></span>
+              type(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-len_init~3"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>len_init</strong></td>
+            <td>
+<p>Must be &gt; 0</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~33"></span>
+              integer,
+            </td>
+<td>intent(out),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_init"></span> <h3>public  subroutine <a href='../proc/dvector_init.html'>dvector_init</a>(this, len_init, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Creates an empty <em>dvector</em> with all elements equal to zero.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~104"></span>
+              type(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-len_init~4"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>len_init</strong></td>
+            <td>
+<p>Must be &gt; 0</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~34"></span>
+              integer,
+            </td>
+<td>intent(out),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_from_array"></span> <h3>public  subroutine <a href='../proc/ivector_from_array.html'>ivector_from_array</a>(this, x)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Creates an <em>ivector</em> with all elements from an array</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~105"></span>
+              type(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-x~3"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(:)
+            </td>
+            <td>::</td>
+            <td><strong>x</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_from_array"></span> <h3>public  subroutine <a href='../proc/dvector_from_array.html'>dvector_from_array</a>(this, x)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Creates a <em>dvector</em> with all elements from an array</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~106"></span>
+              type(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-x~4"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(:)
+            </td>
+            <td>::</td>
+            <td><strong>x</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_delete"></span> <h3>public  subroutine <a href='../proc/ivector_delete.html'>ivector_delete</a>(this)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Deletes an <em>ivector</em>. No access is allowed to this object after this call.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~107"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_delete"></span> <h3>public  subroutine <a href='../proc/dvector_delete.html'>dvector_delete</a>(this)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Deletes a <em>dvector</em>. No access is allowed to this object after this call.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~108"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_clear"></span> <h3>public  subroutine <a href='../proc/ivector_clear.html'>ivector_clear</a>(this)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Clears an <em>ivector</em>. Access allowed after a call to clear.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~109"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_clear"></span> <h3>public  subroutine <a href='../proc/dvector_clear.html'>dvector_clear</a>(this)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Clears a <em>dvector</em>. Access allowed after a call to clear.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~110"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_assign"></span> <h3>public  subroutine <a href='../proc/ivector_assign.html'>ivector_assign</a>(this, other)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Copies the contents of <em>ivector</em> <code>other</code> to <em>ivector</em> <code>this</code></p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~111"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-other~3"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>other</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_assign"></span> <h3>public  subroutine <a href='../proc/dvector_assign.html'>dvector_assign</a>(this, other)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Copies the contents of <em>dvector</em> <code>other</code> to <em>dvector</em> <code>this</code></p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~112"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-other~4"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>other</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-i_dvector_assign"></span> <h3>public  subroutine <a href='../proc/i_dvector_assign.html'>i_dvector_assign</a>(this, other)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Copies the contents of <em>ivector</em> <code>other</code> to <em>dvector</em> <code>this</code>. Integers
+are cast to reals.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~113"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-other~5"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>other</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_set_val"></span> <h3>public  subroutine <a href='../proc/ivector_set_val.html'>ivector_set_val</a>(this, i, val)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Sets the value of the ith element of an <em>ivector</em>. No bounds check is performed.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~118"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-i~61"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>i</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-val~9"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>val</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_set_val"></span> <h3>public  subroutine <a href='../proc/dvector_set_val.html'>dvector_set_val</a>(this, i, val)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Sets the value of the ith element of a <em>dvector</em>. No bounds check is performed.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~119"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-i~62"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>i</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-val~10"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>val</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_append"></span> <h3>public  subroutine <a href='../proc/ivector_append.html'>ivector_append</a>(this, val)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Adds an element to the end of an <em>ivector</em>. Reallocation will take place if required.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~120"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-val~11"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>val</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_append"></span> <h3>public  subroutine <a href='../proc/dvector_append.html'>dvector_append</a>(this, val)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Adds an element to the end of a <em>dvector</em>. Reallocation will take place if required.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~121"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-val~12"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>val</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_get_data"></span> <h3>public  subroutine <a href='../proc/ivector_get_data.html'>ivector_get_data</a>(this, res, ibeg, iend)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns a pointer to the underlying data of an <em>ivector</em></p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~124"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              target
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-res~30"></span>
+              integer,
+            </td>
+<td>intent(out),</td>
+              <td></td>            <td>
+              dimension(:), pointer
+            </td>
+            <td>::</td>
+            <td><strong>res</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ibeg~8"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ibeg</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-iend~8"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>iend</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_get_data"></span> <h3>public  subroutine <a href='../proc/dvector_get_data.html'>dvector_get_data</a>(this, res, ibeg, iend)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns a pointer to the underlying data of a <em>dvector</em></p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~125"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              target
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-res~31"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out),</td>
+              <td></td>            <td>
+              dimension(:), pointer
+            </td>
+            <td>::</td>
+            <td><strong>res</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ibeg~9"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ibeg</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-iend~9"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>iend</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_resize"></span> <h3>public  subroutine <a href='../proc/ivector_resize.html'>ivector_resize</a>(this, new_size, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Resizes a vector to a given size. Existing data is truncated if desired size
+is smaller than current size. Otherwise, the empty spaces are filled with
+zero.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~126"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-new_size"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>new_size</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~35"></span>
+              integer,
+            </td>
+<td>intent(out),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_resize"></span> <h3>public  subroutine <a href='../proc/dvector_resize.html'>dvector_resize</a>(this, new_size, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Resizes a vector to a given size. Existing data is truncated if desired size
+is smaller than current size. Otherwise, the empty spaces are filled with
+zero.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~127"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-new_size~2"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>new_size</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~36"></span>
+              integer,
+            </td>
+<td>intent(out),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_shrink_to_fit"></span> <h3>public  subroutine <a href='../proc/ivector_shrink_to_fit.html'>ivector_shrink_to_fit</a>(this, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Releases additional memory to fit underlying data of an <em>ivector</em> to a size
+this%len_init.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~128"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~37"></span>
+              integer,
+            </td>
+<td>intent(out),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_shrink_to_fit"></span> <h3>public  subroutine <a href='../proc/dvector_shrink_to_fit.html'>dvector_shrink_to_fit</a>(this, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Releases additional memory to fit underlying data of a <em>dvector</em> to a size
+this%len_init.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~129"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~38"></span>
+              integer,
+            </td>
+<td>intent(out),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_sort"></span> <h3>public  subroutine <a href='../proc/ivector_sort.html'>ivector_sort</a>(this, order)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Sorts an <em>ivector</em> in ascending order. If <code>order</code> is provided, it will contain
+the sorted indices.  The size of <code>order</code> must be at least <code>this%len</code>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~130"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-order~3"></span>
+              integer,
+            </td>
+<td>intent(out),</td>
+              <td>optional,</td>            <td>
+              dimension(:)
+            </td>
+            <td>::</td>
+            <td><strong>order</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_sort"></span> <h3>public  subroutine <a href='../proc/dvector_sort.html'>dvector_sort</a>(this, order)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Sorts a <em>dvector</em> in ascending order. If <code>order</code> is provided, it will contain
+the sorted indices.  The size of <code>order</code> must be at least <code>this%len</code>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~131"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-order~4"></span>
+              integer,
+            </td>
+<td>intent(out),</td>
+              <td>optional,</td>            <td>
+              dimension(:)
+            </td>
+            <td>::</td>
+            <td><strong>order</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_unique"></span> <h3>public  subroutine <a href='../proc/ivector_unique.html'>ivector_unique</a>(this)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Sorts and removes all duplicate entries of an <em>ivector</em>. Note that the internal
+buffer size remains unchanged. To reduce the buffer size, call
+<code>ivector_shrink_to_fit</code>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~132"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_unique"></span> <h3>public  subroutine <a href='../proc/dvector_unique.html'>dvector_unique</a>(this)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Sorts and removes all duplicate entries of a <em>dvector</em>. Note that the internal
+buffer size remains unchanged. To reduce the buffer size, call
+<code>dvector_shrink_to_fit</code>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~133"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-ivector_print"></span> <h3>public  subroutine <a href='../proc/ivector_print.html'>ivector_print</a>(this)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Prints an <em>ivector</em></p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~134"></span>
+              class(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-dvector_print"></span> <h3>public  subroutine <a href='../proc/dvector_print.html'>dvector_print</a>(this)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Prints a <em>dvector</em></p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~135"></span>
+              class(<a href='../type/dvector_t.html'>dvector_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+        </section>
+        <br>
+
+
+
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              brownpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

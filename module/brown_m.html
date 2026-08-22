@@ -1,0 +1,1708 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for brownpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>brown_m &ndash; brownpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">brownpak <small>0.7</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="../page/index.html">User Guide</a></li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>brown_m
+      <small>Module</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 6.3% of total for modules and submodules.">463 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/brown_m.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/brown_m.f90.html'>brown_m.f90</a></li>
+            <li class="breadcrumb-item active" aria-current="page">brown_m</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+
+  <div class="row">
+    <div class="col-md-3">
+        <div id="sidebar">
+      <h3>Contents</h3>
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#vars-0"
+         aria-expanded="false" aria-controls="vars-0">
+         <h4 class="card-header bg-primary text-white">Variables</h4>
+      </a>
+      <div id="vars-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/brown_m.html#variable-meth">meth</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-sizm">sizm</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-s">s</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-dimk_min">dimk_min</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-dimk_max">dimk_max</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-ethres">ethres</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-bdw_old">bdw_old</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-lncv">lncv</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-eigvlh">eigvlh</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-eigvch">eigvch</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-w">w</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-h_d">h_d</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-h_sd">h_sd</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-tau">tau</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-matr">matr</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-h_bd">h_bd</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-h_bsd">h_bsd</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-h_bnd">h_bnd</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-tmp~2">tmp</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-work">work</a>
+            <a class="list-group-item" href="../module/brown_m.html#variable-iwork">iwork</a>
+        </div>
+      </div>
+    </div>
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#subs-0"
+         aria-expanded="false" aria-controls="subs-0">
+         <h4 class="card-header bg-primary text-white">Subroutines</h4>
+      </a>
+      <div id="subs-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/brown_m.html#proc-brn_init">brn_init</a>
+            <a class="list-group-item" href="../module/brown_m.html#proc-brn_finish">brn_finish</a>
+            <a class="list-group-item" href="../module/brown_m.html#proc-brn_calc_bdw">brn_calc_bdw</a>
+            <a class="list-group-item" href="../module/brown_m.html#proc-calc_bdw_lanc">calc_bdw_lanc</a>
+            <a class="list-group-item" href="../module/brown_m.html#proc-calc_bdw_blanc">calc_bdw_blanc</a>
+            <a class="list-group-item" href="../module/brown_m.html#proc-calc_bdw_cholesky">calc_bdw_cholesky</a>
+            <a class="list-group-item" href="../module/brown_m.html#proc-brn_calc_dw">brn_calc_dw</a>
+            <a class="list-group-item" href="../module/brown_m.html#proc-calc_bdw_lanc_sor">calc_bdw_lanc_sor</a>
+        </div>
+      </div>
+    </div>
+
+  
+  
+  
+  
+  
+  
+  
+
+
+  </div>
+
+    </div>
+
+    <div class="col-md-9" id='text'>
+      <p>Contains routines for evaluating <strong>B</strong>.<em>d</em><strong>W</strong> in the SDE for Brownian Dynamics
+simulation.</p>
+<br>          <div class="card mb-4">
+      <h3 class="card-header card-title bg-light">Uses</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <ul class="list-inline">
+                  <li class="list-inline-item"><a href='strings_m.html'>strings_m</a></li>
+                  <li class="list-inline-item">mkl_lapack</li>
+                  <li class="list-inline-item"><a href='logger_m.html'>logger_m</a></li>
+                  <li class="list-inline-item"><a href='http://fortranwiki.org/fortran/show/iso_c_binding'>iso_c_binding</a></li>
+                  <li class="list-inline-item"><a href='random_m.html'>random_m</a></li>
+                  <li class="list-inline-item">mkl_blas</li>
+                  <li class="list-inline-item"><a href='constants_m.html'>constants_m</a></li>
+              </ul>
+            </li>
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~brown_m~~UsesGraph Pages: 1 -->
+<svg id="modulebrown_mUsesGraph" width="410pt" height="314pt"
+ viewBox="0.00 0.00 410.33 313.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~brown_m~~UsesGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 309.77)">
+<title>module~~brown_m~~UsesGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-309.77 406.33,-309.77 406.33,4 -4,4"/>
+<!-- module~brown_m -->
+<g id="module~~brown_m~~UsesGraph_node1" class="node">
+<title>module~brown_m</title>
+<polygon fill="none" stroke="black" points="402.33,-182.77 346.56,-182.77 346.56,-160 402.33,-160 402.33,-182.77"/>
+<text text-anchor="middle" x="374.44" y="-167.03" font-family="Helvetica,sans-Serif" font-size="10.50">brown_m</text>
+</g>
+<!-- iso_c_binding -->
+<g id="module~~brown_m~~UsesGraph_node2" class="node">
+<title>iso_c_binding</title>
+<g id="a_module~~brown_m~~UsesGraph_node2"><a xlink:href="http://fortranwiki.org/fortran/show/iso_c_binding" xlink:title="iso_c_binding">
+<polygon fill="#337ab7" stroke="#337ab7" points="310.56,-305.77 233.79,-305.77 233.79,-283 310.56,-283 310.56,-305.77"/>
+<text text-anchor="middle" x="272.17" y="-290.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">iso_c_binding</text>
+</a>
+</g>
+</g>
+<!-- module~brown_m&#45;&gt;iso_c_binding -->
+<g id="module~~brown_m~~UsesGraph_edge1" class="edge">
+<title>module~brown_m&#45;&gt;iso_c_binding</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M368.61,-183.09C359.68,-203.54 338.92,-246.15 310.56,-273.38 309.53,-274.37 308.45,-275.33 307.33,-276.25"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="305.54,-273.23 299.38,-281.84 309.57,-278.95 305.54,-273.23"/>
+</g>
+<!-- mkl_blas -->
+<g id="module~~brown_m~~UsesGraph_node3" class="node">
+<title>mkl_blas</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="299.17,-264.77 245.17,-264.77 245.17,-242 299.17,-242 299.17,-264.77"/>
+<text text-anchor="middle" x="272.17" y="-249.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mkl_blas</text>
+</g>
+<!-- module~brown_m&#45;&gt;mkl_blas -->
+<g id="module~~brown_m~~UsesGraph_edge2" class="edge">
+<title>module~brown_m&#45;&gt;mkl_blas</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M363.1,-183.1C351.23,-196.12 330.8,-217.29 310.56,-232.38 309.04,-233.52 307.46,-234.63 305.83,-235.72"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="304.24,-232.59 297.59,-240.83 307.93,-238.54 304.24,-232.59"/>
+</g>
+<!-- mkl_lapack -->
+<g id="module~~brown_m~~UsesGraph_node4" class="node">
+<title>mkl_lapack</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="304.56,-223.77 239.79,-223.77 239.79,-201 304.56,-201 304.56,-223.77"/>
+<text text-anchor="middle" x="272.17" y="-208.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mkl_lapack</text>
+</g>
+<!-- module~brown_m&#45;&gt;mkl_lapack -->
+<g id="module~~brown_m~~UsesGraph_edge3" class="edge">
+<title>module~brown_m&#45;&gt;mkl_lapack</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M346.31,-182.48C335.94,-186.72 323.89,-191.65 312.6,-196.26"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="311.42,-192.97 303.49,-199.99 314.07,-199.45 311.42,-192.97"/>
+</g>
+<!-- module~constants_m -->
+<g id="module~~brown_m~~UsesGraph_node5" class="node">
+<title>module~constants_m</title>
+<g id="a_module~~brown_m~~UsesGraph_node5"><a xlink:href="../module/constants_m.html" xlink:title="constants_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="195.91,-104.77 123.64,-104.77 123.64,-82 195.91,-82 195.91,-104.77"/>
+<text text-anchor="middle" x="159.78" y="-89.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">constants_m</text>
+</a>
+</g>
+</g>
+<!-- module~brown_m&#45;&gt;module~constants_m -->
+<g id="module~~brown_m~~UsesGraph_edge4" class="edge">
+<title>module~brown_m&#45;&gt;module~constants_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M346.08,-161.35C309.96,-148.1 245.99,-124.64 203.48,-109.05"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="204.92,-105.84 194.32,-105.69 202.5,-112.42 204.92,-105.84"/>
+</g>
+<!-- module~logger_m -->
+<g id="module~~brown_m~~UsesGraph_node6" class="node">
+<title>module~logger_m</title>
+<g id="a_module~~brown_m~~UsesGraph_node6"><a xlink:href="../module/logger_m.html" xlink:title="logger_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="300.43,-182.77 243.91,-182.77 243.91,-160 300.43,-160 300.43,-182.77"/>
+<text text-anchor="middle" x="272.17" y="-167.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">logger_m</text>
+</a>
+</g>
+</g>
+<!-- module~brown_m&#45;&gt;module~logger_m -->
+<g id="module~~brown_m~~UsesGraph_edge5" class="edge">
+<title>module~brown_m&#45;&gt;module~logger_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M346.31,-171.38C335.81,-171.38 323.58,-171.38 312.17,-171.38"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="312.19,-167.89 302.19,-171.39 312.19,-174.89 312.19,-167.89"/>
+</g>
+<!-- module~random_m -->
+<g id="module~~brown_m~~UsesGraph_node7" class="node">
+<title>module~random_m</title>
+<g id="a_module~~brown_m~~UsesGraph_node7"><a xlink:href="../module/random_m.html" xlink:title="random_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="303.81,-63.77 240.54,-63.77 240.54,-41 303.81,-41 303.81,-63.77"/>
+<text text-anchor="middle" x="272.17" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">random_m</text>
+</a>
+</g>
+</g>
+<!-- module~brown_m&#45;&gt;module~random_m -->
+<g id="module~~brown_m~~UsesGraph_edge6" class="edge">
+<title>module~brown_m&#45;&gt;module~random_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M368.2,-159.52C358.94,-139.66 338.06,-99.32 310.56,-73.39 309.52,-72.41 308.43,-71.46 307.3,-70.54"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="309.53,-67.83 299.33,-64.97 305.53,-73.57 309.53,-67.83"/>
+</g>
+<!-- module~strings_m -->
+<g id="module~~brown_m~~UsesGraph_node8" class="node">
+<title>module~strings_m</title>
+<g id="a_module~~brown_m~~UsesGraph_node8"><a xlink:href="../module/strings_m.html" xlink:title="strings_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="301.18,-104.77 243.16,-104.77 243.16,-82 301.18,-82 301.18,-104.77"/>
+<text text-anchor="middle" x="272.17" y="-89.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">strings_m</text>
+</a>
+</g>
+</g>
+<!-- module~brown_m&#45;&gt;module~strings_m -->
+<g id="module~~brown_m~~UsesGraph_edge7" class="edge">
+<title>module~brown_m&#45;&gt;module~strings_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M360.3,-159.57C347.82,-148.53 328.36,-131.77 310.56,-118.39 307.56,-116.13 304.38,-113.85 301.18,-111.62"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="303.2,-108.76 292.96,-106.04 299.27,-114.55 303.2,-108.76"/>
+</g>
+<!-- iso_fortran_env -->
+<g id="module~~brown_m~~UsesGraph_node9" class="node">
+<title>iso_fortran_env</title>
+<g id="a_module~~brown_m~~UsesGraph_node9"><a xlink:href="http://fortranwiki.org/fortran/show/iso_fortran_env" xlink:title="iso_fortran_env">
+<polygon fill="#337ab7" stroke="#337ab7" points="85.77,-144.77 0,-144.77 0,-122 85.77,-122 85.77,-144.77"/>
+<text text-anchor="middle" x="42.88" y="-129.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">iso_fortran_env</text>
+</a>
+</g>
+</g>
+<!-- module~constants_m&#45;&gt;iso_fortran_env -->
+<g id="module~~brown_m~~UsesGraph_edge8" class="edge">
+<title>module~constants_m&#45;&gt;iso_fortran_env</title>
+<path fill="none" stroke="#00ff91" stroke-dasharray="5,2" d="M124.93,-105.17C113.58,-109.12 100.74,-113.59 88.68,-117.79"/>
+<polygon fill="#00ff91" stroke="#00ff91" points="87.61,-114.46 79.32,-121.05 89.92,-121.07 87.61,-114.46"/>
+</g>
+<!-- module~logger_m&#45;&gt;iso_fortran_env -->
+<g id="module~~brown_m~~UsesGraph_edge9" class="edge">
+<title>module~logger_m&#45;&gt;iso_fortran_env</title>
+<path fill="none" stroke="#0091ff" stroke-dasharray="5,2" d="M243.45,-169.48C213.31,-167.12 163.83,-162.4 121.77,-154.38 112.77,-152.67 103.29,-150.46 94.15,-148.12"/>
+<polygon fill="#0091ff" stroke="#0091ff" points="95.27,-144.8 84.7,-145.62 93.47,-151.56 95.27,-144.8"/>
+</g>
+<!-- module~timestamp_m -->
+<g id="module~~brown_m~~UsesGraph_node12" class="node">
+<title>module~timestamp_m</title>
+<g id="a_module~~brown_m~~UsesGraph_node12"><a xlink:href="../module/timestamp_m.html" xlink:title="timestamp_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="197.79,-145.77 121.77,-145.77 121.77,-123 197.79,-123 197.79,-145.77"/>
+<text text-anchor="middle" x="159.78" y="-130.03" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">timestamp_m</text>
+</a>
+</g>
+</g>
+<!-- module~logger_m&#45;&gt;module~timestamp_m -->
+<g id="module~~brown_m~~UsesGraph_edge10" class="edge">
+<title>module~logger_m&#45;&gt;module~timestamp_m</title>
+<path fill="none" stroke="#0091ff" stroke-dasharray="5,2" d="M243.6,-162.14C232.44,-158.4 219.25,-153.98 206.71,-149.78"/>
+<polygon fill="#0091ff" stroke="#0091ff" points="207.96,-146.51 197.36,-146.65 205.73,-153.14 207.96,-146.51"/>
+</g>
+<!-- module~random_m&#45;&gt;module~constants_m -->
+<g id="module~~brown_m~~UsesGraph_edge13" class="edge">
+<title>module~random_m&#45;&gt;module~constants_m</title>
+<path fill="none" stroke="#4800ff" stroke-dasharray="5,2" d="M240.13,-63.91C228.69,-68.16 215.52,-73.06 203.24,-77.62"/>
+<polygon fill="#4800ff" stroke="#4800ff" points="202.32,-74.22 194.16,-80.99 204.76,-80.79 202.32,-74.22"/>
+</g>
+<!-- mkl_vsl -->
+<g id="module~~brown_m~~UsesGraph_node10" class="node">
+<title>mkl_vsl</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="186.78,-22.77 132.78,-22.77 132.78,0 186.78,0 186.78,-22.77"/>
+<text text-anchor="middle" x="159.78" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mkl_vsl</text>
+</g>
+<!-- module~random_m&#45;&gt;mkl_vsl -->
+<g id="module~~brown_m~~UsesGraph_edge11" class="edge">
+<title>module~random_m&#45;&gt;mkl_vsl</title>
+<path fill="none" stroke="#4800ff" stroke-dasharray="5,2" d="M240.13,-40.86C226.95,-35.96 211.47,-30.21 197.71,-25.1"/>
+<polygon fill="#4800ff" stroke="#4800ff" points="199.12,-21.89 188.53,-21.69 196.68,-28.45 199.12,-21.89"/>
+</g>
+<!-- mkl_vsl_type -->
+<g id="module~~brown_m~~UsesGraph_node11" class="node">
+<title>mkl_vsl_type</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="196.29,-63.77 123.27,-63.77 123.27,-41 196.29,-41 196.29,-63.77"/>
+<text text-anchor="middle" x="159.78" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">mkl_vsl_type</text>
+</g>
+<!-- module~random_m&#45;&gt;mkl_vsl_type -->
+<g id="module~~brown_m~~UsesGraph_edge12" class="edge">
+<title>module~random_m&#45;&gt;mkl_vsl_type</title>
+<path fill="none" stroke="#4800ff" stroke-dasharray="5,2" d="M240.13,-52.39C230.2,-52.39 218.97,-52.39 208.16,-52.39"/>
+<polygon fill="#4800ff" stroke="#4800ff" points="208.17,-48.89 198.17,-52.39 208.17,-55.89 208.17,-48.89"/>
+</g>
+<!-- module~strings_m&#45;&gt;module~constants_m -->
+<g id="module~~brown_m~~UsesGraph_edge14" class="edge">
+<title>module~strings_m&#45;&gt;module~constants_m</title>
+<path fill="none" stroke="#ff00da" stroke-dasharray="5,2" d="M242.75,-93.39C232,-93.39 219.46,-93.39 207.48,-93.39"/>
+<polygon fill="#ff00da" stroke="#ff00da" points="207.74,-89.89 197.74,-93.39 207.74,-96.89 207.74,-89.89"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsesGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsesGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+          <div class="card">
+      <h3 class="card-header card-title bg-light">Used by</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~brown_m~~UsedByGraph Pages: 1 -->
+<svg id="modulebrown_mUsedByGraph" width="353pt" height="31pt"
+ viewBox="0.00 0.00 352.79 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~brown_m~~UsedByGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>module~~brown_m~~UsedByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 348.79,-26.77 348.79,4 -4,4"/>
+<!-- module~brown_m -->
+<g id="module~~brown_m~~UsedByGraph_node1" class="node">
+<title>module~brown_m</title>
+<polygon fill="none" stroke="black" points="55.77,-22.77 0,-22.77 0,0 55.77,0 55.77,-22.77"/>
+<text text-anchor="middle" x="27.89" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">brown_m</text>
+</g>
+<!-- module~bd_solver_m -->
+<g id="module~~brown_m~~UsedByGraph_node2" class="node">
+<title>module~bd_solver_m</title>
+<g id="a_module~~brown_m~~UsedByGraph_node2"><a xlink:href="../module/bd_solver_m.html" xlink:title="bd_solver_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="164.79,-22.77 91.77,-22.77 91.77,0 164.79,0 164.79,-22.77"/>
+<text text-anchor="middle" x="128.28" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">bd_solver_m</text>
+</a>
+</g>
+</g>
+<!-- module~bd_solver_m&#45;&gt;module~brown_m -->
+<g id="module~~brown_m~~UsedByGraph_edge1" class="edge">
+<title>module~bd_solver_m&#45;&gt;module~brown_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M91.48,-11.39C83.74,-11.39 75.53,-11.39 67.68,-11.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="67.69,-7.89 57.69,-11.39 67.69,-14.89 67.69,-7.89"/>
+</g>
+<!-- module~setup_m -->
+<g id="module~~brown_m~~UsedByGraph_node3" class="node">
+<title>module~setup_m</title>
+<g id="a_module~~brown_m~~UsedByGraph_node3"><a xlink:href="../module/setup_m.html" xlink:title="setup_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="254.79,-22.77 200.79,-22.77 200.79,0 254.79,0 254.79,-22.77"/>
+<text text-anchor="middle" x="227.79" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">setup_m</text>
+</a>
+</g>
+</g>
+<!-- module~setup_m&#45;&gt;module~bd_solver_m -->
+<g id="module~~brown_m~~UsedByGraph_edge2" class="edge">
+<title>module~setup_m&#45;&gt;module~bd_solver_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M200.4,-11.39C193.04,-11.39 184.81,-11.39 176.64,-11.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="176.72,-7.89 166.72,-11.39 176.72,-14.89 176.72,-7.89"/>
+</g>
+<!-- program~main -->
+<g id="module~~brown_m~~UsedByGraph_node4" class="node">
+<title>program~main</title>
+<g id="a_module~~brown_m~~UsedByGraph_node4"><a xlink:href="../program/main.html" xlink:title="main">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="344.79,-22.77 290.79,-22.77 290.79,0 344.79,0 344.79,-22.77"/>
+<text text-anchor="middle" x="317.79" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;module~setup_m -->
+<g id="module~~brown_m~~UsedByGraph_edge3" class="edge">
+<title>program~main&#45;&gt;module~setup_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M290.39,-11.39C282.9,-11.39 274.61,-11.39 266.59,-11.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="266.69,-7.89 256.69,-11.39 266.69,-14.89 266.69,-7.89"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsedByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsedByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+      <br>
+
+
+        <section>
+          <h2>Variables</h2>
+            <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Visibility</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+<th></th><th scope="col">Initial</th>        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-meth"></span>
+              character(len=4),
+            </td>
+              <td>private</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>meth</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>Method to use for generating Brownian terms. Possible values are
+'CHOL' or 'LANC'.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-sizm"></span>
+              integer,
+            </td>
+              <td>private</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>sizm</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>Size of the mobility matrix</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-s"></span>
+              integer,
+            </td>
+              <td>private</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>s</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>Number of Brownian vectors to be generated; equivalent to block size in the
+block Lanczos algorithm.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-dimk_min"></span>
+              integer,
+            </td>
+              <td>private</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>dimk_min</strong></td>
+<td> =</td>
+                <td>2</td>
+            <td>
+                <p>Minimum dimension of KSP</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-dimk_max"></span>
+              integer,
+            </td>
+              <td>private</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>dimk_max</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>Maximum dimension of KSP</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ethres"></span>
+              real(kind=rp),
+            </td>
+              <td>private</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ethres</strong></td>
+<td> =</td>
+                <td>1.0e-3_rp</td>
+            <td>
+                <p>Error threshold for KSP-based method.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-bdw_old"></span>
+              real(kind=rp),
+            </td>
+              <td>private,</td>
+            <td>
+              dimension(:,:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>bdw_old</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>(<code>sizm</code>, <code>s</code>) array. Stores B.dw at previous iteration.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lncv"></span>
+              real(kind=rp),
+            </td>
+              <td>private,</td>
+            <td>
+              dimension(:,:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>lncv</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>(<code>sizm</code>, <code>s*dimk_max</code>) array. Stores the Lanczos vectors.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-eigvlh"></span>
+              real(kind=rp),
+            </td>
+              <td>private,</td>
+            <td>
+              dimension(:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>eigvlh</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>(<code>s*dimk_max</code>,) array. Eigenvalues of the tridiagonal/block triadiagonal
+ matrix H generated by the Lanczos algorithm.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-eigvch"></span>
+              real(kind=rp),
+            </td>
+              <td>private,</td>
+            <td>
+              dimension(:,:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>eigvch</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>(<code>s*dimk_max</code>, <code>s*dimk_max</code>) array. Eigenvectors of the matrix H.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-w"></span>
+              real(kind=rp),
+            </td>
+              <td>private,</td>
+            <td>
+              dimension(:,:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>w</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>(<code>sizm</code>, <code>s</code>) array. Used for generating the Lanczos vectors.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-h_d"></span>
+              real(kind=rp),
+            </td>
+              <td>private,</td>
+            <td>
+              dimension(:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>h_d</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>(<code>dimk_max</code>,) array. Diagonal of the symmetric tridiagonal matrix H
+ generated in case of <code>s = 1</code>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-h_sd"></span>
+              real(kind=rp),
+            </td>
+              <td>private,</td>
+            <td>
+              dimension(:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>h_sd</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>(<code>dimk_max</code>,) array. Subdiagonal of the symmetric tridiagonal matrix H
+ generated in case of <code>s = 1</code>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-tau"></span>
+              real(kind=rp),
+            </td>
+              <td>private,</td>
+            <td>
+              dimension(:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>tau</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>(<code>s</code>,) array. Used in the QR decomposition of <code>w</code>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-matr"></span>
+              real(kind=rp),
+            </td>
+              <td>private,</td>
+            <td>
+              dimension(:,:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>matr</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>(<code>s</code>,<code>s</code>) array. Used in the QR decomposition of <code>w</code>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-h_bd"></span>
+              real(kind=rp),
+            </td>
+              <td>private,</td>
+            <td>
+              dimension(:,:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>h_bd</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>(<code>s</code>, <code>s*dimk_max</code>) array. Diagonal blocks of the matrix H.
+Used for KSP with <code>s &gt; 1</code>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-h_bsd"></span>
+              real(kind=rp),
+            </td>
+              <td>private,</td>
+            <td>
+              dimension(:,:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>h_bsd</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>(<code>s</code>, <code>s*dimk_max</code>) array. Subdiagonal blocks of the matrix H.
+Used for KSP with <code>s &gt; 1</code>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-h_bnd"></span>
+              real(kind=rp),
+            </td>
+              <td>private,</td>
+            <td>
+              dimension(:,:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>h_bnd</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>(<code>2*s</code>, <code>s*dimk_max</code>) array. Matrix H in banded storage.
+Used for KSP with <code>s &gt; 1</code>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-tmp~2"></span>
+              real(kind=rp),
+            </td>
+              <td>private,</td>
+            <td>
+              dimension(:,:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>tmp</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>(<code>s*dimk_max</code>, <code>2*s</code>) array used as temporary storage space.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-work"></span>
+              real(kind=rp),
+            </td>
+              <td>private,</td>
+            <td>
+              dimension(:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>work</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>Workspace array for LAPACK routines.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-iwork"></span>
+              integer,
+            </td>
+              <td>private,</td>
+            <td>
+              dimension(:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>iwork</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                <p>Workspace array for LAPACK routines.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+        </section>
+        <br>
+
+
+
+
+
+
+        <section>
+          <h2>Subroutines</h2>
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-brn_init"></span> <h3>public  subroutine <a href='../proc/brn_init.html'>brn_init</a>(n, nblks, mth, f, e)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Performs initial setup.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-n~18"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>n</strong></td>
+            <td>
+<p>Size of the mobility matrix.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-nblks"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>nblks</strong></td>
+            <td>
+<p>Number of <strong>B</strong>.<em>d</em><strong>W</strong> vectors to generate for the same mobility matrix.
+<code>1 &lt;= nblks &lt; n</code>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-mth"></span>
+              character(len=4),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>mth</strong></td>
+            <td>
+<p>Method for calculating the Brownian terms. <code>mth = 'CHOL'</code> for
+Cholesky decomposition; <code>mth = 'LANC'</code> for KSP-based method.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-f~2"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>f</strong></td>
+            <td>
+<p>For KSP-based method, maximum number of iterations.
+Must be present if <code>mth = 'LANC'</code>. <code>f</code> must be less than <code>n</code>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-e"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>e</strong></td>
+            <td>
+<p>For KSP-based method, error threshold for convergence. 
+Must be present if <code>mth = 'LANC'</code>.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-brn_finish"></span> <h3>public  subroutine <a href='../proc/brn_finish.html'>brn_finish</a>()  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Performs cleanup.</p>
+
+  <h4>Arguments</h4>
+    <em>None</em>
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-brn_calc_bdw"></span> <h3>public  subroutine <a href='../proc/brn_calc_bdw.html'>brn_calc_bdw</a>(mob, bdw, ierr, lconv, f)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Main driver routine for calculating <strong>B</strong>.<em>d</em><strong>W</strong>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-mob~3"></span>
+              real(kind=rp),
+            </td>
+<td>intent(inout),</td>
+              <td></td>            <td>
+              dimension(:,:)
+            </td>
+            <td>::</td>
+            <td><strong>mob</strong></td>
+            <td>
+<p>(<code>sizm</code>,<code>sizm</code>) symmetric positive definite matrix.
+On <em>entry</em>, contains the mobility matrix.  On <em>return</em>, if <code>meth = 'CHOL'</code>,
+the upper triangular part is overwritten with the result of Cholesky
+decomposition.  The strictly lower triangular part is left intact.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-bdw"></span>
+              real(kind=rp),
+            </td>
+<td>intent(inout),</td>
+              <td></td>            <td>
+              dimension(:,:)
+            </td>
+            <td>::</td>
+            <td><strong>bdw</strong></td>
+            <td>
+<p>(<code>sizm</code>,<code>s</code>) matrix.
+On <em>entry</em>, contains <code>s</code> column vectors drawn from standard normal 
+distribution. On <em>return</em>, the <code>s</code> columns are overwritten with the 
+result of <strong>B</strong>.d<strong>W</strong>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~16"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+<p>Error flag.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lconv~2"></span>
+              logical,
+            </td>
+<td>intent(out),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>lconv</strong></td>
+            <td>
+<p>If <code>meth = 'LANC'</code>, returns <em>true</em> if converged, <em>false</em> otherwise.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-f~3"></span>
+              integer,
+            </td>
+<td>intent(out),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>f</strong></td>
+            <td>
+<p>If <code>meth = 'LANC'</code>, the number of iterations performed.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-calc_bdw_lanc"></span> <h3>private  subroutine <a href='../proc/calc_bdw_lanc.html'>calc_bdw_lanc</a>(mob, bdw, lconv, f, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Implements Lanczos algorithm for calculating <strong>B</strong>.<em>d</em><strong>W</strong>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-mob~4"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(:,:)
+            </td>
+            <td>::</td>
+            <td><strong>mob</strong></td>
+            <td>
+<p>(<code>sizm</code>,<code>sizm</code>) symmetric positive definite matrix.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-bdw~2"></span>
+              real(kind=rp),
+            </td>
+<td>intent(inout),</td>
+              <td></td>            <td>
+              dimension(:,:)
+            </td>
+            <td>::</td>
+            <td><strong>bdw</strong></td>
+            <td>
+<p>(<code>sizm</code>,1) array.
+On <em>entry</em>, contains a vector drawn from standard normal 
+distribution. On <em>return</em>, is overwritten with the result of
+<strong>B</strong>.<em>d</em><strong>W</strong>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lconv~3"></span>
+              logical,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>lconv</strong></td>
+            <td>
+<p>Returns <em>true</em> if converged, <em>false</em> otherwise.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-f~4"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>f</strong></td>
+            <td>
+<p>The number of iterations performed.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~17"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+<p>Error flag.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-calc_bdw_blanc"></span> <h3>private  subroutine <a href='../proc/calc_bdw_blanc.html'>calc_bdw_blanc</a>(mob, bdw, lconv, f, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Implements block Lanczos algorithm for calculating <strong>B</strong>.<em>d</em><strong>W</strong>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-mob~5"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(:,:)
+            </td>
+            <td>::</td>
+            <td><strong>mob</strong></td>
+            <td>
+<p>(<code>sizm</code>,<code>sizm</code>) symmetric positive definite matrix.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-bdw~3"></span>
+              real(kind=rp),
+            </td>
+<td>intent(inout),</td>
+              <td></td>            <td>
+              dimension(:,:)
+            </td>
+            <td>::</td>
+            <td><strong>bdw</strong></td>
+            <td>
+<p>(<code>sizm</code>,<code>s</code>) matrix.
+On <em>entry</em>, contains <code>s</code> column vectors drawn from standard normal 
+distribution. On <em>return</em>, the <code>s</code> columns are overwritten with the 
+result of <strong>B</strong>.<em>d</em><strong>W</strong>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lconv~4"></span>
+              logical,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>lconv</strong></td>
+            <td>
+<p>Returns <em>true</em> if converged, <em>false</em> otherwise.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-f~5"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>f</strong></td>
+            <td>
+<p>The number of iterations performed.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~18"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+<p>Error flag.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-calc_bdw_cholesky"></span> <h3>private  subroutine <a href='../proc/calc_bdw_cholesky.html'>calc_bdw_cholesky</a>(mob, bdw, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates <strong>B</strong>.<em>d</em><strong>W</strong> using Cholesky decomposition.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-mob~6"></span>
+              real(kind=rp),
+            </td>
+<td>intent(inout),</td>
+              <td></td>            <td>
+              dimension(:,:)
+            </td>
+            <td>::</td>
+            <td><strong>mob</strong></td>
+            <td>
+<p>(<code>sizm</code>,<code>sizm</code>) symmetric positive definite matrix.
+On <em>entry</em>, contains the mobility matrix.  On <em>return</em>,
+the upper triangular part is overwritten with the result of Cholesky
+decomposition.  The strictly lower triangular part is left intact.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-bdw~4"></span>
+              real(kind=rp),
+            </td>
+<td>intent(inout),</td>
+              <td></td>            <td>
+              dimension(:,:)
+            </td>
+            <td>::</td>
+            <td><strong>bdw</strong></td>
+            <td>
+<p>(<code>sizm</code>,<code>s</code>) matrix.
+On <em>entry</em>, contains <code>s</code> column vectors drawn from standard normal 
+distribution. On <em>return</em>, the <code>s</code> columns are overwritten with the 
+result of <strong>B</strong>.<em>d</em><strong>W</strong>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~19"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+<p>Error flag.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-brn_calc_dw"></span> <h3>public  subroutine <a href='../proc/brn_calc_dw.html'>brn_calc_dw</a>(dw)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates standard normally distributed random vectors.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-dw"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out),</td>
+              <td></td>            <td>
+              dimension(:,:), target
+            </td>
+            <td>::</td>
+            <td><strong>dw</strong></td>
+            <td>
+<p>(<code>n</code>,<code>m</code>) array.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-calc_bdw_lanc_sor"></span> <h3>private  subroutine <a href='../proc/calc_bdw_lanc_sor.html'>calc_bdw_lanc_sor</a>(mob, bdw, lconv, f, ierr)  
+</h3></div>
+    <div class="card-body">
+          
+  
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-mob~7"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(:,:)
+            </td>
+            <td>::</td>
+            <td><strong>mob</strong></td>
+            <td>
+<p>(<code>sizm</code>,<code>sizm</code>) symmetric positive definite matrix.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-bdw~5"></span>
+              real(kind=rp),
+            </td>
+<td>intent(inout),</td>
+              <td></td>            <td>
+              dimension(:,:)
+            </td>
+            <td>::</td>
+            <td><strong>bdw</strong></td>
+            <td>
+<p>(<code>sizm</code>,1) array.
+On <em>entry</em>, contains a vector drawn from standard normal 
+distribution. On <em>return</em>, is overwritten with the result of
+<strong>B</strong>.d<strong>W</strong>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lconv~5"></span>
+              logical,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>lconv</strong></td>
+            <td>
+<p>Returns <em>true</em> if converged, <em>false</em> otherwise.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-f~6"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>f</strong></td>
+            <td>
+<p>The number of iterations performed.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ierr~20"></span>
+              integer,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ierr</strong></td>
+            <td>
+<p>Error flag.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+        </section>
+        <br>
+
+
+
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              brownpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

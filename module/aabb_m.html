@@ -1,0 +1,1485 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for brownpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>aabb_m &ndash; brownpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">brownpak <small>0.7</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="../page/index.html">User Guide</a></li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>aabb_m
+      <small>Module</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 1.6% of total for modules and submodules.">117 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/aabb_m.fpp"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/aabb_m.fpp.html'>aabb_m.fpp</a></li>
+            <li class="breadcrumb-item active" aria-current="page">aabb_m</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+
+  <div class="row">
+    <div class="col-md-3">
+        <div id="sidebar">
+      <h3>Contents</h3>
+  
+  
+  
+  
+  
+  
+  
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#inters-0"
+         aria-expanded="false" aria-controls="inters-0">
+         <h4 class="card-header bg-primary text-white">Interfaces</h4>
+      </a>
+      <div id="inters-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/aabb_m.html#interface-operator%28%2B%29">operator(+)</a>
+        </div>
+      </div>
+    </div>
+
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#types-0"
+         aria-expanded="false" aria-controls="types-0">
+         <h4 class="card-header bg-primary text-white">Derived Types</h4>
+      </a>
+      <div id="types-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/aabb_m.html#type-aabb_t">aabb_t</a>
+        </div>
+      </div>
+    </div>
+
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#funcs-0"
+         aria-expanded="false" aria-controls="funcs-0">
+         <h4 class="card-header bg-primary text-white">Functions</h4>
+      </a>
+      <div id="funcs-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/aabb_m.html#proc-aabb_includes">aabb_includes</a>
+            <a class="list-group-item" href="../module/aabb_m.html#proc-aabb_overlaps">aabb_overlaps</a>
+            <a class="list-group-item" href="../module/aabb_m.html#proc-aabb_union">aabb_union</a>
+        </div>
+      </div>
+    </div>
+
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#subs-0"
+         aria-expanded="false" aria-controls="subs-0">
+         <h4 class="card-header bg-primary text-white">Subroutines</h4>
+      </a>
+      <div id="subs-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/aabb_m.html#proc-aabb_init">aabb_init</a>
+            <a class="list-group-item" href="../module/aabb_m.html#proc-aabb_print">aabb_print</a>
+            <a class="list-group-item" href="../module/aabb_m.html#proc-aabb_clear">aabb_clear</a>
+            <a class="list-group-item" href="../module/aabb_m.html#proc-aabb_get_extent">aabb_get_extent</a>
+            <a class="list-group-item" href="../module/aabb_m.html#proc-aabb_update">aabb_update</a>
+            <a class="list-group-item" href="../module/aabb_m.html#proc-aabb_fatten">aabb_fatten</a>
+            <a class="list-group-item" href="../module/aabb_m.html#proc-aabb_calc_center">aabb_calc_center</a>
+            <a class="list-group-item" href="../module/aabb_m.html#proc-aabb_calc_srfarea">aabb_calc_srfarea</a>
+        </div>
+      </div>
+    </div>
+
+  
+  
+  
+  
+  
+  
+  
+
+
+  </div>
+
+    </div>
+
+    <div class="col-md-9" id='text'>
+      
+<br>          <div class="card mb-4">
+      <h3 class="card-header card-title bg-light">Uses</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <ul class="list-inline">
+                  <li class="list-inline-item"><a href='constants_m.html'>constants_m</a></li>
+                  <li class="list-inline-item"><a href='strings_m.html'>strings_m</a></li>
+              </ul>
+            </li>
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~aabb_m~~UsesGraph Pages: 1 -->
+<svg id="moduleaabb_mUsesGraph" width="386pt" height="50pt"
+ viewBox="0.00 0.00 386.06 49.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~aabb_m~~UsesGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 45.77)">
+<title>module~~aabb_m~~UsesGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-45.77 382.06,-45.77 382.06,4 -4,4"/>
+<!-- module~aabb_m -->
+<g id="module~~aabb_m~~UsesGraph_node1" class="node">
+<title>module~aabb_m</title>
+<polygon fill="none" stroke="black" points="378.06,-41.77 324.06,-41.77 324.06,-19 378.06,-19 378.06,-41.77"/>
+<text text-anchor="middle" x="351.06" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50">aabb_m</text>
+</g>
+<!-- module~constants_m -->
+<g id="module~~aabb_m~~UsesGraph_node2" class="node">
+<title>module~constants_m</title>
+<g id="a_module~~aabb_m~~UsesGraph_node2"><a xlink:href="../module/constants_m.html" xlink:title="constants_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="194.04,-41.77 121.77,-41.77 121.77,-19 194.04,-19 194.04,-41.77"/>
+<text text-anchor="middle" x="157.91" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">constants_m</text>
+</a>
+</g>
+</g>
+<!-- module~aabb_m&#45;&gt;module~constants_m -->
+<g id="module~~aabb_m~~UsesGraph_edge1" class="edge">
+<title>module~aabb_m&#45;&gt;module~constants_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M323.82,-30.9C312.78,-31.1 299.79,-31.29 288.06,-31.39 262.27,-31.59 255.83,-31.57 230.04,-31.39 222.15,-31.33 213.77,-31.24 205.63,-31.14"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="205.92,-27.64 195.88,-31 205.83,-34.64 205.92,-27.64"/>
+</g>
+<!-- module~strings_m -->
+<g id="module~~aabb_m~~UsesGraph_node3" class="node">
+<title>module~strings_m</title>
+<g id="a_module~~aabb_m~~UsesGraph_node3"><a xlink:href="../module/strings_m.html" xlink:title="strings_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="288.06,-22.77 230.04,-22.77 230.04,0 288.06,0 288.06,-22.77"/>
+<text text-anchor="middle" x="259.05" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">strings_m</text>
+</a>
+</g>
+</g>
+<!-- module~aabb_m&#45;&gt;module~strings_m -->
+<g id="module~~aabb_m~~UsesGraph_edge2" class="edge">
+<title>module~aabb_m&#45;&gt;module~strings_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M324.03,-24.89C316.39,-23.28 307.86,-21.48 299.58,-19.73"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="300.54,-16.35 290.03,-17.71 299.09,-23.2 300.54,-16.35"/>
+</g>
+<!-- iso_fortran_env -->
+<g id="module~~aabb_m~~UsesGraph_node4" class="node">
+<title>iso_fortran_env</title>
+<g id="a_module~~aabb_m~~UsesGraph_node4"><a xlink:href="http://fortranwiki.org/fortran/show/iso_fortran_env" xlink:title="iso_fortran_env">
+<polygon fill="#337ab7" stroke="#337ab7" points="85.77,-41.77 0,-41.77 0,-19 85.77,-19 85.77,-41.77"/>
+<text text-anchor="middle" x="42.88" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">iso_fortran_env</text>
+</a>
+</g>
+</g>
+<!-- module~constants_m&#45;&gt;iso_fortran_env -->
+<g id="module~~aabb_m~~UsesGraph_edge3" class="edge">
+<title>module~constants_m&#45;&gt;iso_fortran_env</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M121.45,-30.39C113.8,-30.39 105.54,-30.39 97.37,-30.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="97.45,-26.89 87.45,-30.39 97.45,-33.89 97.45,-26.89"/>
+</g>
+<!-- module~strings_m&#45;&gt;module~constants_m -->
+<g id="module~~aabb_m~~UsesGraph_edge4" class="edge">
+<title>module~strings_m&#45;&gt;module~constants_m</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M229.64,-16.83C222.09,-18.28 213.73,-19.88 205.48,-21.46"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="205.03,-17.98 195.87,-23.3 206.35,-24.86 205.03,-17.98"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsesGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsesGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+          <div class="card">
+      <h3 class="card-header card-title bg-light">Used by</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~aabb_m~~UsedByGraph Pages: 1 -->
+<svg id="moduleaabb_mUsedByGraph" width="641pt" height="86pt"
+ viewBox="0.00 0.00 641.00 85.71" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~aabb_m~~UsedByGraph" class="graph" transform="scale(0.944272 0.944272) rotate(0) translate(4 86.77)">
+<title>module~~aabb_m~~UsedByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-86.77 674.83,-86.77 674.83,4 -4,4"/>
+<!-- module~aabb_m -->
+<g id="module~~aabb_m~~UsedByGraph_node1" class="node">
+<title>module~aabb_m</title>
+<polygon fill="none" stroke="black" points="54,-61.77 0,-61.77 0,-39 54,-39 54,-61.77"/>
+<text text-anchor="middle" x="27" y="-46.04" font-family="Helvetica,sans-Serif" font-size="10.50">aabb_m</text>
+</g>
+<!-- module~aabbtree_m -->
+<g id="module~~aabb_m~~UsedByGraph_node2" class="node">
+<title>module~aabbtree_m</title>
+<g id="a_module~~aabb_m~~UsedByGraph_node2"><a xlink:href="../module/aabbtree_m.html" xlink:title="aabbtree_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="159.27,-61.77 90,-61.77 90,-39 159.27,-39 159.27,-61.77"/>
+<text text-anchor="middle" x="124.63" y="-46.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_m</text>
+</a>
+</g>
+</g>
+<!-- module~aabbtree_m&#45;&gt;module~aabb_m -->
+<g id="module~~aabb_m~~UsedByGraph_edge1" class="edge">
+<title>module~aabbtree_m&#45;&gt;module~aabb_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M89.65,-50.39C81.95,-50.39 73.72,-50.39 65.87,-50.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="65.88,-46.89 55.88,-50.39 65.88,-53.89 65.88,-46.89"/>
+</g>
+<!-- module~aabbtree_sm -->
+<g id="module~~aabb_m~~UsedByGraph_node3" class="node">
+<title>module~aabbtree_sm</title>
+<g id="a_module~~aabb_m~~UsedByGraph_node3"><a xlink:href="../module/aabbtree_sm.html" xlink:title="aabbtree_sm">
+<polygon fill="#5bc0de" stroke="#5bc0de" points="269.79,-82.77 195.27,-82.77 195.27,-60 269.79,-60 269.79,-82.77"/>
+<text text-anchor="middle" x="232.53" y="-67.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_sm</text>
+</a>
+</g>
+</g>
+<!-- module~aabbtree_sm&#45;&gt;module~aabbtree_m -->
+<g id="module~~aabb_m~~UsedByGraph_edge3" class="edge">
+<title>module~aabbtree_sm&#45;&gt;module~aabbtree_m</title>
+<path fill="none" stroke="#ff0000" d="M194.79,-64.1C186.99,-62.55 178.68,-60.9 170.62,-59.31"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="171.44,-55.9 160.95,-57.39 170.08,-62.77 171.44,-55.9"/>
+</g>
+<!-- module~pairtab_m -->
+<g id="module~~aabb_m~~UsedByGraph_node4" class="node">
+<title>module~pairtab_m</title>
+<g id="a_module~~aabb_m~~UsedByGraph_node4"><a xlink:href="../module/pairtab_m.html" xlink:title="pairtab_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="262.29,-41.77 202.77,-41.77 202.77,-19 262.29,-19 262.29,-41.77"/>
+<text text-anchor="middle" x="232.53" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">pairtab_m</text>
+</a>
+</g>
+</g>
+<!-- module~pairtab_m&#45;&gt;module~aabbtree_m -->
+<g id="module~~aabb_m~~UsedByGraph_edge2" class="edge">
+<title>module~pairtab_m&#45;&gt;module~aabbtree_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M202.31,-35.9C192.6,-37.74 181.55,-39.82 170.92,-41.83"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="170.29,-38.39 161.12,-43.68 171.59,-45.27 170.29,-38.39"/>
+</g>
+<!-- module~interaction_m -->
+<g id="module~~aabb_m~~UsedByGraph_node5" class="node">
+<title>module~interaction_m</title>
+<g id="a_module~~aabb_m~~UsedByGraph_node5"><a xlink:href="../module/interaction_m.html" xlink:title="interaction_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="381.81,-41.77 305.79,-41.77 305.79,-19 381.81,-19 381.81,-41.77"/>
+<text text-anchor="middle" x="343.8" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">interaction_m</text>
+</a>
+</g>
+</g>
+<!-- module~interaction_m&#45;&gt;module~pairtab_m -->
+<g id="module~~aabb_m~~UsedByGraph_edge4" class="edge">
+<title>module~interaction_m&#45;&gt;module~pairtab_m</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M305.5,-30.39C295.35,-30.39 284.31,-30.39 273.99,-30.39"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="274.25,-26.89 264.25,-30.39 274.25,-33.89 274.25,-26.89"/>
+</g>
+<!-- module~bd_solver_m -->
+<g id="module~~aabb_m~~UsedByGraph_node6" class="node">
+<title>module~bd_solver_m</title>
+<g id="a_module~~aabb_m~~UsedByGraph_node6"><a xlink:href="../module/bd_solver_m.html" xlink:title="bd_solver_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="490.83,-22.77 417.81,-22.77 417.81,0 490.83,0 490.83,-22.77"/>
+<text text-anchor="middle" x="454.32" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">bd_solver_m</text>
+</a>
+</g>
+</g>
+<!-- module~bd_solver_m&#45;&gt;module~interaction_m -->
+<g id="module~~aabb_m~~UsedByGraph_edge5" class="edge">
+<title>module~bd_solver_m&#45;&gt;module~interaction_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M417.49,-17.66C409.76,-19.01 401.48,-20.46 393.36,-21.88"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="392.82,-18.42 383.58,-23.6 394.03,-25.32 392.82,-18.42"/>
+</g>
+<!-- module~setup_m -->
+<g id="module~~aabb_m~~UsedByGraph_node7" class="node">
+<title>module~setup_m</title>
+<g id="a_module~~aabb_m~~UsedByGraph_node7"><a xlink:href="../module/setup_m.html" xlink:title="setup_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="580.83,-41.77 526.83,-41.77 526.83,-19 580.83,-19 580.83,-41.77"/>
+<text text-anchor="middle" x="553.83" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">setup_m</text>
+</a>
+</g>
+</g>
+<!-- module~setup_m&#45;&gt;module~interaction_m -->
+<g id="module~~aabb_m~~UsedByGraph_edge6" class="edge">
+<title>module~setup_m&#45;&gt;module~interaction_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M526.59,-30.9C515.55,-31.1 502.56,-31.29 490.83,-31.39 458.38,-31.65 450.26,-31.61 417.81,-31.39 409.88,-31.33 401.47,-31.24 393.29,-31.14"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="393.5,-27.64 383.45,-31.01 393.41,-34.64 393.5,-27.64"/>
+</g>
+<!-- module~setup_m&#45;&gt;module~bd_solver_m -->
+<g id="module~~aabb_m~~UsedByGraph_edge7" class="edge">
+<title>module~setup_m&#45;&gt;module~bd_solver_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M526.44,-25.24C519,-23.79 510.66,-22.17 502.39,-20.56"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="503.22,-17.15 492.73,-18.68 501.88,-24.02 503.22,-17.15"/>
+</g>
+<!-- program~main -->
+<g id="module~~aabb_m~~UsedByGraph_node8" class="node">
+<title>program~main</title>
+<g id="a_module~~aabb_m~~UsedByGraph_node8"><a xlink:href="../program/main.html" xlink:title="main">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="670.83,-41.77 616.83,-41.77 616.83,-19 670.83,-19 670.83,-41.77"/>
+<text text-anchor="middle" x="643.83" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;module~setup_m -->
+<g id="module~~aabb_m~~UsedByGraph_edge8" class="edge">
+<title>program~main&#45;&gt;module~setup_m</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M616.43,-30.39C608.94,-30.39 600.65,-30.39 592.63,-30.39"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="592.73,-26.89 582.73,-30.39 592.73,-33.89 592.73,-26.89"/>
+</g>
+</g>
+</svg>
+</div>                <script>
+                  var panmoduleaabb_mUsedByGraph = svgPanZoom('#moduleaabb_mUsedByGraph',
+                    {zoomEnabled: true, controlIconsEnabled: true, fit: true, center: true,}
+                  );
+                </script>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsedByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsedByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+      <br>
+
+
+
+
+        <section>
+          <h2>Interfaces</h2>
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-operator%28%2B%29"></span>
+      <h3>public        interface <a href='../interface/operator(+).html'>operator(+)</a> 
+      </h3>
+    </div>
+    <ul class="list-group">
+          <li class="list-group-item">
+                <h3>
+    public  function <a href='../proc/aabb_union.html'>aabb_union</a>(x, y) result(z)  
+
+    </h3>
+    
+  <p>Combines AABBs <em>x</em> and <em>y</em> to return a new AABB <em>z</em>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-x"></span>
+              type(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>x</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-y"></span>
+              type(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>y</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>type(<a href='../type/aabb_t.html'>aabb_t</a>)</small>
+    </h4>
+    
+
+          </li>
+    </ul>
+  </div>
+
+        </section>
+        <br>
+
+
+        <section>
+          <h2>Derived Types</h2>
+              <div class="card">
+    <div class="card-header codesum">
+      <span class="anchor" id="type-aabb_t"></span>
+      <h3>
+        type, public&nbsp;::&nbsp;
+        <a href='../type/aabb_t.html'>aabb_t</a>
+        
+      </h3>
+    </div>
+    <div class="card-body">
+      
+
+        <h4>Components</h4>
+          <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Visibility</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+<th></th><th scope="col">Initial</th>        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lbnd"></span>
+              real(kind=rp),
+            </td>
+              <td>public,</td>
+            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>lbnd</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ubnd"></span>
+              real(kind=rp),
+            </td>
+              <td>public,</td>
+            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>ubnd</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-center"></span>
+              real(kind=rp),
+            </td>
+              <td>public,</td>
+            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>center</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-srfarea"></span>
+              real(kind=rp),
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>srfarea</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+
+
+        <h4>Type-Bound Procedures</h4>
+        <table class="table table-striped varlist">
+          <tbody>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabb_t.html#boundprocedure-init'>init</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/aabb_init.html'>aabb_init</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabb_t.html#boundprocedure-print'>print</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/aabb_print.html'>aabb_print</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabb_t.html#boundprocedure-clear'>clear</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/aabb_clear.html'>aabb_clear</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabb_t.html#boundprocedure-get_extent'>get_extent</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/aabb_get_extent.html'>aabb_get_extent</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabb_t.html#boundprocedure-update'>update</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/aabb_update.html'>aabb_update</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabb_t.html#boundprocedure-fatten'>fatten</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/aabb_fatten.html'>aabb_fatten</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabb_t.html#boundprocedure-includes'>includes</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/aabb_includes.html'>aabb_includes</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabb_t.html#boundprocedure-overlaps'>overlaps</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/aabb_overlaps.html'>aabb_overlaps</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, private ::
+  <strong><a href='../type/aabb_t.html#boundprocedure-calc_center'>calc_center</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/aabb_calc_center.html'>aabb_calc_center</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, private ::
+  <strong><a href='../type/aabb_t.html#boundprocedure-calc_srfarea'>calc_srfarea</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/aabb_calc_srfarea.html'>aabb_calc_srfarea</a></td>
+                  <td></td>
+              </tr>
+          </tbody>
+        </table>
+    </div>
+  </div>
+
+        </section>
+        <br>
+
+        <section>
+          <h2>Functions</h2>
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-aabb_includes"></span> <h3>public  function <a href='../proc/aabb_includes.html'>aabb_includes</a>(this, other) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns <em>true</em> if <em>this</em> includes <em>other</em>, <em>false</em> otherwise. Inclusion
+is considered in a strict sense.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~7"></span>
+              class(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-other"></span>
+              type(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>other</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>logical</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-aabb_overlaps"></span> <h3>public  function <a href='../proc/aabb_overlaps.html'>aabb_overlaps</a>(this, other) result(res)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Returns <em>true</em> if <em>this</em> overlaps <em>other</em>, <em>false</em> otherwise. Touching
+does not count as an overlap.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~8"></span>
+              class(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-other~2"></span>
+              type(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>other</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>logical</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-aabb_union"></span> <h3>public  function <a href='../proc/aabb_union.html'>aabb_union</a>(x, y) result(z)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Combines AABBs <em>x</em> and <em>y</em> to return a new AABB <em>z</em>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-x"></span>
+              type(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>x</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-y"></span>
+              type(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>y</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>type(<a href='../type/aabb_t.html'>aabb_t</a>)</small>
+    </h4>
+    
+
+    </div>
+  </div>
+
+        </section>
+        <br>
+
+        <section>
+          <h2>Subroutines</h2>
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-aabb_init"></span> <h3>public  subroutine <a href='../proc/aabb_init.html'>aabb_init</a>(this, lbnd, ubnd)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Initializes an <em>aabb_t</em> instance from lower and upper bounds.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this"></span>
+              class(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lbnd~2"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>lbnd</strong></td>
+            <td>
+<p>Lower bound</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ubnd~2"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>ubnd</strong></td>
+            <td>
+<p>Upper bound</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-aabb_print"></span> <h3>public  subroutine <a href='../proc/aabb_print.html'>aabb_print</a>(this, frmt, str)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Prints an AABB.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~2"></span>
+              class(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-frmt~4"></span>
+              character(len=*),
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>frmt</strong></td>
+            <td>
+<p>Fortran-style format string for a real number. Default: <em>(g0.6)</em>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-str~25"></span>
+              character(len=:),
+            </td>
+<td>intent(out),</td>
+              <td>optional,</td>            <td>
+              allocatable
+            </td>
+            <td>::</td>
+            <td><strong>str</strong></td>
+            <td>
+<p>If present, the output is printed to this string instead of STDOUT.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-aabb_clear"></span> <h3>public  subroutine <a href='../proc/aabb_clear.html'>aabb_clear</a>(this)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Clears all attributes of an AABB and sets them to zero.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~3"></span>
+              class(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-aabb_get_extent"></span> <h3>public  subroutine <a href='../proc/aabb_get_extent.html'>aabb_get_extent</a>(this, extent)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates the extent of an <em>aabb</em>. The <em>extent</em> of an AABB is defined as
+the difference between its upper and lower bounds.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~4"></span>
+              class(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-extent"></span>
+              real(kind=rp),
+            </td>
+<td>intent(out),</td>
+              <td></td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>extent</strong></td>
+            <td>
+<p>Extent of an AABB.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-aabb_update"></span> <h3>public  subroutine <a href='../proc/aabb_update.html'>aabb_update</a>(this, lbnd, ubnd)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Updates an AABB with new bounds.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~5"></span>
+              class(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lbnd~3"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td>optional,</td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>lbnd</strong></td>
+            <td>
+<p>Lower bound</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ubnd~3"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td>optional,</td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>ubnd</strong></td>
+            <td>
+<p>Upper bound</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-aabb_fatten"></span> <h3>public  subroutine <a href='../proc/aabb_fatten.html'>aabb_fatten</a>(this, frac)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Fattens an AABB by a fraction of its base extent.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~6"></span>
+              class(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-frac"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>frac</strong></td>
+            <td>
+<p>Fraction of AABB base extent.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-aabb_calc_center"></span> <h3>public  subroutine <a href='../proc/aabb_calc_center.html'>aabb_calc_center</a>(this)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates the center of an <em>aabb</em>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~9"></span>
+              class(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-aabb_calc_srfarea"></span> <h3>public  subroutine <a href='../proc/aabb_calc_srfarea.html'>aabb_calc_srfarea</a>(this)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Calculates the surface area of an <em>aabb</em>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~10"></span>
+              class(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+<p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+        </section>
+        <br>
+
+
+
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              brownpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

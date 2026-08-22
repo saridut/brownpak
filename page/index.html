@@ -1,0 +1,457 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for brownpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>User Guide &ndash; brownpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">brownpak <small>0.7</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="index.html">User Guide</a></li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>User Guide</h1>
+    <div class="container p-2 mb-4 bg-light border rounded-3">
+      <div class="row align-items-center justify-content-between">
+        <div class="col">
+          <ul class="list-inline" style="margin-bottom:0px; display:inline">
+              <li class="list-inline-item" id="author"><i class="fa fa-pencil"></i> Sarit Dutta</li>
+          </ul>
+        </div>
+        <div class="col">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-end mb-0">
+              <li class="breadcrumb-item active" aria-current="page">User Guide</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+
+    <div class="col-9" id='text'>
+      <p>The source code is written in Fortran compliant with the 2008 standard. There
+is a dependency on the Intel Math Kernel Library (MKL). I have compiled the
+code with gfortran-8.3 compiler and MKL 2019 Update 4.</p>
+<h2>Getting the source files</h2>
+<p>The simplest way is to clone the <a href="https://github.com/saridut/brownpak">repo</a>
+from GitHub.</p>
+<div class="codehilite"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/saridut/brownpak.git<span class="w"> </span>brownpak
+</code></pre></div>
+
+<p>This will download the source files in the directory <em>brownpak</em>.
+Otherwise a zip archive containing the source can also be downloaded directly
+from the GitHub repo.</p>
+<h2>Directory structure</h2>
+<p>The directory structure is as follows:</p>
+<ul>
+<li><em>src</em> contains the Fortran source files. </li>
+<li><em>lib</em> contains the <em>nitsol.a</em> library after compilation.</li>
+<li><em>bin</em> contains the compiled executable, named <em>brownpak</em>. The executable can
+  be run directly from here, or from some other location with appropriately
+  specified path to the executable. It is best not to move around the
+executable, rather invoke the executable from the directory where you want to
+run it.</li>
+<li><em>build</em> is the build directory. It contains a makefile. It is necessary to
+  update the paths in the makefile to suit the local system.</li>
+<li><em>utils</em> contains several utilities. There are python scripts the generate
+  initial configuration, fortran routines to extract configurations, etc.</li>
+<li><em>tests</em> contains testing routines for development purposes. This need not be
+  necessarily present.</li>
+<li><em>docs</em> contain files for generating autogenerated Fortran documentation (using
+ <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>. The
+ documentation can be accessed from <a href="https://saridut.github.io/brownpak/index.html">here</a>.</li>
+</ul>
+<h2>Installation</h2>
+<h3>Requirements</h3>
+<ul>
+<li>A Fortran compiler compliant with the 2008 standard.</li>
+<li><a href="https://fypp.readthedocs.io/en/stable/index.html">Fypp</a></li>
+<li><a href="https://www.intel.com/content/www/us/en/developer/tools/oneapi/onemkl.html">Intel MKL</a></li>
+</ul>
+<h3>Compilation</h3>
+<p>The makefile <em>build/Makefile</em> can be used to compile and install the executable
+<em>brownpak</em> in the <em>bin</em> directory. Be aware that the libray <em>nitsol.a</em> may need
+to be compiled separately and put in <em>lib</em>.
+The variables <em>MKLROOT</em> and <em>MKL_INTRFC</em> may need to be changed depending on
+the machine. Some of the programs in <em>utilies</em> have separate makefiles and also
+need to be compiled.</p>
+<h2>Input and output files</h2>
+<p>Run the executable thus:</p>
+<div class="codehilite"><pre><span></span><code>brownpak<span class="w"> </span><span class="nv">fn_control</span><span class="o">=</span>&lt;str&gt;<span class="w"> </span><span class="nv">job_tag</span><span class="o">=</span>&lt;int&gt;
+</code></pre></div>
+
+<p>Both the arguments <code>fn_control</code> and <code>job_tag</code> are optional.
+If you do not specify the name of the control file, it will be assumed to be
+<code>control.txt</code>. The <code>job_tag</code> argument is there to help running array jobs on a
+cluster. For example, with SGE job scheduler I can request array jobs numbered
+from 1-16 and specify <code>job_tag=$SGE_TASK_ID</code>. Then all output files will have
+the numbers 1-16 appended to their file names, like traj.bin.1, traj.bin.2, etc.</p>
+<p>Instead to running the executable from <em>bin</em>, you can run it from some other
+directory as</p>
+<div class="codehilite"><pre><span></span><code>path_to_bin/brownpak<span class="w"> </span><span class="nv">fn_control</span><span class="o">=</span>controlfile.txt<span class="w">  </span><span class="nv">job_tag</span><span class="o">=</span>some_number
+</code></pre></div>
+
+<p>The above is more convenient with running multiple jobs on a cluster.</p>
+<p><em>brownpak</em> reads several input files and produces several output files. The input
+files are:</p>
+<ul>
+<li><code>fn_control</code>: This file contains various directives on what simulation to
+  run, time steps, etc. The directives are provided as a list of key-value
+pairs. The default name for this file is <em>control.txt</em>.</li>
+<li><code>fn_cfg</code>: This is specified in <code>fn_control</code>. This file contains the
+  configuration of the system of be simulated, i.e. atom positions,
+interactions, etc. The extension for this file is <em>.cfg</em>, though it is not
+mandatory.</li>
+</ul>
+<p>The output files are:</p>
+<ul>
+<li><code>fn_traj</code>: This is a binary file containing the trajectory data. These have
+  extension of <em>.bin</em>, though not mandatory.</li>
+<li><code>fn_stats</code>: This is a text file containing a minimal set of statistics.
+  Further statistics may be obtained by post processing <code>fn_traj</code>. During
+  equilibration, the statistics will be written to a file called <code>fn_stats.eq</code>.</li>
+<li><em>brownpak.log</em>: Log file. Check this for progress and error messsages</li>
+</ul>
+<h2>Structure of the control file</h2>
+<p>Here is a sample control file. It is called `control.txt.</p>
+<div class="codehilite"><pre><span></span><code><span class="c1"># Global cutoff</span>
+rcutoff<span class="w">             </span><span class="m">2</span>.245D0
+<span class="c1"># Verlet skin thickness</span>
+tskin<span class="w">               </span><span class="m">2</span>.1D0
+<span class="c1"># Pairlist generation method: &#39;VER&#39; | &#39;CL&#39; | &#39;AABBT&#39; | &#39;N2&#39;</span>
+<span class="c1"># &#39;VER&#39;: Verlet list, &#39;CL&#39;: Cell list, &#39;AABBT&#39;: AABB tree, &#39;N2&#39;: Direct N^2</span>
+mth_ptgen<span class="w">           </span>VER
+<span class="c1"># Switch off electrostatics? {T, F}. Not implemented.</span>
+lelst<span class="w">               </span>F
+<span class="c1"># Switch off pairwise interactions? {T, F}</span>
+lvdw<span class="w">                </span>T
+<span class="c1"># Switch off hydrodynamics interactions? {T, F}</span>
+lhdia<span class="w">               </span>T
+<span class="c1"># Exclude nearest bonded atoms? 1: bonds, 2: angles, 3: dihedrals</span>
+excluded_atoms<span class="w">      </span><span class="m">1</span>
+<span class="c1"># Factorization method for mobility matrix. {&#39;CHOL&#39;: Cholesky, &#39;LANC&#39;: Krylov}</span>
+mob_fctr<span class="w">            </span>CHOL
+<span class="c1"># For KSP-based method, maximum number of iterations. Must be present if `mth = &#39;LANC&#39;`.</span>
+lanc_mxitr<span class="w">          </span><span class="m">1</span>
+<span class="c1"># For KSP-based method, desired tolerance Must be present if `mth = &#39;LANC&#39;`.</span>
+lanc_tol<span class="w">            </span><span class="m">1</span>.0D-3
+<span class="c1"># Integrator for SDE: {&#39;SE&#39;: Semi-implicit euler &#39;EE&#39;: Explicit euler}</span>
+bdintg<span class="w">              </span>SE
+<span class="c1"># For semi-implicit euler, maximum number of nonlinear iterations. Must be present if</span>
+<span class="c1"># `bdintg = &#39;SE&#39;`.</span>
+se_nlmxitr<span class="w">          </span><span class="m">200</span>
+<span class="c1"># Semi-implicit euler: Maximum Krylov subspace dimension when GMRES is used</span>
+se_kdmax<span class="w">            </span><span class="m">25</span>
+<span class="c1"># Tolerance for semi-implicit euler</span>
+se_tol<span class="w">              </span><span class="m">1</span>.0D-6<span class="w">  </span><span class="m">1</span>.0D-14
+<span class="c1"># Binsize for statistics</span>
+stats_binsize<span class="w">       </span><span class="m">1</span><span class="w"> </span><span class="m">1</span>
+
+<span class="c1"># Step size</span>
+tim_stp<span class="w">             </span><span class="m">5</span>.0D-3
+<span class="c1"># Number of simulation steps</span>
+nts_sim<span class="w">             </span><span class="m">2</span>.0D4
+<span class="c1"># Mobility tensor sampling frequency</span>
+nts_mobsam<span class="w">          </span><span class="m">1</span>
+<span class="c1"># Frequency of dumping trajectory</span>
+nts_dump<span class="w">            </span><span class="m">200</span>
+<span class="c1"># Frequency of sampling statistics</span>
+nts_samp<span class="w">            </span><span class="m">200</span>
+<span class="c1"># Frequency of logging</span>
+nts_log<span class="w">             </span><span class="m">200</span>
+
+<span class="c1"># {T, F}. Whether the simulation is restarted.</span>
+lrevive<span class="w">             </span>F
+<span class="c1"># {T, F}. Whether to initialize the random number generator by reading</span>
+<span class="c1"># a seed from a file. If `read_seed` == T, the seed will be read from</span>
+<span class="c1"># a file &#39;random_seed.txt&#39;</span>
+read_seed<span class="w">           </span>F
+<span class="c1"># {T, F}. Whether to write the random number generator seed. If</span>
+<span class="c1">#  `write_seed` == T the seed will be written to a file named</span>
+<span class="c1">#  &#39;random_seed.txt&#39;</span>
+write_seed<span class="w">          </span>F
+<span class="c1"># Should the trajectory be written to file? {T, F}</span>
+write_traj<span class="w">          </span>T
+<span class="c1"># Name of the file containing the initial configuration</span>
+fn_cfg<span class="w">              </span>bb-120-0.cfg
+<span class="c1"># Name of the revive file</span>
+fn_revive<span class="w">           </span>revive.bin
+<span class="c1"># Name of the statistics file</span>
+fn_stats<span class="w">            </span>stats.txt
+<span class="c1"># Name of the trajectory file</span>
+fn_traj<span class="w">             </span>traj.bin
+</code></pre></div>
+
+<div class="alert alert-warning">
+<p class="alert-title h4">Warning</p>
+<p>There are no checks performed on the consistency of the values provided
+in the control file. If you use unphysical values, your results may be incorrect
+or the program may crash.</p>
+</div>
+<p>There can be blank lines between the keywords. Comments begin with <code>#</code>. If the
+<code>#</code> character is found on any line the rest of the line after <code>#</code> will be
+discarded. The keywords and the values must be separated by one or more whitespaces.</p>
+<p>On some specific aspects of the value format:</p>
+<ul>
+<li>Strings need not be quoted</li>
+<li>Booleans may be simply given as T or F instead of .true. or .false.</li>
+<li>Floats are always double precision, so please use <code>*.D*</code> fortran format. For
+  example, a value of <code>2.1</code> is single precision; instead specify it at <code>2.1D0</code>.
+  Other exponents are similar, e.g., <code>1.0D-2</code> for <code>0.01</code>.</li>
+<li>Values requiring uppercase letters must be given in that form</li>
+<li>All the keywords starting with <code>nts</code> except <code>nts_md</code> are long ints. For
+  convenience these values may be given in <code>*.D*</code> format. Internally they will
+  be cast as long ints. </li>
+<li>Choosing <code>nts_dump &lt;= nts_samp</code> is a good idea, but do not dump too frequently
+  either.</li>
+</ul>
+<h2>Interactions</h2>
+<p>The following kinds of interactions are available (or can be made available with
+minimal effort):</p>
+<ul>
+<li>
+<p><strong>Bonds</strong></p>
+<p>All bonds have a <em>type</em> called <em>bond_type</em>.  <em>bond_type</em>s are assigned
+by the user. For example, in a A-B diblock polymer, the user may choose A-A bonds
+as type 1, B-B bonds as type 2, and the A-B bond as type 3.</p>
+<p>Each <em>bond_type</em> is completely determined by a <em>style</em>, called <em>bond_style</em>,
+and a set of parameters, called <em>bond_params</em>. <em>bond_style</em>s are chosen from the
+list of available styles, as specified in <a href="../module/ia_bond_m.html">ia_bond_m</a>. The number of required
+parameters depend on the chosen style. The maximum number of parameters is
+<a href="../module/atmcfg_m.html#variable-mxparam">mxparam</a>.  For example, in our A-B diblock, the A-A bonds can be
+of type 1, with style 3 (corresponding to Kremer-Grest bond), and a set of four
+parameters; the B-B bonds can be of type 2, and also of style 3, with a set
+of four parameters, same as or different from the parameters of A-A bonds.</p>
+</li>
+<li>
+<p><strong>Angles</strong></p>
+<p>Similar to bonds, angles have types and styles as well. See <a href="../module/ia_angle_m.html">ia_angle_m</a>.
+Only one non-trivial style is available, as this is the most commonly used
+style for polymers. However, more styles can be added if necessary.</p>
+</li>
+<li>
+<p><strong>Dihedrals</strong></p>
+<p>Dihedrals are not typically used in the kind of polymer models I deal with.
+So, only the trivial style is present. In case you need a dihedral, add the
+appropriate routines to <a href="../module/ia_dihedral_m.html">ia_dihedral_m</a>.</p>
+</li>
+<li>
+<p><strong>Tethers</strong></p>
+<p>Tethers are pointwise restraints on one or more atoms. There can be multiple
+tethers, see <a href="../module/ia_tether_m.html">ia_tether_m</a>.</p>
+</li>
+<li>
+<p><strong>Pairwise</strong></p>
+<p>See <a href="../module/ia_vdw_m.html">ia_vdw_m</a> for a list. </p>
+</li>
+<li>
+<p><strong>External</strong></p>
+<p>There is no working implementation of external interactions. The idea is
+this: I do not know what kind of external interactions you need, but I do not
+want to restrict you into a set of predefined interactions. So, modify the
+module <a href="../module/ia_external_m.html">ia_external_m</a> to your choice, while keeping the interface intact.  A
+guiding principle is that external interactions are generally fields that act
+on all the atoms in the sytem, but in some sense this covers everything.
+Remember to update the stress as you add external interactions.</p>
+</li>
+</ul>
+<h2>Restarting a simulation</h2>
+<p>To restart a simulation, set <code>nts_sim</code> to a higher value in the <em>control</em> file
+and start the simulations. Note that an unusual situation may happen if you are
+restarting after your job got killed/you deliberately killed it. In this case,
+it is possible that the data written in <em>fn_stats</em> and <em>fn_traj</em> are a few time
+steps ahead of what is in <em>fn_dump</em>. This is most annoying; to get rid of such
+unwanted annoyances, I have written a small python script called <code>sync.py</code> that
+lives at <code>utils/sync</code>. This script basically compares both <em>fn_traj</em>  and
+<em>fn_stats</em> with <em>fn_dump</em> and shaves off the extra records. You can run it
+before resubmitting a killed job. Use it with care, you <em>may</em> lose data.</p>
+<h1>Updating documentation (for developers)</h1>
+<ul>
+<li>
+<p>API documentation (Fortran files) is generated using
+ <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>. As required by FORD,
+the documentation is written in Markdown. All versions of Markdown may not be
+supported, please experiment to see what works. Whole of GFM definitely doesn't.</p>
+</li>
+<li>
+<p>FORD also processes a User's Guide page, also written in Markdown. The source
+for this is <code>index.md</code> in <code>docs/pages</code>. This may change in future, as I would
+prefer this to be in reStructuredText.</p>
+</li>
+<li>
+<p>The <em>html</em> pages generated by FORD is hosted on GitHub Pages for this
+  repository. For a number of reasons, pushing newly generated <em>html</em> pages is
+not straightforward. These pages are pushed to the <em>gh-pages</em> branch, not to
+<em>master</em>.</p>
+</li>
+<li>
+<p>Assume that you have cloned the repo as usual, worked on it, and now you wish to update 
+the documentation. This will be done via git worktree, as discussed by 
+<a href="https://sangsoonam.github.io/2019/02/08/using-git-worktree-to-deploy-github-pages.html">Sangsoo Nam</a>.</p>
+</li>
+<li>
+<p>Commit your current work and push. From the root of the repo, first create a
+linked worktree as follows:</p>
+</li>
+</ul>
+<div class="codehilite"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>docs
+git<span class="w"> </span>worktree<span class="w"> </span>add<span class="w"> </span>html<span class="w"> </span>gh-pages
+<span class="nb">cd</span><span class="w"> </span>html
+</code></pre></div>
+
+<p>This will create a linked worktree in the directory <code>docs/html</code> and enter it. If
+you do</p>
+<div class="codehilite"><pre><span></span><code>git<span class="w"> </span>branch
+</code></pre></div>
+
+<p>now, you will see the current branch to be <em>gh-pages</em>.</p>
+<ul>
+<li><code>docs/html</code> is where the <em>html</em> pages will finally live. Now, clean it. </li>
+</ul>
+<div class="codehilite"><pre><span></span><code>git<span class="w"> </span>rm<span class="w"> </span>-rf<span class="w"> </span>.
+</code></pre></div>
+
+<ul>
+<li>Next, create an empty file <code>.nojekyll</code>. This prevents Jekyll from fiddling
+  with stuff inside <code>html</code>.</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>touch<span class="w"> </span>.nojekyll
+</code></pre></div>
+
+<ul>
+<li>Change directory to <code>docs</code>.</li>
+</ul>
+<div class="codehilite"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>../docs
+</code></pre></div>
+
+<ul>
+<li>Create a temporary directory called <code>docs/tmp</code>. FORD will generate the <em>html</em>
+  files here, which will be copied to <code>docs/html</code>. This is necessary because
+FORD deletes everything inside its output directory, including <code>.git</code>.</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>mkdir<span class="w"> </span>tmp
+</code></pre></div>
+
+<ul>
+<li>Run FORD. Move the <em>html</em> pages to <code>html</code>. Delete <code>tmp</code>.</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>ford<span class="w"> </span>-o<span class="w"> </span>tmp<span class="w"> </span>brownpak.md
+mv<span class="w"> </span>tmp/*<span class="w"> </span>html/
+rm<span class="w"> </span>-r<span class="w"> </span>tmp
+</code></pre></div>
+
+<ul>
+<li>Go in <code>html</code>, add, commit, and push to <em>gh-pages</em>.</li>
+</ul>
+<div class="codehilite"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>html
+git<span class="w"> </span>add<span class="w"> </span>--all
+git<span class="w"> </span>commit<span class="w"> </span>-a<span class="w"> </span>--allow-empty-message<span class="w"> </span>-m<span class="w"> </span><span class="s1">&#39;&#39;</span>
+git<span class="w"> </span>push<span class="w"> </span>origin<span class="w"> </span>gh-pages
+</code></pre></div>
+
+<ul>
+<li>Get back to <code>docs</code>. Then get rid of the worktree.</li>
+</ul>
+<div class="codehilite"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>../docs
+git<span class="w"> </span>worktree<span class="w"> </span>remove<span class="w"> </span>html
+</code></pre></div>
+    </div>
+  </div>
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              brownpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

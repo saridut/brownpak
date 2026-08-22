@@ -1,0 +1,3222 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for brownpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>aabbtree_m &ndash; brownpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">brownpak <small>0.7</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="../page/index.html">User Guide</a></li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>aabbtree_m
+      <small>Module</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 2.7% of total for modules and submodules.">196 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/aabbtree_m.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/aabbtree_m.f90.html'>aabbtree_m.f90</a></li>
+            <li class="breadcrumb-item active" aria-current="page">aabbtree_m</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+
+  <div class="row">
+    <div class="col-md-3">
+        <div id="sidebar">
+      <h3>Contents</h3>
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#vars-0"
+         aria-expanded="false" aria-controls="vars-0">
+         <h4 class="card-header bg-primary text-white">Variables</h4>
+      </a>
+      <div id="vars-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/aabbtree_m.html#variable-null_node">NULL_NODE</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#variable-stack">stack</a>
+        </div>
+      </div>
+    </div>
+
+  
+  
+  
+  
+  
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#inters-0"
+         aria-expanded="false" aria-controls="inters-0">
+         <h4 class="card-header bg-primary text-white">Interfaces</h4>
+      </a>
+      <div id="inters-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-node_isleaf">node_isleaf</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-node_asstr">node_asstr</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-get_num_atoms">get_num_atoms</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-get_aabb">get_aabb</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-get_height">get_height</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-get_max_balance">get_max_balance</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-get_srfarea_ratio">get_srfarea_ratio</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-balance">balance</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-calc_height">calc_height</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-fs_acquire">fs_acquire</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-node_init">node_init</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-init">init</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-print">print</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-clear">clear</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-delete">delete</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-insert">insert</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-remove">remove</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-remove_all">remove_all</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-update_fatm">update_fatm</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-update_fatmaabb">update_fatmaabb</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-query_watm">query_watm</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-query_watmaabb">query_watmaabb</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-query_waabb">query_waabb</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-rebuild">rebuild</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-validate">validate</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-insert_leaf">insert_leaf</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-remove_leaf">remove_leaf</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-fs_return">fs_return</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-validate_structure">validate_structure</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#interface-validate_metrics">validate_metrics</a>
+        </div>
+      </div>
+    </div>
+
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#types-0"
+         aria-expanded="false" aria-controls="types-0">
+         <h4 class="card-header bg-primary text-white">Derived Types</h4>
+      </a>
+      <div id="types-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/aabbtree_m.html#type-node_t">node_t</a>
+            <a class="list-group-item" href="../module/aabbtree_m.html#type-aabbtree_t">aabbtree_t</a>
+        </div>
+      </div>
+    </div>
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+  </div>
+
+    </div>
+
+    <div class="col-md-9" id='text'>
+      <p>Implements an axis-aligned bounding box (AABB) tree.
+This code is adapted from the C++ implementation by 
+<a href="http://lesterhedges.net">Lester Hedges</a>. The original
+C++ implementation can be found <a href="https://github.com/lohedges/aabbcc#readme">here</a>.</p>
+<br>          <div class="card mb-4">
+      <h3 class="card-header card-title bg-light">Uses</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <ul class="list-inline">
+                  <li class="list-inline-item"><a href='constants_m.html'>constants_m</a></li>
+                  <li class="list-inline-item"><a href='aabb_m.html'>aabb_m</a></li>
+                  <li class="list-inline-item"><a href='vector_m.html'>vector_m</a></li>
+                  <li class="list-inline-item"><a href='strings_m.html'>strings_m</a></li>
+              </ul>
+            </li>
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~aabbtree_m~~UsesGraph Pages: 1 -->
+<svg id="moduleaabbtree_mUsesGraph" width="493pt" height="121pt"
+ viewBox="0.00 0.00 493.10 120.85" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~aabbtree_m~~UsesGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 116.85)">
+<title>module~~aabbtree_m~~UsesGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-116.85 489.1,-116.85 489.1,4 -4,4"/>
+<!-- module~aabbtree_m -->
+<g id="module~~aabbtree_m~~UsesGraph_node1" class="node">
+<title>module~aabbtree_m</title>
+<polygon fill="none" stroke="black" points="485.1,-61.77 415.83,-61.77 415.83,-39 485.1,-39 485.1,-61.77"/>
+<text text-anchor="middle" x="450.46" y="-46.04" font-family="Helvetica,sans-Serif" font-size="10.50">aabbtree_m</text>
+</g>
+<!-- module~aabb_m -->
+<g id="module~~aabbtree_m~~UsesGraph_node2" class="node">
+<title>module~aabb_m</title>
+<g id="a_module~~aabbtree_m~~UsesGraph_node2"><a xlink:href="../module/aabb_m.html" xlink:title="aabb_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="378.94,-100.77 324.94,-100.77 324.94,-78 378.94,-78 378.94,-100.77"/>
+<text text-anchor="middle" x="351.94" y="-85.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabb_m</text>
+</a>
+</g>
+</g>
+<!-- module~aabbtree_m&#45;&gt;module~aabb_m -->
+<g id="module~~aabbtree_m~~UsesGraph_edge1" class="edge">
+<title>module~aabbtree_m&#45;&gt;module~aabb_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M420.24,-62.19C410.71,-66.04 399.99,-70.37 389.96,-74.43"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="388.8,-71.12 380.84,-78.11 391.42,-77.61 388.8,-71.12"/>
+</g>
+<!-- module~constants_m -->
+<g id="module~~aabbtree_m~~UsesGraph_node3" class="node">
+<title>module~constants_m</title>
+<g id="a_module~~aabbtree_m~~UsesGraph_node3"><a xlink:href="../module/constants_m.html" xlink:title="constants_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="194.04,-80.77 121.77,-80.77 121.77,-58 194.04,-58 194.04,-80.77"/>
+<text text-anchor="middle" x="157.91" y="-65.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">constants_m</text>
+</a>
+</g>
+</g>
+<!-- module~aabbtree_m&#45;&gt;module~constants_m -->
+<g id="module~~aabbtree_m~~UsesGraph_edge2" class="edge">
+<title>module~aabbtree_m&#45;&gt;module~constants_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M415.43,-48.67C396.9,-48.17 373.61,-48.24 352.94,-50.39"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M350.94,-50.39C310.76,-54.56 299.67,-42.51 260.05,-50.39"/>
+</g>
+<!-- module~strings_m -->
+<g id="module~~aabbtree_m~~UsesGraph_node4" class="node">
+<title>module~strings_m</title>
+<g id="a_module~~aabbtree_m~~UsesGraph_node4"><a xlink:href="../module/strings_m.html" xlink:title="strings_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="288.06,-100.77 230.04,-100.77 230.04,-78 288.06,-78 288.06,-100.77"/>
+<text text-anchor="middle" x="259.05" y="-85.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">strings_m</text>
+</a>
+</g>
+</g>
+<!-- module~aabbtree_m&#45;&gt;module~strings_m -->
+<g id="module~~aabbtree_m~~UsesGraph_edge3" class="edge">
+<title>module~aabbtree_m&#45;&gt;module~strings_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M350.94,-50.39C328.74,-52.69 305.64,-62.71 288.29,-72.02"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="286.61,-68.95 279.61,-76.91 290.04,-75.05 286.61,-68.95"/>
+</g>
+<!-- module~vector_m -->
+<g id="module~~aabbtree_m~~UsesGraph_node5" class="node">
+<title>module~vector_m</title>
+<g id="a_module~~aabbtree_m~~UsesGraph_node5"><a xlink:href="../module/vector_m.html" xlink:title="vector_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="379.83,-22.77 324.06,-22.77 324.06,0 379.83,0 379.83,-22.77"/>
+<text text-anchor="middle" x="351.94" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">vector_m</text>
+</a>
+</g>
+</g>
+<!-- module~aabbtree_m&#45;&gt;module~vector_m -->
+<g id="module~~aabbtree_m~~UsesGraph_edge4" class="edge">
+<title>module~aabbtree_m&#45;&gt;module~vector_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M420.24,-38.58C410.87,-34.79 400.36,-30.54 390.48,-26.55"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="392.08,-23.42 381.49,-22.92 389.45,-29.91 392.08,-23.42"/>
+</g>
+<!-- module~aabb_m&#45;&gt;module~constants_m -->
+<g id="module~~aabbtree_m~~UsesGraph_edge5" class="edge">
+<title>module~aabb_m&#45;&gt;module~constants_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M324.71,-100.01C300.02,-108.53 262.15,-117.79 230.04,-109.39 213.44,-105.04 196.62,-95.85 183.51,-87.37"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="185.77,-84.68 175.53,-81.97 181.85,-90.47 185.77,-84.68"/>
+</g>
+<!-- module~aabb_m&#45;&gt;module~strings_m -->
+<g id="module~~aabbtree_m~~UsesGraph_edge6" class="edge">
+<title>module~aabb_m&#45;&gt;module~strings_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M324.65,-89.39C316.96,-89.39 308.36,-89.39 300.02,-89.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="300.02,-85.89 290.02,-89.39 300.02,-92.89 300.02,-85.89"/>
+</g>
+<!-- iso_fortran_env -->
+<g id="module~~aabbtree_m~~UsesGraph_node6" class="node">
+<title>iso_fortran_env</title>
+<g id="a_module~~aabbtree_m~~UsesGraph_node6"><a xlink:href="http://fortranwiki.org/fortran/show/iso_fortran_env" xlink:title="iso_fortran_env">
+<polygon fill="#337ab7" stroke="#337ab7" points="85.77,-80.77 0,-80.77 0,-58 85.77,-58 85.77,-80.77"/>
+<text text-anchor="middle" x="42.88" y="-65.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">iso_fortran_env</text>
+</a>
+</g>
+</g>
+<!-- module~constants_m&#45;&gt;iso_fortran_env -->
+<g id="module~~aabbtree_m~~UsesGraph_edge7" class="edge">
+<title>module~constants_m&#45;&gt;iso_fortran_env</title>
+<path fill="none" stroke="#7fff00" stroke-dasharray="5,2" d="M121.45,-69.39C113.8,-69.39 105.54,-69.39 97.37,-69.39"/>
+<polygon fill="#7fff00" stroke="#7fff00" points="97.45,-65.89 87.45,-69.39 97.45,-72.89 97.45,-65.89"/>
+</g>
+<!-- module~strings_m&#45;&gt;module~constants_m -->
+<g id="module~~aabbtree_m~~UsesGraph_edge8" class="edge">
+<title>module~strings_m&#45;&gt;module~constants_m</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M229.64,-83.65C222.09,-82.13 213.73,-80.44 205.48,-78.78"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="206.36,-75.39 195.87,-76.84 204.98,-82.25 206.36,-75.39"/>
+</g>
+<!-- module~vector_m&#45;&gt;module~constants_m -->
+<g id="module~~aabbtree_m~~UsesGraph_edge9" class="edge">
+<title>module~vector_m&#45;&gt;module~constants_m</title>
+<path fill="none" stroke="#7f00ff" stroke-dasharray="5,2" d="M330.45,-23.13C312.54,-32.67 285.48,-45.33 260.05,-50.39"/>
+<path fill="none" stroke="#7f00ff" stroke-dasharray="5,2" d="M258.05,-50.39C240.87,-53.8 222,-57.45 205.37,-60.62"/>
+<polygon fill="#7f00ff" stroke="#7f00ff" points="204.92,-57.14 195.75,-62.45 206.23,-64.02 204.92,-57.14"/>
+</g>
+<!-- module~qsort_m -->
+<g id="module~~aabbtree_m~~UsesGraph_node7" class="node">
+<title>module~qsort_m</title>
+<g id="a_module~~aabbtree_m~~UsesGraph_node7"><a xlink:href="../module/qsort_m.html" xlink:title="qsort_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="286.05,-22.77 232.05,-22.77 232.05,0 286.05,0 286.05,-22.77"/>
+<text text-anchor="middle" x="259.05" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">qsort_m</text>
+</a>
+</g>
+</g>
+<!-- module~vector_m&#45;&gt;module~qsort_m -->
+<g id="module~~aabbtree_m~~UsesGraph_edge10" class="edge">
+<title>module~vector_m&#45;&gt;module~qsort_m</title>
+<path fill="none" stroke="#7f00ff" stroke-dasharray="5,2" d="M323.67,-11.39C315.55,-11.39 306.5,-11.39 297.83,-11.39"/>
+<polygon fill="#7f00ff" stroke="#7f00ff" points="297.88,-7.89 287.88,-11.39 297.88,-14.89 297.88,-7.89"/>
+</g>
+<!-- module~qsort_m&#45;&gt;module~constants_m -->
+<g id="module~~aabbtree_m~~UsesGraph_edge11" class="edge">
+<title>module~qsort_m&#45;&gt;module~constants_m</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M237.99,-23.12C223.88,-31.38 204.75,-42.57 188.84,-51.87"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="187.11,-48.83 180.25,-56.9 190.64,-54.87 187.11,-48.83"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsesGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsesGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+          <div class="card">
+      <h3 class="card-header card-title bg-light">Used by</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <ul class="list-inline">
+                <li class="list-inline-item"><h5>Descendants:</h5></li>
+                  <li class="list-inline-item"><a href='aabbtree_sm.html'>aabbtree_sm</a></li>
+              </ul>
+            </li>
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~aabbtree_m~~UsedByGraph Pages: 1 -->
+<svg id="moduleaabbtree_mUsedByGraph" width="589pt" height="91pt"
+ viewBox="0.00 0.00 588.83 90.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~aabbtree_m~~UsedByGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 86.77)">
+<title>module~~aabbtree_m~~UsedByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-86.77 584.83,-86.77 584.83,4 -4,4"/>
+<!-- module~aabbtree_m -->
+<g id="module~~aabbtree_m~~UsedByGraph_node1" class="node">
+<title>module~aabbtree_m</title>
+<polygon fill="none" stroke="black" points="69.27,-61.77 0,-61.77 0,-39 69.27,-39 69.27,-61.77"/>
+<text text-anchor="middle" x="34.63" y="-46.04" font-family="Helvetica,sans-Serif" font-size="10.50">aabbtree_m</text>
+</g>
+<!-- module~aabbtree_sm -->
+<g id="module~~aabbtree_m~~UsedByGraph_node2" class="node">
+<title>module~aabbtree_sm</title>
+<g id="a_module~~aabbtree_m~~UsedByGraph_node2"><a xlink:href="../module/aabbtree_sm.html" xlink:title="aabbtree_sm">
+<polygon fill="#5bc0de" stroke="#5bc0de" points="179.79,-82.77 105.27,-82.77 105.27,-60 179.79,-60 179.79,-82.77"/>
+<text text-anchor="middle" x="142.53" y="-67.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_sm</text>
+</a>
+</g>
+</g>
+<!-- module~aabbtree_sm&#45;&gt;module~aabbtree_m -->
+<g id="module~~aabbtree_m~~UsedByGraph_edge2" class="edge">
+<title>module~aabbtree_sm&#45;&gt;module~aabbtree_m</title>
+<path fill="none" stroke="#ff0000" d="M104.79,-64.1C96.99,-62.55 88.68,-60.9 80.62,-59.31"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="81.44,-55.9 70.95,-57.39 80.08,-62.77 81.44,-55.9"/>
+</g>
+<!-- module~pairtab_m -->
+<g id="module~~aabbtree_m~~UsedByGraph_node3" class="node">
+<title>module~pairtab_m</title>
+<g id="a_module~~aabbtree_m~~UsedByGraph_node3"><a xlink:href="../module/pairtab_m.html" xlink:title="pairtab_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="172.29,-41.77 112.77,-41.77 112.77,-19 172.29,-19 172.29,-41.77"/>
+<text text-anchor="middle" x="142.53" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">pairtab_m</text>
+</a>
+</g>
+</g>
+<!-- module~pairtab_m&#45;&gt;module~aabbtree_m -->
+<g id="module~~aabbtree_m~~UsedByGraph_edge1" class="edge">
+<title>module~pairtab_m&#45;&gt;module~aabbtree_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M112.31,-35.9C102.6,-37.74 91.55,-39.82 80.92,-41.83"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="80.29,-38.39 71.12,-43.68 81.59,-45.27 80.29,-38.39"/>
+</g>
+<!-- module~interaction_m -->
+<g id="module~~aabbtree_m~~UsedByGraph_node4" class="node">
+<title>module~interaction_m</title>
+<g id="a_module~~aabbtree_m~~UsedByGraph_node4"><a xlink:href="../module/interaction_m.html" xlink:title="interaction_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="291.81,-41.77 215.79,-41.77 215.79,-19 291.81,-19 291.81,-41.77"/>
+<text text-anchor="middle" x="253.8" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">interaction_m</text>
+</a>
+</g>
+</g>
+<!-- module~interaction_m&#45;&gt;module~pairtab_m -->
+<g id="module~~aabbtree_m~~UsedByGraph_edge3" class="edge">
+<title>module~interaction_m&#45;&gt;module~pairtab_m</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M215.5,-30.39C205.35,-30.39 194.31,-30.39 183.99,-30.39"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="184.25,-26.89 174.25,-30.39 184.25,-33.89 184.25,-26.89"/>
+</g>
+<!-- module~bd_solver_m -->
+<g id="module~~aabbtree_m~~UsedByGraph_node5" class="node">
+<title>module~bd_solver_m</title>
+<g id="a_module~~aabbtree_m~~UsedByGraph_node5"><a xlink:href="../module/bd_solver_m.html" xlink:title="bd_solver_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="400.83,-22.77 327.81,-22.77 327.81,0 400.83,0 400.83,-22.77"/>
+<text text-anchor="middle" x="364.32" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">bd_solver_m</text>
+</a>
+</g>
+</g>
+<!-- module~bd_solver_m&#45;&gt;module~interaction_m -->
+<g id="module~~aabbtree_m~~UsedByGraph_edge4" class="edge">
+<title>module~bd_solver_m&#45;&gt;module~interaction_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M327.49,-17.66C319.76,-19.01 311.48,-20.46 303.36,-21.88"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="302.82,-18.42 293.58,-23.6 304.03,-25.32 302.82,-18.42"/>
+</g>
+<!-- module~setup_m -->
+<g id="module~~aabbtree_m~~UsedByGraph_node6" class="node">
+<title>module~setup_m</title>
+<g id="a_module~~aabbtree_m~~UsedByGraph_node6"><a xlink:href="../module/setup_m.html" xlink:title="setup_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="490.83,-41.77 436.83,-41.77 436.83,-19 490.83,-19 490.83,-41.77"/>
+<text text-anchor="middle" x="463.83" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">setup_m</text>
+</a>
+</g>
+</g>
+<!-- module~setup_m&#45;&gt;module~interaction_m -->
+<g id="module~~aabbtree_m~~UsedByGraph_edge5" class="edge">
+<title>module~setup_m&#45;&gt;module~interaction_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M436.59,-30.9C425.55,-31.1 412.56,-31.29 400.83,-31.39 368.38,-31.65 360.26,-31.61 327.81,-31.39 319.88,-31.33 311.47,-31.24 303.29,-31.14"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="303.5,-27.64 293.45,-31.01 303.41,-34.64 303.5,-27.64"/>
+</g>
+<!-- module~setup_m&#45;&gt;module~bd_solver_m -->
+<g id="module~~aabbtree_m~~UsedByGraph_edge6" class="edge">
+<title>module~setup_m&#45;&gt;module~bd_solver_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M436.44,-25.24C429,-23.79 420.66,-22.17 412.39,-20.56"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="413.22,-17.15 402.73,-18.68 411.88,-24.02 413.22,-17.15"/>
+</g>
+<!-- program~main -->
+<g id="module~~aabbtree_m~~UsedByGraph_node7" class="node">
+<title>program~main</title>
+<g id="a_module~~aabbtree_m~~UsedByGraph_node7"><a xlink:href="../program/main.html" xlink:title="main">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="580.83,-41.77 526.83,-41.77 526.83,-19 580.83,-19 580.83,-41.77"/>
+<text text-anchor="middle" x="553.83" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;module~setup_m -->
+<g id="module~~aabbtree_m~~UsedByGraph_edge7" class="edge">
+<title>program~main&#45;&gt;module~setup_m</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M526.43,-30.39C518.94,-30.39 510.65,-30.39 502.63,-30.39"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="502.73,-26.89 492.73,-30.39 502.73,-33.89 502.73,-26.89"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsedByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsedByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+      <br>
+
+
+        <section>
+          <h2>Variables</h2>
+            <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Visibility</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+<th></th><th scope="col">Initial</th>        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-null_node"></span>
+              integer,
+            </td>
+              <td>private,</td>
+            <td>
+parameter               
+            </td>
+            <td>::</td>
+            <td><strong>NULL_NODE</strong></td>
+<td> =</td>
+                <td>0</td>
+            <td>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-stack"></span>
+              type(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+              <td>private</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>stack</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+                
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+        </section>
+        <br>
+
+
+        <section>
+          <h2>Interfaces</h2>
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-node_isleaf"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module function node_isleaf(this) result(res)  
+    <a href="../proc/node_isleaf.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Is this a leaf node? </p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~74"></span>
+              class(<a href='../type/node_t.html'>node_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>A <em>node_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>logical</small>
+    </h4>
+    <p><em>true</em> if this is a leaf node, <em>false</em> otherwise.</p>
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-node_asstr"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module function node_asstr(this, frmt) result(buf)  
+    <a href="../proc/node_asstr.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Returns a string representation of a node.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~75"></span>
+              class(<a href='../type/node_t.html'>node_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>A <em>node_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-frmt~6"></span>
+              character(len=*),
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>frmt</strong></td>
+            <td>
+                <p>Format string for real numbers, e.g. '(f15.6)'. Default: <em>(g0.6)</em>.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>character(len=:), allocatable</small>
+    </h4>
+    <p>Return value</p>
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-get_num_atoms"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module function get_num_atoms(this) result(na)  
+    <a href="../proc/get_num_atoms.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Returns the number of atoms in an AABB tree.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~88"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>integer</small>
+    </h4>
+    <p>Return value</p>
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-get_aabb"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module function get_aabb(this, ia) result(aabb)  
+    <a href="../proc/get_aabb.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Returns a copy of the AABB associated with atom with index <code>ia</code>.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~89"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ia~16"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ia</strong></td>
+            <td>
+                <p>Atom index.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>type(<a href='../type/aabb_t.html'>aabb_t</a>)</small>
+    </h4>
+    <p>AABB of atom <code>ia</code>.</p>
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-get_height"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module function get_height(this) result(height)  
+    <a href="../proc/get_height.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Returns the height of an AABB tree.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~90"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>integer</small>
+    </h4>
+    <p>Return value.</p>
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-get_max_balance"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module function get_max_balance(this) result(max_balance)  
+    <a href="../proc/get_max_balance.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Returns the maximum difference between the height of two children
+of a node.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~91"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>integer</small>
+    </h4>
+    <p>Return value.</p>
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-get_srfarea_ratio"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module function get_srfarea_ratio(this) result(saratio)  
+    <a href="../proc/get_srfarea_ratio.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Returns the ratio of the sum of the node surface area to the surface
+area of the root node.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~92"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>real(kind=rp)</small>
+    </h4>
+    <p>Return value.</p>
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-balance"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module function balance(this, p) result(q)  
+    <a href="../proc/balance.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Balances an AABB tree.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~97"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-p~20"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>p</strong></td>
+            <td>
+                <p>Node index</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>integer</small>
+    </h4>
+    
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-calc_height"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private recursive module function calc_height(this, p) result(height)  
+    <a href="../proc/calc_height.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Calculates the height of a subtree.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~98"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-p~21"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>p</strong></td>
+            <td>
+                <p>Pointer to the root of the subtree. Default: Root of the whole
+tree.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>integer</small>
+    </h4>
+    <p>Return value</p>
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-fs_acquire"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module function fs_acquire(this) result(p)  
+    <a href="../proc/fs_acquire.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Acquires a new node from the free store and returns a pointer to it.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~99"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h4>
+    Return Value
+    <small>integer</small>
+    </h4>
+    <p>Return value</p>
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-node_init"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine node_init(this)  
+    <a href="../proc/node_init.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Initializes a node.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~73"></span>
+              class(<a href='../type/node_t.html'>node_t</a>),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>A <em>node_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-init"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine init(this, natoms, tskin)  
+    <a href="../proc/init.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Initializes an AABB tree.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~76"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-natoms~2"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>natoms</strong></td>
+            <td>
+                <p>Estimated number of atoms to be handled by this tree.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-tskin~5"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>tskin</strong></td>
+            <td>
+                <p>Thickness of the skin for fattened AABBs, as a fraction of the
+AABB base length.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-print"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private recursive module subroutine print(this, p)  
+    <a href="../proc/print.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Prints a subtree of an AABB tree rooted at <code>p</code> in order.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~77"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-p~19"></span>
+              integer,
+            </td>
+<td>intent(in),</td>
+              <td>optional</td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>p</strong></td>
+            <td>
+                <p>Pointer to the root of the subtree. Default is the root of the
+whole tree.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-clear"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine clear(this)  
+    <a href="../proc/clear.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Clears an AABB tree. Associated memory is not deallocated.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~78"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-delete"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine delete(this)  
+    <a href="../proc/delete.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Deletes an AABB tree. All associated memory is deallocated.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~79"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-insert"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine insert(this, ia, pos, radius)  
+    <a href="../proc/insert.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Inserts an atom into an AABB tree.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~80"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ia~10"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ia</strong></td>
+            <td>
+                <p>Atom index</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-pos~3"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>pos</strong></td>
+            <td>
+                <p>Atom position</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-radius~3"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>radius</strong></td>
+            <td>
+                <p>Atom radius (or cutoff distance for point particles)</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-remove"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine remove(this, ia)  
+    <a href="../proc/remove.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Removes an atom from an AABB tree.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~81"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ia~11"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ia</strong></td>
+            <td>
+                <p>Atom index</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-remove_all"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine remove_all(this)  
+    <a href="../proc/remove_all.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Removes all atoms from an AABB tree.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~82"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-update_fatm"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine update_fatm(this, ia, pos, radius, lstat)  
+    <a href="../proc/update_fatm.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Updates an AABB tree for the case when an atom leaves its fattened
+AABB.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~83"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ia~12"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ia</strong></td>
+            <td>
+                <p>Atom index</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-pos~4"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>pos</strong></td>
+            <td>
+                <p>Atom position</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-radius~4"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>radius</strong></td>
+            <td>
+                <p>Atom radius (or cutoff distance for point particles)</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lstat~3"></span>
+              logical,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>lstat</strong></td>
+            <td>
+                <p><em>true</em> if the atom was reinserted, <em>false</em> otherwise.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-update_fatmaabb"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine update_fatmaabb(this, ia, lbnd, ubnd, lstat)  
+    <a href="../proc/update_fatmaabb.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Updates an AABB tree for the case when an atom leaves its fattened
+AABB, with the bounds of the new AABB for the atom as input.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~84"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ia~13"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ia</strong></td>
+            <td>
+                <p>Atom index</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lbnd~8"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>lbnd</strong></td>
+            <td>
+                <p>Lower bound of atom AABB</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ubnd~8"></span>
+              real(kind=rp),
+            </td>
+<td>intent(in),</td>
+              <td></td>            <td>
+              dimension(3)
+            </td>
+            <td>::</td>
+            <td><strong>ubnd</strong></td>
+            <td>
+                <p>Upper bound of atom AABB</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lstat~4"></span>
+              logical,
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>lstat</strong></td>
+            <td>
+                <p><em>true</em> if the atom was reinserted, <em>false</em> otherwise.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-query_watm"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine query_watm(this, ia, nbrs)  
+    <a href="../proc/query_watm.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Query an AABB tree for a set of potential neighbors of an atom.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~85"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ia~14"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ia</strong></td>
+            <td>
+                <p>Atom index</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-nbrs~4"></span>
+              type(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>nbrs</strong></td>
+            <td>
+                <p>List of potential neighbors.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-query_watmaabb"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine query_watmaabb(this, ia, aabb, nbrs)  
+    <a href="../proc/query_watmaabb.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Query an AABB tree for a set of potential neighbors of an atom &amp; its
+bounding AABB.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~86"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ia~15"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ia</strong></td>
+            <td>
+                <p>Atom index.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-aabb~9"></span>
+              type(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>aabb</strong></td>
+            <td>
+                <p>Bounding AABB for atom with index <code>ia</code>.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-nbrs~5"></span>
+              type(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>nbrs</strong></td>
+            <td>
+                <p>List of potential neighbors.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-query_waabb"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine query_waabb(this, aabb, atms)  
+    <a href="../proc/query_waabb.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Query an AABB tree for the set of atoms whose AABBS overlap with
+<code>aabb</code>. </p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~87"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-aabb~10"></span>
+              type(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>aabb</strong></td>
+            <td>
+                <p>An <em>aabb_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-atms~2"></span>
+              type(<a href='../type/ivector_t.html'>ivector_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>atms</strong></td>
+            <td>
+                <p>List of potential neighbors.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-rebuild"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine rebuild(this)  
+    <a href="../proc/rebuild.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Rebuilds an optimal AABB tree.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~93"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-validate"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine validate(this)  
+    <a href="../proc/validate.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Validates an AABB tree.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~94"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-insert_leaf"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine insert_leaf(this, leaf)  
+    <a href="../proc/insert_leaf.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Inserts a leaf node into a tree.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~95"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-leaf~3"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>leaf</strong></td>
+            <td>
+                <p>Pointer to a leaf node</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-remove_leaf"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine remove_leaf(this, leaf)  
+    <a href="../proc/remove_leaf.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Removes a leaf node from a tree.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~96"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-leaf~4"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>leaf</strong></td>
+            <td>
+                <p>Pointer to a leaf node</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-fs_return"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private module subroutine fs_return(this, p)  
+    <a href="../proc/fs_return.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Returns a node to the free store.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~100"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-p~23"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>p</strong></td>
+            <td>
+                <p>Node pointer.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-validate_structure"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private recursive module subroutine validate_structure(this, p)  
+    <a href="../proc/validate_structure.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Asserts that an AABB subtree has a valid structure.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~101"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-p~24"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>p</strong></td>
+            <td>
+                <p>Pointer to the root of the subtree.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+              <div class="card">
+    <div class="card-header bg-light codesum">
+      <span class="anchor" id="interface-validate_metrics"></span>
+      <h3>        interface
+      </h3>
+    </div>
+    <ul class="list-group">
+        <li class="list-group-item">
+              <h3>
+    private recursive module subroutine validate_metrics(this, p)  
+    <a href="../proc/validate_metrics.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+
+    </h3>
+  <p>Asserts that an AABB subtree has a valid metric.</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~102"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-p~25"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>p</strong></td>
+            <td>
+                <p>Pointer to the root of the subtree.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+        </li>
+    </ul>
+  </div>
+
+        </section>
+        <br>
+
+
+        <section>
+          <h2>Derived Types</h2>
+              <div class="card">
+    <div class="card-header codesum">
+      <span class="anchor" id="type-node_t"></span>
+      <h3>
+        type, private&nbsp;::&nbsp;
+        <a href='../type/node_t.html'>node_t</a>
+        
+      </h3>
+    </div>
+    <div class="card-body">
+      
+
+        <h4>Components</h4>
+          <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Visibility</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+<th></th><th scope="col">Initial</th>        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-next"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>next</strong></td>
+<td> =</td>
+                <td>NULL_NODE</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-parent~2"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>parent</strong></td>
+<td> =</td>
+                <td>NULL_NODE</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-left~7"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>left</strong></td>
+<td> =</td>
+                <td>NULL_NODE</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-right~7"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>right</strong></td>
+<td> =</td>
+                <td>NULL_NODE</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-height~4"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>height</strong></td>
+<td> =</td>
+                <td>-1</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-atom"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>atom</strong></td>
+<td> =</td>
+                <td>0</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-aabb~8"></span>
+              type(<a href='../type/aabb_t.html'>aabb_t</a>),
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>aabb</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+
+
+        <h4>Type-Bound Procedures</h4>
+        <table class="table table-striped varlist">
+          <tbody>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/node_t.html#boundprocedure-init~5'>init</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/interface/node_init.html'>node_init</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/node_t.html#boundprocedure-isleaf'>isleaf</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/interface/node_isleaf.html'>node_isleaf</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/node_t.html#boundprocedure-asstr'>asstr</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/interface/node_asstr.html'>node_asstr</a></td>
+                  <td></td>
+              </tr>
+          </tbody>
+        </table>
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum">
+      <span class="anchor" id="type-aabbtree_t"></span>
+      <h3>
+        type, public&nbsp;::&nbsp;
+        <a href='../type/aabbtree_t.html'>aabbtree_t</a>
+        
+      </h3>
+    </div>
+    <div class="card-body">
+      
+
+        <h4>Components</h4>
+          <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Visibility</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+<th></th><th scope="col">Initial</th>        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-nodes"></span>
+              type(<a href='../type/node_t.html'>node_t</a>),
+            </td>
+              <td>public,</td>
+            <td>
+              dimension(:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>nodes</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-atnd_tab"></span>
+              integer,
+            </td>
+              <td>public,</td>
+            <td>
+              dimension(:), allocatable
+            </td>
+            <td>::</td>
+            <td><strong>atnd_tab</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+<p>Atom -&gt; node map.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-capacity"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>capacity</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+<p>Maximum number of nodes that the tree can currently handle. This may
+increase as more atoms are inserted.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-freestore"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>freestore</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+<p>Pointer to head to the free store.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-size"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>size</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+<p>Number of nodes in the tree.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-root"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>root</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+<p>Pointer to the tree root.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-tskin~4"></span>
+              real(kind=rp),
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>tskin</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+<p>Thickness of the skin for fattened AABBs, as a fraction of the AABB
+base length.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+
+
+        <h4>Type-Bound Procedures</h4>
+        <table class="table table-striped varlist">
+          <tbody>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-init~6'>init</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-print~3'>print</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-clear~3'>clear</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-delete~3'>delete</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-insert'>insert</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-remove'>remove</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-remove_all'>remove_all</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-update_fatm'>update_fatm</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-update_fatmaabb'>update_fatmaabb</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  generic, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-update~2'>update</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/type/aabbtree_t.html#boundprocedure-update_fatm'>update_fatm</a>, <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/type/aabbtree_t.html#boundprocedure-update_fatmaabb'>update_fatmaabb</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-query_watm'>query_watm</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-query_waabb'>query_waabb</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-query_watmaabb'>query_watmaabb</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  generic, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-query'>query</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/type/aabbtree_t.html#boundprocedure-query_watm'>query_watm</a>, <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/type/aabbtree_t.html#boundprocedure-query_waabb'>query_waabb</a>, <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/type/aabbtree_t.html#boundprocedure-query_watmaabb'>query_watmaabb</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-get_num_atoms'>get_num_atoms</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-get_aabb'>get_aabb</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-get_height'>get_height</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-get_max_balance'>get_max_balance</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-get_srfarea_ratio'>get_srfarea_ratio</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-rebuild'>rebuild</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-validate'>validate</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, private ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-insert_leaf'>insert_leaf</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, private ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-remove_leaf'>remove_leaf</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, private ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-balance~2'>balance</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, private ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-calc_height'>calc_height</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, private ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-fs_acquire'>fs_acquire</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, private ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-fs_return'>fs_return</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, private ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-validate_structure'>validate_structure</a></strong></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, private ::
+  <strong><a href='../type/aabbtree_t.html#boundprocedure-validate_metrics'>validate_metrics</a></strong></td>
+                  <td></td>
+              </tr>
+          </tbody>
+        </table>
+    </div>
+  </div>
+
+        </section>
+        <br>
+
+
+
+
+
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              brownpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

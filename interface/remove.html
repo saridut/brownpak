@@ -1,0 +1,702 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for brownpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>remove &ndash; brownpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">brownpak <small>0.7</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="../page/index.html">User Guide</a></li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>remove
+      <small>Interface</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 1.3% of total for procedures.">133 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/aabbtree_m.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/aabbtree_m.f90.html'>aabbtree_m.f90</a></li>
+                <li class="breadcrumb-item"><a href='../module/aabbtree_m.html'>aabbtree_m</a></li>
+            <li class="breadcrumb-item active" aria-current="page">remove</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+  
+  <div class="row">
+    <div class="col-md-3 hidden-xs hidden-sm visible-md visible-lg">
+      <div id="sidebar">
+      <h3>Contents</h3>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+    <em>None</em>
+
+  </div>
+
+    </div>
+    
+    <div class="col-md-9" id='text'>
+      <h2>interface</h2>
+      
+      <br>
+    <div class="card">
+      <div class="card-header">
+  <h3 class="card-title">Calls</h3>
+      </div>
+      <div class="card-body">
+  <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: interface~~remove~~CallsGraph Pages: 1 -->
+<svg id="interfaceremoveCallsGraph" width="641pt" height="46pt"
+ viewBox="0.00 0.00 641.00 46.48" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="interface~~remove~~CallsGraph" class="graph" transform="scale(0.501004 0.501004) rotate(0) translate(4 88.77)">
+<title>interface~~remove~~CallsGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-88.77 1275.43,-88.77 1275.43,4 -4,4"/>
+<!-- interface~remove -->
+<g id="interface~~remove~~CallsGraph_node1" class="node">
+<title>interface~remove</title>
+<polygon fill="none" stroke="black" points="108.27,-43.77 0,-43.77 0,-21 108.27,-21 108.27,-43.77"/>
+<text text-anchor="middle" x="54.13" y="-28.04" font-family="Helvetica,sans-Serif" font-size="10.50">aabbtree_t%remove</text>
+</g>
+<!-- proc~remove -->
+<g id="interface~~remove~~CallsGraph_node2" class="node">
+<title>proc~remove</title>
+<g id="a_interface~~remove~~CallsGraph_node2"><a xlink:href="../proc/remove.html" xlink:title="remove">
+<polygon fill="#d9534f" stroke="#d9534f" points="198.27,-43.77 144.27,-43.77 144.27,-21 198.27,-21 198.27,-43.77"/>
+<text text-anchor="middle" x="171.27" y="-28.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">remove</text>
+</a>
+</g>
+</g>
+<!-- interface~remove&#45;&gt;proc~remove -->
+<g id="interface~~remove~~CallsGraph_edge1" class="edge">
+<title>interface~remove&#45;&gt;proc~remove</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M108.66,-32.39C116.67,-32.39 124.79,-32.39 132.39,-32.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="132.31,-35.89 142.31,-32.39 132.31,-28.89 132.31,-35.89"/>
+</g>
+<!-- interface~fs_return -->
+<g id="interface~~remove~~CallsGraph_node3" class="node">
+<title>interface~fs_return</title>
+<g id="a_interface~~remove~~CallsGraph_node3"><a xlink:href="../interface/fs_return.html" xlink:title="aabbtree_t%fs_return">
+<polygon fill="#a7506f" stroke="#a7506f" points="623.58,-63.77 508.56,-63.77 508.56,-41 623.58,-41 623.58,-63.77"/>
+<text text-anchor="middle" x="566.07" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_t%fs_return</text>
+</a>
+</g>
+</g>
+<!-- proc~remove&#45;&gt;interface~fs_return -->
+<g id="interface~~remove~~CallsGraph_edge2" class="edge">
+<title>proc~remove&#45;&gt;interface~fs_return</title>
+<path fill="none" stroke="#ff0000" d="M198.65,-33.73C259.05,-36.8 408.92,-44.43 497.15,-48.93"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="496.71,-52.41 506.88,-49.42 497.07,-45.42 496.71,-52.41"/>
+</g>
+<!-- interface~remove_leaf -->
+<g id="interface~~remove~~CallsGraph_node4" class="node">
+<title>interface~remove_leaf</title>
+<g id="a_interface~~remove~~CallsGraph_node4"><a xlink:href="../interface/remove_leaf.html" xlink:title="aabbtree_t%remove_leaf">
+<polygon fill="#a7506f" stroke="#a7506f" points="365.79,-24.77 234.27,-24.77 234.27,-2 365.79,-2 365.79,-24.77"/>
+<text text-anchor="middle" x="300.03" y="-9.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_t%remove_leaf</text>
+</a>
+</g>
+</g>
+<!-- proc~remove&#45;&gt;interface~remove_leaf -->
+<g id="interface~~remove~~CallsGraph_edge3" class="edge">
+<title>proc~remove&#45;&gt;interface~remove_leaf</title>
+<path fill="none" stroke="#ff0000" d="M198.53,-28.45C205.75,-27.37 213.94,-26.14 222.48,-24.86"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="222.97,-28.33 232.34,-23.38 221.93,-21.4 222.97,-28.33"/>
+</g>
+<!-- proc~fs_return -->
+<g id="interface~~remove~~CallsGraph_node5" class="node">
+<title>proc~fs_return</title>
+<g id="a_interface~~remove~~CallsGraph_node5"><a xlink:href="../proc/fs_return.html" xlink:title="fs_return">
+<polygon fill="#d9534f" stroke="#d9534f" points="713.85,-63.77 659.58,-63.77 659.58,-41 713.85,-41 713.85,-63.77"/>
+<text text-anchor="middle" x="686.71" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">fs_return</text>
+</a>
+</g>
+</g>
+<!-- interface~fs_return&#45;&gt;proc~fs_return -->
+<g id="interface~~remove~~CallsGraph_edge4" class="edge">
+<title>interface~fs_return&#45;&gt;proc~fs_return</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M623.96,-52.39C632.08,-52.39 640.26,-52.39 647.89,-52.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="647.82,-55.89 657.82,-52.39 647.82,-48.89 647.82,-55.89"/>
+</g>
+<!-- proc~remove_leaf -->
+<g id="interface~~remove~~CallsGraph_node6" class="node">
+<title>proc~remove_leaf</title>
+<g id="a_interface~~remove~~CallsGraph_node6"><a xlink:href="../proc/remove_leaf.html" xlink:title="remove_leaf">
+<polygon fill="#d9534f" stroke="#d9534f" points="472.56,-24.77 401.79,-24.77 401.79,-2 472.56,-2 472.56,-24.77"/>
+<text text-anchor="middle" x="437.17" y="-9.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">remove_leaf</text>
+</a>
+</g>
+</g>
+<!-- interface~remove_leaf&#45;&gt;proc~remove_leaf -->
+<g id="interface~~remove~~CallsGraph_edge5" class="edge">
+<title>interface~remove_leaf&#45;&gt;proc~remove_leaf</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M366.23,-13.39C374.3,-13.39 382.41,-13.39 390.11,-13.39"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="389.9,-16.89 399.9,-13.39 389.9,-9.89 389.9,-16.89"/>
+</g>
+<!-- interface~node_init -->
+<g id="interface~~remove~~CallsGraph_node8" class="node">
+<title>interface~node_init</title>
+<g id="a_interface~~remove~~CallsGraph_node8"><a xlink:href="../interface/node_init.html" xlink:title="node_t%node_init">
+<polygon fill="#a7506f" stroke="#a7506f" points="852.49,-63.77 755.47,-63.77 755.47,-41 852.49,-41 852.49,-63.77"/>
+<text text-anchor="middle" x="803.98" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">node_t%node_init</text>
+</a>
+</g>
+</g>
+<!-- proc~fs_return&#45;&gt;interface~node_init -->
+<g id="interface~~remove~~CallsGraph_edge6" class="edge">
+<title>proc~fs_return&#45;&gt;interface~node_init</title>
+<path fill="none" stroke="#ff0000" d="M714.16,-52.39C723.14,-52.39 733.57,-52.39 744.05,-52.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="743.87,-55.89 753.87,-52.39 743.87,-48.89 743.87,-55.89"/>
+</g>
+<!-- proc~remove_leaf&#45;&gt;interface~fs_return -->
+<g id="interface~~remove~~CallsGraph_edge8" class="edge">
+<title>proc~remove_leaf&#45;&gt;interface~fs_return</title>
+<path fill="none" stroke="#00ffff" d="M472.85,-24.04C486.07,-28.1 501.39,-32.81 515.71,-37.22"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="514.38,-40.47 524.97,-40.06 516.44,-33.78 514.38,-40.47"/>
+</g>
+<!-- interface~balance -->
+<g id="interface~~remove~~CallsGraph_node7" class="node">
+<title>interface~balance</title>
+<g id="a_interface~~remove~~CallsGraph_node7"><a xlink:href="../interface/balance.html" xlink:title="aabbtree_t%balance">
+<polygon fill="#a7506f" stroke="#a7506f" points="620.95,-22.77 511.18,-22.77 511.18,0 620.95,0 620.95,-22.77"/>
+<text text-anchor="middle" x="566.07" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_t%balance</text>
+</a>
+</g>
+</g>
+<!-- proc~remove_leaf&#45;&gt;interface~balance -->
+<g id="interface~~remove~~CallsGraph_edge7" class="edge">
+<title>proc~remove_leaf&#45;&gt;interface~balance</title>
+<path fill="none" stroke="#00ffff" d="M472.85,-12.84C481.2,-12.71 490.39,-12.56 499.63,-12.42"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="499.43,-15.92 509.37,-12.26 499.32,-8.92 499.43,-15.92"/>
+</g>
+<!-- proc~balance -->
+<g id="interface~~remove~~CallsGraph_node9" class="node">
+<title>proc~balance</title>
+<g id="a_interface~~remove~~CallsGraph_node9"><a xlink:href="../proc/balance.html" xlink:title="balance">
+<polygon fill="#d94e8f" stroke="#d94e8f" points="713.71,-22.77 659.71,-22.77 659.71,0 713.71,0 713.71,-22.77"/>
+<text text-anchor="middle" x="686.71" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">balance</text>
+</a>
+</g>
+</g>
+<!-- interface~balance&#45;&gt;proc~balance -->
+<g id="interface~~remove~~CallsGraph_edge9" class="edge">
+<title>interface~balance&#45;&gt;proc~balance</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M621.18,-11.39C630.24,-11.39 639.46,-11.39 647.99,-11.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="647.98,-14.89 657.98,-11.39 647.98,-7.89 647.98,-14.89"/>
+</g>
+<!-- proc~node_init -->
+<g id="interface~~remove~~CallsGraph_node10" class="node">
+<title>proc~node_init</title>
+<g id="a_interface~~remove~~CallsGraph_node10"><a xlink:href="../proc/node_init.html" xlink:title="node_init">
+<polygon fill="#d9534f" stroke="#d9534f" points="954.76,-63.77 899.74,-63.77 899.74,-41 954.76,-41 954.76,-63.77"/>
+<text text-anchor="middle" x="927.25" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">node_init</text>
+</a>
+</g>
+</g>
+<!-- interface~node_init&#45;&gt;proc~node_init -->
+<g id="interface~~remove~~CallsGraph_edge10" class="edge">
+<title>interface~node_init&#45;&gt;proc~node_init</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M852.91,-52.39C864.49,-52.39 876.7,-52.39 887.78,-52.39"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="887.75,-55.89 897.75,-52.39 887.75,-48.89 887.75,-55.89"/>
+</g>
+<!-- interface~node_isleaf -->
+<g id="interface~~remove~~CallsGraph_node11" class="node">
+<title>interface~node_isleaf</title>
+<g id="a_interface~~remove~~CallsGraph_node11"><a xlink:href="../interface/node_isleaf.html" xlink:title="node_t%node_isleaf">
+<polygon fill="#a7506f" stroke="#a7506f" points="858.12,-22.77 749.85,-22.77 749.85,0 858.12,0 858.12,-22.77"/>
+<text text-anchor="middle" x="803.98" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">node_t%node_isleaf</text>
+</a>
+</g>
+</g>
+<!-- proc~balance&#45;&gt;interface~node_isleaf -->
+<g id="interface~~remove~~CallsGraph_edge11" class="edge">
+<title>proc~balance&#45;&gt;interface~node_isleaf</title>
+<path fill="none" stroke="#ff0000" d="M714.16,-11.39C721.38,-11.39 729.53,-11.39 737.9,-11.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="737.86,-14.89 747.86,-11.39 737.86,-7.89 737.86,-14.89"/>
+</g>
+<!-- proc~aabb_init -->
+<g id="interface~~remove~~CallsGraph_node12" class="node">
+<title>proc~aabb_init</title>
+<g id="a_interface~~remove~~CallsGraph_node12"><a xlink:href="../proc/aabb_init.html" xlink:title="aabb_t%aabb_init">
+<polygon fill="#d9534f" stroke="#d9534f" points="1093.41,-63.77 996.39,-63.77 996.39,-41 1093.41,-41 1093.41,-63.77"/>
+<text text-anchor="middle" x="1044.9" y="-48.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabb_t%aabb_init</text>
+</a>
+</g>
+</g>
+<!-- proc~node_init&#45;&gt;proc~aabb_init -->
+<g id="interface~~remove~~CallsGraph_edge12" class="edge">
+<title>proc~node_init&#45;&gt;proc~aabb_init</title>
+<path fill="none" stroke="#00ffff" d="M955.08,-52.39C964,-52.39 974.31,-52.39 984.68,-52.39"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="984.39,-55.89 994.39,-52.39 984.39,-48.89 984.39,-55.89"/>
+</g>
+<!-- proc~node_isleaf -->
+<g id="interface~~remove~~CallsGraph_node15" class="node">
+<title>proc~node_isleaf</title>
+<g id="a_interface~~remove~~CallsGraph_node15"><a xlink:href="../proc/node_isleaf.html" xlink:title="node_isleaf">
+<polygon fill="#d94e8f" stroke="#d94e8f" points="960.39,-22.77 894.12,-22.77 894.12,0 960.39,0 960.39,-22.77"/>
+<text text-anchor="middle" x="927.25" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">node_isleaf</text>
+</a>
+</g>
+</g>
+<!-- interface~node_isleaf&#45;&gt;proc~node_isleaf -->
+<g id="interface~~remove~~CallsGraph_edge13" class="edge">
+<title>interface~node_isleaf&#45;&gt;proc~node_isleaf</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M858.53,-11.39C866.53,-11.39 874.71,-11.39 882.48,-11.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="882.38,-14.89 892.38,-11.39 882.38,-7.89 882.38,-14.89"/>
+</g>
+<!-- proc~aabb_calc_center -->
+<g id="interface~~remove~~CallsGraph_node13" class="node">
+<title>proc~aabb_calc_center</title>
+<g id="a_interface~~remove~~CallsGraph_node13"><a xlink:href="../proc/aabb_calc_center.html" xlink:title="aabb_t%aabb_calc_center">
+<polygon fill="#d9534f" stroke="#d9534f" points="1269.55,-84.77 1131.28,-84.77 1131.28,-62 1269.55,-62 1269.55,-84.77"/>
+<text text-anchor="middle" x="1200.42" y="-69.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabb_t%aabb_calc_center</text>
+</a>
+</g>
+</g>
+<!-- proc~aabb_init&#45;&gt;proc~aabb_calc_center -->
+<g id="interface~~remove~~CallsGraph_edge14" class="edge">
+<title>proc~aabb_init&#45;&gt;proc~aabb_calc_center</title>
+<path fill="none" stroke="#00ffff" d="M1093.63,-58.91C1101.93,-60.05 1110.75,-61.26 1119.63,-62.47"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="1118.98,-65.91 1129.37,-63.8 1119.93,-58.98 1118.98,-65.91"/>
+</g>
+<!-- proc~aabb_calc_srfarea -->
+<g id="interface~~remove~~CallsGraph_node14" class="node">
+<title>proc~aabb_calc_srfarea</title>
+<g id="a_interface~~remove~~CallsGraph_node14"><a xlink:href="../proc/aabb_calc_srfarea.html" xlink:title="aabb_t%aabb_calc_srfarea">
+<polygon fill="#d9534f" stroke="#d9534f" points="1271.43,-43.77 1129.41,-43.77 1129.41,-21 1271.43,-21 1271.43,-43.77"/>
+<text text-anchor="middle" x="1200.42" y="-28.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabb_t%aabb_calc_srfarea</text>
+</a>
+</g>
+</g>
+<!-- proc~aabb_init&#45;&gt;proc~aabb_calc_srfarea -->
+<g id="interface~~remove~~CallsGraph_edge15" class="edge">
+<title>proc~aabb_init&#45;&gt;proc~aabb_calc_srfarea</title>
+<path fill="none" stroke="#00ffff" d="M1093.63,-46.17C1101.38,-45.16 1109.59,-44.09 1117.87,-43.01"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="1118.21,-46.49 1127.67,-41.73 1117.31,-39.55 1118.21,-46.49"/>
+</g>
+</g>
+</svg>
+</div>                <script>
+                  var paninterfaceremoveCallsGraph = svgPanZoom('#interfaceremoveCallsGraph',
+                    {zoomEnabled: true, controlIconsEnabled: true, fit: true, center: true,}
+                  );
+                </script>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#CallsGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="CallsGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="641pt" height="28pt"
+ viewBox="0.00 0.00 641.00 28.43" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(0.923937 0.923937) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 689.77,-26.77 689.77,4 -4,4"/>
+<!-- Subroutine -->
+<g id="node1" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="63.27,-22.77 0,-22.77 0,0 63.27,0 63.27,-22.77"/>
+<text text-anchor="middle" x="31.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node2" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="135.63,-22.77 81.64,-22.77 81.64,0 135.63,0 135.63,-22.77"/>
+<text text-anchor="middle" x="108.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Interface -->
+<g id="node3" class="node">
+<title>Interface</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="207.63,-22.77 153.63,-22.77 153.63,0 207.63,0 207.63,-22.77"/>
+<text text-anchor="middle" x="180.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Interface</text>
+</g>
+<!-- Type Bound Procedure -->
+<g id="node4" class="node">
+<title>Type Bound Procedure</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="347.14,-22.77 226.12,-22.77 226.12,0 347.14,0 347.14,-22.77"/>
+<text text-anchor="middle" x="286.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Type Bound Procedure</text>
+</g>
+<!-- Unknown Procedure Type -->
+<g id="node5" class="node">
+<title>Unknown Procedure Type</title>
+<polygon fill="#777777" stroke="#777777" points="499.89,-22.77 365.38,-22.77 365.38,0 499.89,0 499.89,-22.77"/>
+<text text-anchor="middle" x="432.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Unknown Procedure Type</text>
+</g>
+<!-- Program -->
+<g id="node6" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="571.63,-22.77 517.63,-22.77 517.63,0 571.63,0 571.63,-22.77"/>
+<text text-anchor="middle" x="544.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node7" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="685.77,-22.77 589.5,-22.77 589.5,0 685.77,0 685.77,-22.77"/>
+<text text-anchor="middle" x="637.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a procedure to one which it calls. Dashed 
+arrows point from an interface to procedures which implement that interface.
+This could include the module procedures in a generic interface or the
+implementation in a submodule of an interface in a parent module.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+  <h3 class="card-title">Called by</h3>
+      </div>
+      <div class="card-body">
+  <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: interface~~remove~~CalledByGraph Pages: 1 -->
+<svg id="interfaceremoveCalledByGraph" width="377pt" height="31pt"
+ viewBox="0.00 0.00 377.06 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="interface~~remove~~CalledByGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>interface~~remove~~CalledByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 373.06,-26.77 373.06,4 -4,4"/>
+<!-- interface~remove -->
+<g id="interface~~remove~~CalledByGraph_node1" class="node">
+<title>interface~remove</title>
+<polygon fill="none" stroke="black" points="369.06,-22.77 260.79,-22.77 260.79,0 369.06,0 369.06,-22.77"/>
+<text text-anchor="middle" x="314.92" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">aabbtree_t%remove</text>
+</g>
+<!-- proc~remove_all -->
+<g id="interface~~remove~~CalledByGraph_node2" class="node">
+<title>proc~remove_all</title>
+<g id="a_interface~~remove~~CalledByGraph_node2"><a xlink:href="../proc/remove_all.html" xlink:title="remove_all">
+<polygon fill="#d9534f" stroke="#d9534f" points="224.79,-22.77 160.77,-22.77 160.77,0 224.79,0 224.79,-22.77"/>
+<text text-anchor="middle" x="192.78" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">remove_all</text>
+</a>
+</g>
+</g>
+<!-- proc~remove_all&#45;&gt;interface~remove -->
+<g id="interface~~remove~~CalledByGraph_edge1" class="edge">
+<title>proc~remove_all&#45;&gt;interface~remove</title>
+<path fill="none" stroke="#ff0000" d="M225.03,-11.39C232.49,-11.39 240.72,-11.39 249.08,-11.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="248.98,-14.89 258.98,-11.39 248.98,-7.89 248.98,-14.89"/>
+</g>
+<!-- interface~remove_all -->
+<g id="interface~~remove~~CalledByGraph_node3" class="node">
+<title>interface~remove_all</title>
+<g id="a_interface~~remove~~CalledByGraph_node3"><a xlink:href="../interface/remove_all.html" xlink:title="aabbtree_t%remove_all">
+<polygon fill="#a7506f" stroke="#a7506f" points="124.77,-22.77 0,-22.77 0,0 124.77,0 124.77,-22.77"/>
+<text text-anchor="middle" x="62.38" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">aabbtree_t%remove_all</text>
+</a>
+</g>
+</g>
+<!-- interface~remove_all&#45;&gt;proc~remove_all -->
+<g id="interface~~remove~~CalledByGraph_edge2" class="edge">
+<title>interface~remove_all&#45;&gt;proc~remove_all</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M124.95,-11.39C133.16,-11.39 141.42,-11.39 149.2,-11.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="149.06,-14.89 159.06,-11.39 149.06,-7.89 149.06,-14.89"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#CalledByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="CalledByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="641pt" height="28pt"
+ viewBox="0.00 0.00 641.00 28.43" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(0.923937 0.923937) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 689.77,-26.77 689.77,4 -4,4"/>
+<!-- Subroutine -->
+<g id="node1" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="63.27,-22.77 0,-22.77 0,0 63.27,0 63.27,-22.77"/>
+<text text-anchor="middle" x="31.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node2" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="135.63,-22.77 81.64,-22.77 81.64,0 135.63,0 135.63,-22.77"/>
+<text text-anchor="middle" x="108.64" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Interface -->
+<g id="node3" class="node">
+<title>Interface</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="207.63,-22.77 153.63,-22.77 153.63,0 207.63,0 207.63,-22.77"/>
+<text text-anchor="middle" x="180.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Interface</text>
+</g>
+<!-- Type Bound Procedure -->
+<g id="node4" class="node">
+<title>Type Bound Procedure</title>
+<polygon fill="#a7506f" stroke="#a7506f" points="347.14,-22.77 226.12,-22.77 226.12,0 347.14,0 347.14,-22.77"/>
+<text text-anchor="middle" x="286.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Type Bound Procedure</text>
+</g>
+<!-- Unknown Procedure Type -->
+<g id="node5" class="node">
+<title>Unknown Procedure Type</title>
+<polygon fill="#777777" stroke="#777777" points="499.89,-22.77 365.38,-22.77 365.38,0 499.89,0 499.89,-22.77"/>
+<text text-anchor="middle" x="432.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Unknown Procedure Type</text>
+</g>
+<!-- Program -->
+<g id="node6" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="571.63,-22.77 517.63,-22.77 517.63,0 571.63,0 571.63,-22.77"/>
+<text text-anchor="middle" x="544.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node7" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="685.77,-22.77 589.5,-22.77 589.5,0 685.77,0 685.77,-22.77"/>
+<text text-anchor="middle" x="637.63" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a procedure to one which it calls. Dashed 
+arrows point from an interface to procedures which implement that interface.
+This could include the module procedures in a generic interface or the
+implementation in a submodule of an interface in a parent module.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <br>
+      <h2>private module subroutine remove(this, ia)  
+    <a href="../proc/remove.html"><button type="button" class="btn btn-info depwarn">Implementation &rarr;</button></a>
+</h2>
+
+    
+
+    <h3>Arguments</h3>
+        <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~81"></span>
+              class(<a href='../type/aabbtree_t.html'>aabbtree_t</a>),
+            </td>
+<td>intent(inout)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+                <p>An <em>aabbtree_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-ia~11"></span>
+              integer,
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>ia</strong></td>
+            <td>
+                <p>Atom index</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+    <h3>Description</h3>
+    <p>Removes an atom from an AABB tree.</p>
+    <br>
+
+ </div>
+</div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              brownpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>

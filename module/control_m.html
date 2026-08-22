@@ -1,0 +1,1303 @@
+<!-- -*- mode: jinja2 -*- -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Documentation for brownpak">
+    <meta name="author" content="Sarit Dutta" >
+    <link rel="icon" href="../favicon.png">
+
+    <title>control_m &ndash; brownpak</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Font Awesome -->
+    <link href="../css/fontawesome.min.css" rel="stylesheet">
+    <link href="../css/brands.min.css" rel="stylesheet">
+    <link href="../css/regular.min.css" rel="stylesheet">
+    <link href="../css/solid.min.css" rel="stylesheet">
+    <link href="../css/v4-font-face.min.css" rel="stylesheet">
+    <link href="../css/v4-shims.min.css" rel="stylesheet">
+    <!-- MathJax -->
+    <script type="text/x-mathjax-config">
+      MathJax.Hub.Config({
+        TeX: { equationNumbers: { autoNumber: "AMS" } }
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML" async
+            integrity="sha256-DViIOMYdwlM/axqoGDPeUyf0urLoHMN4QACBKyB58Uw=" crossorigin="anonymous"></script>
+    <!-- Other scripts and stylesheets -->
+    <link href="../css/local.css" rel="stylesheet">
+    <link href="../css/pygments.css" rel="stylesheet">
+      <link href="../css/user.css" rel="stylesheet">
+    <script src="../js/svg-pan-zoom.min.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Fixed navbar -->
+    <div class="container-fluid mb-sm-4 mb-xl-2">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="../index.html">brownpak <small>0.7</small></a>
+          <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar"
+                  aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon">
+          </button>
+
+          <div id="navbar" class="navbar-collapse collapse">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="../page/index.html">User Guide</a></li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="../lists/files.html">Source Files</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/modules.html">Modules</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/procedures.html">Procedures</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../lists/types.html">Derived Types</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="../program/main.html">Program</a>
+                </li>
+            </ul>
+              <div class="d-flex align-items-end flex-grow-1">
+                <form action="../search.html" role="search" class="ms-auto">
+                  <input type="text" class="form-control" aria-label="Search" placeholder="Search" name="q" id="tipue_search_input" autocomplete="off" required>
+                </form>
+              </div>
+          </div><!--/.nav-collapse -->
+        </div>
+      </nav>
+    </div>
+
+    <div class="container">
+  <div class="row">
+    <h1>control_m
+      <small>Module</small>
+      
+    </h1>
+      <div class="container p-2 mb-4 bg-light border rounded-3">
+    <div class="row align-items-center justify-content-between" id="info-bar">
+      <div class="col">
+        <ul class="list-inline" style="margin-bottom:0px;display:inline">
+            <li class="list-inline-item" id="meta-license"><i class="fa fa-legal"></i> <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a></li>
+
+            <li class="list-inline-item" id="statements"><i class="fa fa-list-ol"></i>
+              <a data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true"
+                 title=" 1.9% of total for modules and submodules.">142 statements</a>
+            </li>
+
+            <li class="list-inline-item" id="source-file">
+              <i class="fa fa-code"></i>
+              <a href="../src/control_m.f90"> Source File</a>
+            </li>
+        </ul>
+      </div>
+      <div class="col">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-end mb-0">
+                <li class="breadcrumb-item"><a href='../sourcefile/control_m.f90.html'>control_m.f90</a></li>
+            <li class="breadcrumb-item active" aria-current="page">control_m</li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Enable Bootstrap tooltips
+    (function () {
+      const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+      const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    })();
+  </script>
+
+  </div>
+
+  <div class="row">
+    <div class="col-md-3">
+        <div id="sidebar">
+      <h3>Contents</h3>
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#vars-0"
+         aria-expanded="false" aria-controls="vars-0">
+         <h4 class="card-header bg-primary text-white">Variables</h4>
+      </a>
+      <div id="vars-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/control_m.html#variable-mxrdln~2">mxrdln</a>
+        </div>
+      </div>
+    </div>
+
+  
+  
+  
+  
+  
+  
+  
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#types-0"
+         aria-expanded="false" aria-controls="types-0">
+         <h4 class="card-header bg-primary text-white">Derived Types</h4>
+      </a>
+      <div id="types-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/control_m.html#type-ctrlpar_t">ctrlpar_t</a>
+        </div>
+      </div>
+    </div>
+
+  
+      <div class="card mb-4">
+      <a data-bs-toggle="collapse" href="#subs-0"
+         aria-expanded="false" aria-controls="subs-0">
+         <h4 class="card-header bg-primary text-white">Subroutines</h4>
+      </a>
+      <div id="subs-0" class="collapse">
+        <div class="list-group list-group-flush">
+            <a class="list-group-item" href="../module/control_m.html#proc-control_read">control_read</a>
+            <a class="list-group-item" href="../module/control_m.html#proc-control_write">control_write</a>
+        </div>
+      </div>
+    </div>
+
+  
+  
+  
+  
+  
+  
+  
+
+
+  </div>
+
+    </div>
+
+    <div class="col-md-9" id='text'>
+      <p>Routines for reading and witing control file.</p>
+<br>          <div class="card mb-4">
+      <h3 class="card-header card-title bg-light">Uses</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <ul class="list-inline">
+                  <li class="list-inline-item"><a href='constants_m.html'>constants_m</a></li>
+                  <li class="list-inline-item"><a href='strings_m.html'>strings_m</a></li>
+              </ul>
+            </li>
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~control_m~~UsesGraph Pages: 1 -->
+<svg id="modulecontrol_mUsesGraph" width="391pt" height="50pt"
+ viewBox="0.00 0.00 390.83 49.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~control_m~~UsesGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 45.77)">
+<title>module~~control_m~~UsesGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-45.77 386.83,-45.77 386.83,4 -4,4"/>
+<!-- module~control_m -->
+<g id="module~~control_m~~UsesGraph_node1" class="node">
+<title>module~control_m</title>
+<polygon fill="none" stroke="black" points="382.83,-41.77 324.06,-41.77 324.06,-19 382.83,-19 382.83,-41.77"/>
+<text text-anchor="middle" x="353.44" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50">control_m</text>
+</g>
+<!-- module~constants_m -->
+<g id="module~~control_m~~UsesGraph_node2" class="node">
+<title>module~constants_m</title>
+<g id="a_module~~control_m~~UsesGraph_node2"><a xlink:href="../module/constants_m.html" xlink:title="constants_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="194.04,-41.77 121.77,-41.77 121.77,-19 194.04,-19 194.04,-41.77"/>
+<text text-anchor="middle" x="157.91" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">constants_m</text>
+</a>
+</g>
+</g>
+<!-- module~control_m&#45;&gt;module~constants_m -->
+<g id="module~~control_m~~UsesGraph_edge1" class="edge">
+<title>module~control_m&#45;&gt;module~constants_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M323.6,-30.93C312.49,-31.11 299.69,-31.29 288.06,-31.39 262.27,-31.59 255.83,-31.57 230.04,-31.39 222.15,-31.33 213.77,-31.24 205.63,-31.14"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="205.92,-27.64 195.88,-31 205.83,-34.64 205.92,-27.64"/>
+</g>
+<!-- module~strings_m -->
+<g id="module~~control_m~~UsesGraph_node3" class="node">
+<title>module~strings_m</title>
+<g id="a_module~~control_m~~UsesGraph_node3"><a xlink:href="../module/strings_m.html" xlink:title="strings_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="288.06,-22.77 230.04,-22.77 230.04,0 288.06,0 288.06,-22.77"/>
+<text text-anchor="middle" x="259.05" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">strings_m</text>
+</a>
+</g>
+</g>
+<!-- module~control_m&#45;&gt;module~strings_m -->
+<g id="module~~control_m~~UsesGraph_edge2" class="edge">
+<title>module~control_m&#45;&gt;module~strings_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M323.72,-24.48C316.08,-22.91 307.7,-21.18 299.6,-19.52"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="300.43,-16.11 289.93,-17.53 299.02,-22.97 300.43,-16.11"/>
+</g>
+<!-- iso_fortran_env -->
+<g id="module~~control_m~~UsesGraph_node4" class="node">
+<title>iso_fortran_env</title>
+<g id="a_module~~control_m~~UsesGraph_node4"><a xlink:href="http://fortranwiki.org/fortran/show/iso_fortran_env" xlink:title="iso_fortran_env">
+<polygon fill="#337ab7" stroke="#337ab7" points="85.77,-41.77 0,-41.77 0,-19 85.77,-19 85.77,-41.77"/>
+<text text-anchor="middle" x="42.88" y="-26.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">iso_fortran_env</text>
+</a>
+</g>
+</g>
+<!-- module~constants_m&#45;&gt;iso_fortran_env -->
+<g id="module~~control_m~~UsesGraph_edge3" class="edge">
+<title>module~constants_m&#45;&gt;iso_fortran_env</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M121.45,-30.39C113.8,-30.39 105.54,-30.39 97.37,-30.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="97.45,-26.89 87.45,-30.39 97.45,-33.89 97.45,-26.89"/>
+</g>
+<!-- module~strings_m&#45;&gt;module~constants_m -->
+<g id="module~~control_m~~UsesGraph_edge4" class="edge">
+<title>module~strings_m&#45;&gt;module~constants_m</title>
+<path fill="none" stroke="#00ffff" stroke-dasharray="5,2" d="M229.64,-16.83C222.09,-18.28 213.73,-19.88 205.48,-21.46"/>
+<polygon fill="#00ffff" stroke="#00ffff" points="205.03,-17.98 195.87,-23.3 206.35,-24.86 205.03,-17.98"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsesGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsesGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+          <div class="card">
+      <h3 class="card-header card-title bg-light">Used by</h3>
+      <div class="card-body">
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <div class="depgraph"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: module~~control_m~~UsedByGraph Pages: 1 -->
+<svg id="modulecontrol_mUsedByGraph" width="558pt" height="172pt"
+ viewBox="0.00 0.00 557.81 171.64" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="module~~control_m~~UsedByGraph" class="graph" transform="scale(1 1) rotate(0) translate(4 167.64)">
+<title>module~~control_m~~UsedByGraph</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-167.64 553.81,-167.64 553.81,4 -4,4"/>
+<!-- module~control_m -->
+<g id="module~~control_m~~UsedByGraph_node1" class="node">
+<title>module~control_m</title>
+<polygon fill="none" stroke="black" points="58.77,-99.77 0,-99.77 0,-77 58.77,-77 58.77,-99.77"/>
+<text text-anchor="middle" x="29.38" y="-84.04" font-family="Helvetica,sans-Serif" font-size="10.50">control_m</text>
+</g>
+<!-- module~bd_solver_m -->
+<g id="module~~control_m~~UsedByGraph_node2" class="node">
+<title>module~bd_solver_m</title>
+<g id="a_module~~control_m~~UsedByGraph_node2"><a xlink:href="../module/bd_solver_m.html" xlink:title="bd_solver_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="369.81,-80.77 296.79,-80.77 296.79,-58 369.81,-58 369.81,-80.77"/>
+<text text-anchor="middle" x="333.3" y="-65.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">bd_solver_m</text>
+</a>
+</g>
+</g>
+<!-- module~bd_solver_m&#45;&gt;module~control_m -->
+<g id="module~~control_m~~UsedByGraph_edge1" class="edge">
+<title>module~bd_solver_m&#45;&gt;module~control_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M221.78,-68.39C176.97,-68.29 165.67,-36.46 122.77,-49.39"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M296.62,-68.93C275.45,-68.69 248.08,-68.43 223.78,-68.39"/>
+</g>
+<!-- module~interaction_m -->
+<g id="module~~control_m~~UsedByGraph_node3" class="node">
+<title>module~interaction_m</title>
+<g id="a_module~~control_m~~UsedByGraph_node3"><a xlink:href="../module/interaction_m.html" xlink:title="interaction_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="260.79,-118.77 184.77,-118.77 184.77,-96 260.79,-96 260.79,-118.77"/>
+<text text-anchor="middle" x="222.78" y="-103.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">interaction_m</text>
+</a>
+</g>
+</g>
+<!-- module~bd_solver_m&#45;&gt;module~interaction_m -->
+<g id="module~~control_m~~UsedByGraph_edge7" class="edge">
+<title>module~bd_solver_m&#45;&gt;module~interaction_m</title>
+<path fill="none" stroke="#cbff00" stroke-dasharray="5,2" d="M298.56,-81.2C288.96,-84.56 278.36,-88.27 268.24,-91.82"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="267.21,-88.47 258.93,-95.08 269.52,-95.08 267.21,-88.47"/>
+</g>
+<!-- module~stats_m -->
+<g id="module~~control_m~~UsedByGraph_node5" class="node">
+<title>module~stats_m</title>
+<g id="a_module~~control_m~~UsedByGraph_node5"><a xlink:href="../module/stats_m.html" xlink:title="stats_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="148.77,-99.77 94.77,-99.77 94.77,-77 148.77,-77 148.77,-99.77"/>
+<text text-anchor="middle" x="121.77" y="-84.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">stats_m</text>
+</a>
+</g>
+</g>
+<!-- module~bd_solver_m&#45;&gt;module~stats_m -->
+<g id="module~~control_m~~UsedByGraph_edge10" class="edge">
+<title>module~bd_solver_m&#45;&gt;module~stats_m</title>
+<path fill="none" stroke="#0066ff" stroke-dasharray="5,2" d="M221.78,-68.39C201.01,-68.34 178.27,-72.62 159.83,-77.23"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="159.19,-73.78 150.42,-79.72 160.98,-80.54 159.19,-73.78"/>
+</g>
+<!-- module~interaction_m&#45;&gt;module~control_m -->
+<g id="module~~control_m~~UsedByGraph_edge2" class="edge">
+<title>module~interaction_m&#45;&gt;module~control_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M120.77,-146.38C93.55,-141.29 67.5,-122.59 50.42,-107.78"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="52.78,-105.2 43.02,-101.09 48.08,-110.39 52.78,-105.2"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M200.13,-119.05C175.9,-131.55 138.02,-149.24 122.77,-146.38"/>
+</g>
+<!-- module~interaction_m&#45;&gt;module~stats_m -->
+<g id="module~~control_m~~UsedByGraph_edge11" class="edge">
+<title>module~interaction_m&#45;&gt;module~stats_m</title>
+<path fill="none" stroke="#0066ff" stroke-dasharray="5,2" d="M184.35,-100.2C176.47,-98.69 168.17,-97.1 160.29,-95.59"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="161.13,-92.18 150.65,-93.73 159.81,-99.06 161.13,-92.18"/>
+</g>
+<!-- module~setup_m -->
+<g id="module~~control_m~~UsedByGraph_node4" class="node">
+<title>module~setup_m</title>
+<g id="a_module~~control_m~~UsedByGraph_node4"><a xlink:href="../module/setup_m.html" xlink:title="setup_m">
+<polygon fill="#337ab7" stroke="#337ab7" points="459.81,-61.77 405.81,-61.77 405.81,-39 459.81,-39 459.81,-61.77"/>
+<text text-anchor="middle" x="432.81" y="-46.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">setup_m</text>
+</a>
+</g>
+</g>
+<!-- module~setup_m&#45;&gt;module~control_m -->
+<g id="module~~control_m~~UsedByGraph_edge3" class="edge">
+<title>module~setup_m&#45;&gt;module~control_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M332.3,-146.38C243.24,-173.58 214.31,-163.51 122.77,-146.38"/>
+</g>
+<!-- module~setup_m&#45;&gt;module~bd_solver_m -->
+<g id="module~~control_m~~UsedByGraph_edge6" class="edge">
+<title>module~setup_m&#45;&gt;module~bd_solver_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M405.42,-55.53C397.98,-56.98 389.64,-58.6 381.37,-60.21"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="380.86,-56.75 371.71,-62.09 382.2,-63.62 380.86,-56.75"/>
+</g>
+<!-- module~setup_m&#45;&gt;module~interaction_m -->
+<g id="module~~control_m~~UsedByGraph_edge8" class="edge">
+<title>module~setup_m&#45;&gt;module~interaction_m</title>
+<path fill="none" stroke="#cbff00" stroke-dasharray="5,2" d="M332.3,-146.38C317.91,-150.78 283.01,-136.57 256.65,-124.09"/>
+<polygon fill="#cbff00" stroke="#cbff00" points="258.2,-120.95 247.67,-119.74 255.15,-127.25 258.2,-120.95"/>
+<path fill="none" stroke="#cbff00" stroke-dasharray="5,2" d="M425.18,-62.18C411.65,-84.73 378.38,-132.92 334.3,-146.38"/>
+</g>
+<!-- module~setup_m&#45;&gt;module~stats_m -->
+<g id="module~~control_m~~UsedByGraph_edge12" class="edge">
+<title>module~setup_m&#45;&gt;module~stats_m</title>
+<path fill="none" stroke="#0066ff" stroke-dasharray="5,2" d="M405.58,-46.52C359.77,-40.72 262.63,-32.58 184.77,-54.39 172.23,-57.9 159.43,-64.34 148.75,-70.68"/>
+<polygon fill="#0066ff" stroke="#0066ff" points="147.14,-67.56 140.51,-75.82 150.85,-73.49 147.14,-67.56"/>
+</g>
+<!-- module~stats_m&#45;&gt;module~control_m -->
+<g id="module~~control_m~~UsedByGraph_edge4" class="edge">
+<title>module~stats_m&#45;&gt;module~control_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M94.63,-88.39C87.04,-88.39 78.58,-88.39 70.36,-88.39"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="70.51,-84.89 60.51,-88.39 70.51,-91.89 70.51,-84.89"/>
+</g>
+<!-- program~main -->
+<g id="module~~control_m~~UsedByGraph_node6" class="node">
+<title>program~main</title>
+<g id="a_module~~control_m~~UsedByGraph_node6"><a xlink:href="../program/main.html" xlink:title="main">
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="549.81,-22.77 495.81,-22.77 495.81,0 549.81,0 549.81,-22.77"/>
+<text text-anchor="middle" x="522.81" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">main</text>
+</a>
+</g>
+</g>
+<!-- program~main&#45;&gt;module~control_m -->
+<g id="module~~control_m~~UsedByGraph_edge5" class="edge">
+<title>program~main&#45;&gt;module~control_m</title>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M120.77,-49.39C101.44,-55.21 80.71,-63.96 63.98,-71.7"/>
+<polygon fill="#ff0000" stroke="#ff0000" points="62.53,-68.51 54.99,-75.95 65.52,-74.84 62.53,-68.51"/>
+<path fill="none" stroke="#ff0000" stroke-dasharray="5,2" d="M495.45,-10.37C430.54,-8.61 258.37,-8.52 122.77,-49.39"/>
+</g>
+<!-- program~main&#45;&gt;module~setup_m -->
+<g id="module~~control_m~~UsedByGraph_edge9" class="edge">
+<title>program~main&#45;&gt;module~setup_m</title>
+<path fill="none" stroke="#00ff66" stroke-dasharray="5,2" d="M495.41,-23.09C487.58,-26.56 478.85,-30.42 470.49,-34.13"/>
+<polygon fill="#00ff66" stroke="#00ff66" points="469.3,-30.83 461.58,-38.08 472.14,-37.23 469.3,-30.83"/>
+</g>
+</g>
+</svg>
+</div>          <div>
+            <a type="button" class="graph-help" data-bs-toggle="modal" href="#UsedByGraph-help-text">Help</a>
+          </div>
+          <div class="modal fade" id="UsedByGraph-help-text" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h4 class="modal-title" id="-graph-help-label">Graph Key</h4>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+<p>Nodes of different colours represent the following: </p>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 12.2.1 (20241206.2353)
+ -->
+<!-- Title: Graph Key Pages: 1 -->
+<svg width="485pt" height="31pt"
+ viewBox="0.00 0.00 485.13 30.77" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 26.77)">
+<title>Graph Key</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-26.77 481.13,-26.77 481.13,4 -4,4"/>
+<!-- Module -->
+<g id="node1" class="node">
+<title>Module</title>
+<polygon fill="#337ab7" stroke="#337ab7" points="54,-22.77 0,-22.77 0,0 54,0 54,-22.77"/>
+<text text-anchor="middle" x="27" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Module</text>
+</g>
+<!-- Submodule -->
+<g id="node2" class="node">
+<title>Submodule</title>
+<polygon fill="#5bc0de" stroke="#5bc0de" points="137.76,-22.77 72.24,-22.77 72.24,0 137.76,0 137.76,-22.77"/>
+<text text-anchor="middle" x="105" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Submodule</text>
+</g>
+<!-- Subroutine -->
+<g id="node3" class="node">
+<title>Subroutine</title>
+<polygon fill="#d9534f" stroke="#d9534f" points="218.63,-22.77 155.37,-22.77 155.37,0 218.63,0 218.63,-22.77"/>
+<text text-anchor="middle" x="187" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Subroutine</text>
+</g>
+<!-- Function -->
+<g id="node4" class="node">
+<title>Function</title>
+<polygon fill="#d94e8f" stroke="#d94e8f" points="291,-22.77 237,-22.77 237,0 291,0 291,-22.77"/>
+<text text-anchor="middle" x="264" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Function</text>
+</g>
+<!-- Program -->
+<g id="node5" class="node">
+<title>Program</title>
+<polygon fill="#f0ad4e" stroke="#f0ad4e" points="363,-22.77 309,-22.77 309,0 363,0 363,-22.77"/>
+<text text-anchor="middle" x="336" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50" fill="white">Program</text>
+</g>
+<!-- This Page&#39;s Entity -->
+<g id="node6" class="node">
+<title>This Page&#39;s Entity</title>
+<polygon fill="none" stroke="black" points="477.13,-22.77 380.87,-22.77 380.87,0 477.13,0 477.13,-22.77"/>
+<text text-anchor="middle" x="429" y="-7.04" font-family="Helvetica,sans-Serif" font-size="10.50">This Page&#39;s Entity</text>
+</g>
+</g>
+</svg>
+
+<p>Solid arrows point from a submodule to the (sub)module which it is
+descended from. Dashed arrows point from a module or program unit to 
+modules which it uses.
+</p>
+ Where possible, edges connecting nodes are
+given different colours to make them easier to distinguish in
+large graphs.</div>
+            </div>
+          </div>
+        </div>
+            </li>
+        </ul>
+      </div>
+    </div>
+
+      <br>
+
+
+        <section>
+          <h2>Variables</h2>
+            <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Visibility</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+<th></th><th scope="col">Initial</th>        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-mxrdln~2"></span>
+              integer,
+            </td>
+              <td>public,</td>
+            <td>
+parameter               
+            </td>
+            <td>::</td>
+            <td><strong>mxrdln</strong></td>
+<td> =</td>
+                <td>1024</td>
+            <td>
+                <p>Maximum length of character string for input line buffer.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+        </section>
+        <br>
+
+
+
+
+        <section>
+          <h2>Derived Types</h2>
+              <div class="card">
+    <div class="card-header codesum">
+      <span class="anchor" id="type-ctrlpar_t"></span>
+      <h3>
+        type, public&nbsp;::&nbsp;
+        <a href='../type/ctrlpar_t.html'>ctrlpar_t</a>
+        
+      </h3>
+    </div>
+    <div class="card-body">
+      
+
+        <h4>Components</h4>
+          <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Visibility</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+<th></th><th scope="col">Initial</th>        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-rcutoff~2"></span>
+              real(kind=rp),
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>rcutoff</strong></td>
+<td> =</td>
+                <td>0.0_rp</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-tskin~3"></span>
+              real(kind=rp),
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>tskin</strong></td>
+<td> =</td>
+                <td>0.0_rp</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-mth_ptgen~2"></span>
+              character(len=5),
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>mth_ptgen</strong></td>
+<td> =</td>
+                <td>&#39;&#39;</td>
+            <td>
+<p>Pair table generation method: {'DIR', 'VER', 'AABBT', 'CL'}</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lelst"></span>
+              logical,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>lelst</strong></td>
+<td> =</td>
+                <td>.false.</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lhdia~2"></span>
+              logical,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>lhdia</strong></td>
+<td> =</td>
+                <td>.false.</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lvdw~3"></span>
+              logical,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>lvdw</strong></td>
+<td> =</td>
+                <td>.false.</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-excluded_atoms~2"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>excluded_atoms</strong></td>
+<td> =</td>
+                <td>0</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-mob_fctr~2"></span>
+              character(len=4),
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>mob_fctr</strong></td>
+<td> =</td>
+                <td>&#39;&#39;</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lanc_mxitr~2"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>lanc_mxitr</strong></td>
+<td> =</td>
+                <td>0</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lanc_tol~2"></span>
+              real(kind=rp),
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>lanc_tol</strong></td>
+<td> =</td>
+                <td>0.0_rp</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-se_nlmxitr"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>se_nlmxitr</strong></td>
+<td> =</td>
+                <td>0</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-se_kdmax"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>se_kdmax</strong></td>
+<td> =</td>
+                <td>0</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-bdintg~2"></span>
+              character(len=4),
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>bdintg</strong></td>
+<td> =</td>
+                <td>&#39;&#39;</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-se_tol"></span>
+              real(kind=rp),
+            </td>
+              <td>public,</td>
+            <td>
+              dimension(2)
+            </td>
+            <td>::</td>
+            <td><strong>se_tol</strong></td>
+<td> =</td>
+                <td>0.0_rp</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-stats_binsize"></span>
+              integer,
+            </td>
+              <td>public,</td>
+            <td>
+              dimension(2)
+            </td>
+            <td>::</td>
+            <td><strong>stats_binsize</strong></td>
+<td> =</td>
+                <td>0</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-tim_stp~2"></span>
+              real(kind=rp),
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>tim_stp</strong></td>
+<td> =</td>
+                <td>0.0_rp</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-nts_sim~2"></span>
+              integer(kind=ip_long),
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>nts_sim</strong></td>
+<td> =</td>
+                <td>0</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-nts_mobsam~2"></span>
+              integer,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>nts_mobsam</strong></td>
+<td> =</td>
+                <td>0</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-nts_dump~2"></span>
+              integer(kind=ip_long),
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>nts_dump</strong></td>
+<td> =</td>
+                <td>0</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-nts_samp~2"></span>
+              integer(kind=ip_long),
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>nts_samp</strong></td>
+<td> =</td>
+                <td>0</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-nts_log~2"></span>
+              integer(kind=ip_long),
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>nts_log</strong></td>
+<td> =</td>
+                <td>0</td>
+            <td>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-lrevive"></span>
+              logical,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>lrevive</strong></td>
+<td> =</td>
+                <td>.false.</td>
+            <td>
+<p>{T, F}. Whether the simulation is restarted.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-read_seed"></span>
+              logical,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>read_seed</strong></td>
+<td> =</td>
+                <td>.false.</td>
+            <td>
+<p>{T, F}. Whether to initialize the random number generator by reading
+a seed from a file. If <code>read_seed</code> == T, the seed will be read from
+a file 'random_seed.txt'</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-write_seed"></span>
+              logical,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>write_seed</strong></td>
+<td> =</td>
+                <td>.false.</td>
+            <td>
+<p>{T, F}. Whether to write the random number generator seed. If
+ <code>write_seed</code> == T the seed will be written to a file named
+ 'random_seed.txt'</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-write_traj~2"></span>
+              logical,
+            </td>
+              <td>public</td>
+            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>write_traj</strong></td>
+<td> =</td>
+                <td>.false.</td>
+            <td>
+<p>Should the trajectory be written to file? {T, F}</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-fn_cfg"></span>
+              character(len=:),
+            </td>
+              <td>public,</td>
+            <td>
+              allocatable
+            </td>
+            <td>::</td>
+            <td><strong>fn_cfg</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+<p>Name of the file containing the initial configuration</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-fn_revive~2"></span>
+              character(len=:),
+            </td>
+              <td>public,</td>
+            <td>
+              allocatable
+            </td>
+            <td>::</td>
+            <td><strong>fn_revive</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+<p>Name of the revive file</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-fn_stats~2"></span>
+              character(len=:),
+            </td>
+              <td>public,</td>
+            <td>
+              allocatable
+            </td>
+            <td>::</td>
+            <td><strong>fn_stats</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+<p>Name of the statistics file</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-fn_traj"></span>
+              character(len=:),
+            </td>
+              <td>public,</td>
+            <td>
+              allocatable
+            </td>
+            <td>::</td>
+            <td><strong>fn_traj</strong></td>
+                <td></td>
+                <td></td>
+            <td>
+<p>Name of the trajectory file</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+
+
+        <h4>Type-Bound Procedures</h4>
+        <table class="table table-striped varlist">
+          <tbody>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/ctrlpar_t.html#boundprocedure-read'>read</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/control_read.html'>control_read</a></td>
+                  <td></td>
+              </tr>
+              <tr>
+                <td>  procedure, public ::
+  <strong><a href='../type/ctrlpar_t.html#boundprocedure-write'>write</a></strong> => <a href='/Users/sdutta/workspace/npl/brownpak/docs/html/proc/control_write.html'>control_write</a></td>
+                  <td></td>
+              </tr>
+          </tbody>
+        </table>
+    </div>
+  </div>
+
+        </section>
+        <br>
+
+
+        <section>
+          <h2>Subroutines</h2>
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-control_read"></span> <h3>public  subroutine <a href='../proc/control_read.html'>control_read</a>(this, fn)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Reads simulation control parameters from file</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~64"></span>
+              class(<a href='../type/ctrlpar_t.html'>ctrlpar_t</a>),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+<p>A <em>ctrlpar_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-fn~12"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>fn</strong></td>
+            <td>
+<p>Name of parameters file.</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+              <div class="card">
+    <div class="card-header codesum"><span class="anchor" id="proc-control_write"></span> <h3>public  subroutine <a href='../proc/control_write.html'>control_write</a>(this, fn)  
+</h3></div>
+    <div class="card-body">
+          
+  <p>Write simulation parameters to file</p>
+
+  <h4>Arguments</h4>
+      <table class="table table-striped varlist">
+    <thead>
+      <tr>
+        <th scope="col">Type</th>
+<th scope="col">Intent</th><th scope="col">Optional</th>        <th scope="col">Attributes</th>
+        <th scope="col"></th>
+        <th scope="col">Name</th>
+        <th scope="col"></th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-this~65"></span>
+              class(<a href='../type/ctrlpar_t.html'>ctrlpar_t</a>),
+            </td>
+<td>intent(out)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>this</strong></td>
+            <td>
+<p>A <em>ctrlpar_t</em> instance.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+              <span class="anchor" id="variable-fn~13"></span>
+              character(len=*),
+            </td>
+<td>intent(in)</td>
+              <td></td>            <td>
+              
+            </td>
+            <td>::</td>
+            <td><strong>fn</strong></td>
+            <td>
+<p>Output file name</p>
+            </td>
+        </tr>
+    </tbody>
+  </table>
+
+
+    </div>
+  </div>
+
+        </section>
+        <br>
+
+
+
+    </div>
+  </div>
+
+      <hr>
+    </div> <!-- /container -->
+    <footer>
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col">
+            <p>
+              brownpak
+ was developed by Sarit Dutta<br>              &copy; 2026 <a rel="license" href="https://opensource.org/licenses/MIT">MIT</a>
+</p>
+          </div>
+          <div class="col">
+            <p class="text-end">
+              Documentation generated by
+              <a href="https://github.com/Fortran-FOSS-Programmers/ford">FORD</a>
+            </p>
+          </div>
+        </div>
+        <br>
+      </div> <!-- /container -->
+    </footer>
+  </body>
+</html>
